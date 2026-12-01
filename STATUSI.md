@@ -1,0 +1,63 @@
+# Lagjja: statusi i projektit (v1.015)
+
+Ky dokument shpjegon, në shqip të thjeshtë, çfarë ka aplikacioni, nga vijnë të dhënat dhe çfarë mbetet.
+
+## 1. Çfarë është Lagjja
+Aplikacion (web, iOS, Android) për banorët e Prishtinës. Për çdo lagje tregon:
+- **Investimet publike:** tenderët, kontratat, pagesat e Komunës.
+- **Hartën:** objektet publike (shkolla, shëndetësi, parqe, sport, stacione autobusi) dhe zonat zyrtare.
+- **Raportimet e problemeve** nga qytetarët.
+- **Asistentin:** përgjigje me burim për pyetje si "sa është paguar në lagjen time në 2024?".
+
+## 2. Nga vijnë të dhënat (të gjitha publike)
+| E dhëna | Burimi | Periudha | Shënim |
+|---|---|---|---|
+| Tenderët dhe kontratat | KRPP / e-Prokurimi (OCDS) | 2018–2025 | 1,640 tenderë të Komunës; 113 me lagje të identifikuar |
+| Pagesat kapitale (totali) | Raportet financiare të Komunës | 2020–2026 | Totalet zyrtare |
+| Pagesat sipas projekteve | Raportet financiare të Komunës | 2023–2026 | 2024–2026 përputhen me totalin; 2023 mbulon 94% |
+| Zonat urbane | Rregullorja 01-030/01-0134831/18, Shtojca 1 | — | 29 Bashkësi Lokale; kufijtë me pasaktësi 50–300 m |
+| Objektet publike, rrugët | OpenStreetMap | dhjetor 2026 | Licenca ODbL, kërkon atribuim |
+| Popullsia | ASK | 2011, 2024 | Vetëm për qytetin; ASK nuk publikon sipas lagjeve |
+
+Brenda aplikacionit: **Profili → Burimet e të dhënave**.
+
+## 3. Si lidhet një projekt me një lagje
+1. Nëse titulli përmend lagjen ("parku në lagjen Kalabria"), merret ajo lagje.
+2. Nëse përmend rrugën ("rruga Hasan Remniku"), rruga gjendet në OSM dhe shihet në cilën zonë zyrtare bie.
+3. Nëse nuk ka asnjërën, projekti shfaqet te **"Investime në nivel qyteti"**.
+
+Nuk i caktohet asnjë lagjeje një projekt që nuk mund të lokalizohet.
+
+## 4. Çfarë NUK tregon aplikacioni (sepse nuk publikohet)
+- **Progresi fizik i punimeve:** pagesa ≠ punë e kryer. Aplikacioni thotë gjithmonë "realizim financiar, jo fizik".
+- **Popullsia sipas lagjeve.**
+- **Njoftimet për ujë** (KRU nuk i publikon në format të lexueshëm) dhe **për rrymë** (KEDS: lidhja është gati, por kur u provua nuk kishte punime të planifikuara).
+- **Lista e projekteve 2020–2022:** tabelat në PDF nuk pajtohen me totalet zyrtare; ruhen vetëm totalet.
+
+## 5. Struktura e projektit
+- `www/index.html`: aplikacioni (një skedar). `www/data/`: rrugët dhe zonat. `www/vendor/`: Leaflet (harta).
+- `data/`: të dhënat burimore dhe të përpunuara (shih `data/README.md`).
+- `tools/`: skriptet që i nxjerrin dhe i rifreskojnë të dhënat.
+- `backend/`: serveri (FastAPI) për raportimet dhe API-n; `backend/test_api.py`: testet.
+- `ios/`, `android/`: projektet native (Capacitor).
+
+### Rifreskimi i të dhënave
+```bash
+sh tools/update_data.sh
+```
+Shkarkon tenderët e rinj nga KRPP dhe rindërton projektet. Raportet e reja financiare shtohen me `tools/extract_capital_annual.py`.
+
+## 6. Çfarë mbetet
+**Vendime që janë të tuat:**
+1. Push në GitHub (commit-et janë lokale).
+2. Ku vendoset backend-i (p.sh. Render, Fly.io).
+3. Email te KRPP për leje ripërdorimi të të dhënave (nuk kanë licencë të deklaruar).
+4. Shërbim pllakash për hartën para lansimit (serverët e OSM-së lejojnë vetëm përdorim të lehtë).
+5. Konsultim i shkurtër ligjor për të dhënat personale (fotot dhe raportimet).
+
+**Të bllokuara nga jashtë:**
+- Njoftimet për ujë (KRU) dhe rrymë (KEDS).
+- Build-i nativ: kërkon Mac për iOS dhe Android Studio për Android.
+
+## 7. Versionet
+Versioni shfaqet pranë emrit "Lagjja" në aplikacion. Çdo hap ka commit-in e vet, ndaj mund të kthehemi te çdo version i mëparshëm.
