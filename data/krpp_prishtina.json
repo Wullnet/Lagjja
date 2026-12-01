@@ -23976,5 +23976,116 @@
   "infrastrukture": false,
   "burimi": "KRPP/OCDS",
   "url_dokumenti": "https://e-prokurimi.rks-gov.net/SPIN_PROD/APPLICATION/IPN/DocumentManagement/DokumentPodaciFrm.aspx?id="
+ },
+ {
+  "ocid": "ocds-uhzcmx-616-25-6575-5-2-5",
+  "data": "2026-01-09",
+  "titulli": "Ndërtimi i tri mbikalimeve të përkohshme në lagjet   Aktash; Lakërisht; dhe Abëri - (punë shtesë)",
+  "kategoria": "works",
+  "metoda": "pregovarački postupak bez prethodne objave",
+  "vlera_tenderit": 42369.92,
+  "vlera_dhenies": 42369.92,
+  "fituesit": [
+   "Rexha"
+  ],
+  "infrastrukture": true,
+  "burimi": "KRPP/OCDS",
+  "url_dokumenti": "https://e-prokurimi.rks-gov.net/SPIN_PROD/APPLICATION/IPN/DocumentManagement/DokumentPodaciFrm.aspx?id="
+ },
+ {
+  "ocid": "ocds-uhzcmx-616-26-14-5-2-1",
+  "data": "2026-01-09",
+  "titulli": "Ndertimi i kendeve te lodrave dhe fushave sportive ne komunen e Prishtines",
+  "kategoria": "works",
+  "metoda": "otvoreni postupak",
+  "vlera_tenderit": 400000.0,
+  "vlera_dhenies": null,
+  "fituesit": [],
+  "infrastrukture": true,
+  "burimi": "KRPP/OCDS",
+  "url_dokumenti": "https://e-prokurimi.rks-gov.net/SPIN_PROD/APPLICATION/IPN/DocumentManagement/DokumentPodaciFrm.aspx?id=3969188"
+ },
+ {
+  "ocid": "ocds-uhzcmx-616-26-40-5-2-1",
+  "data": "2026-01-13",
+  "titulli": "Largimi, trajtimi dhe deponimi i materialeve të rrezikshme në Kryeqytet-Ritender",
+  "kategoria": "works",
+  "metoda": "otvoreni postupak",
+  "vlera_tenderit": 50000.0,
+  "vlera_dhenies": null,
+  "fituesit": [],
+  "infrastrukture": false,
+  "burimi": "KRPP/OCDS",
+  "url_dokumenti": "https://e-prokurimi.rks-gov.net/SPIN_PROD/APPLICATION/IPN/DocumentManagement/DokumentPodaciFrm.aspx?id=3971106"
+ },
+ {
+  "ocid": "ocds-uhzcmx-616-26-43-5-2-1",
+  "data": "2026-01-14",
+  "titulli": "Ndertimi i rrugeve ne Milevc-Ritender",
+  "kategoria": "works",
+  "metoda": "otvoreni postupak",
+  "vlera_tenderit": 78600.0,
+  "vlera_dhenies": null,
+  "fituesit": [],
+  "infrastrukture": true,
+  "burimi": "KRPP/OCDS",
+  "url_dokumenti": "https://e-prokurimi.rks-gov.net/SPIN_PROD/APPLICATION/IPN/DocumentManagement/DokumentPodaciFrm.aspx?id=3971438"
+ },
+ {
+  "ocid": "ocds-uhzcmx-616-26-62-5-2-1",
+  "data": "2026-01-15",
+  "titulli": "Ndërtimi i rrugëve në fshatin Mramor-Ritender",
+  "kategoria": "works",
+  "metoda": "otvoreni postupak",
+  "vlera_tenderit": 200000.0,
+  "vlera_dhenies": null,
+  "fituesit": [],
+  "infrastrukture": true,
+  "burimi": "KRPP/OCDS",
+  "url_dokumenti": "https://e-prokurimi.rks-gov.net/SPIN_PROD/APPLICATION/IPN/DocumentManagement/DokumentPodaciFrm.aspx?id=3972297"
+ },
+ {
+  "ocid": "ocds-uhzcmx-616-26-258-5-2-1",
+  "data": "2026-01-30",
+  "titulli": "Ndertimi i tribunes Flamurtari",
+  "kategoria": "works",
+  "metoda": "otvoreni postupak",
+  "vlera_tenderit": 142733.21,
+  "vlera_dhenies": null,
+  "fituesit": [],
+  "infrastrukture": true,
+  "burimi": "KRPP/OCDS",
+  "url_dokumenti": "https://e-prokurimi.rks-gov.net/SPIN_PROD/APPLICATION/IPN/DocumentManagement/DokumentPodaciFrm.aspx?id=3984388"
+ },
+ {
+  "ocid": "ocds-uhzcmx-616-26-27-2-1-5",
+  "data": "2026-02-13",
+  "titulli": "Ofrimi i shërbimit të grumbullimit, transportimit dhe deponimit të mbeturinave   e shprehur në 2 lloto-kontratë kornizë 6 muaj me negocim",
+  "kategoria": "services",
+  "metoda": "pregovarački postupak bez prethodne objave",
+  "vlera_tenderit": 950000.0,
+  "vlera_dhenies": 252.0,
+  "fituesit": [
+   "Grup i Operatorëve Ekonomik   LEDI SH.P.K.; Rahovica Comerce    SH.P.K.;    Quality Asphalt      SH.P.K.",
+   "Grup i Operatorëve Ekonomik   SELMANS NETWORK    SH.P.K.; MARDEM GROUP SH.P.K."
+  ],
+  "infrastrukture": false,
+  "burimi": "KRPP/OCDS",
+  "url_dokumenti": "https://e-prokurimi.rks-gov.net/SPIN_PROD/APPLICATION/IPN/DocumentManagement/DokumentPodaciFrm.aspx?id="
+ },
+ {
+  "ocid": "ocds-uhzcmx-616-25-8476-2-1-5",
+  "data": "2026-02-19",
+  "titulli": "Sigurimi Fizik i Objekteve të Komunës- Kontratë e negociuar për 6 muaj",
+  "kategoria": "services",
+  "metoda": "pregovarački postupak bez prethodne objave",
+  "vlera_tenderit": 500000.0,
+  "vlera_dhenies": 80995.8,
+  "fituesit": [
+   "\" SKYFTERAT - LIVE \" SH.P.K."
+  ],
+  "infrastrukture": false,
+  "burimi": "KRPP/OCDS",
+  "url_dokumenti": "https://e-prokurimi.rks-gov.net/SPIN_PROD/APPLICATION/IPN/DocumentManagement/DokumentPodaciFrm.aspx?id="
  }
 ]

@@ -55,9 +55,19 @@ for p in P:
         if sp['perfunduar'] or (v and sp['paguar']>=0.95*v):p['done']='mbikëqyrja '+sp['muaji'];p['st']=4;p['sup']['ok']=1
         else:p['st']=3;p.pop('likely',None);p['sup']['open']=1
     tp={t for t,_ in p.get('nt',[])}
-    if not p.get('done') and not p.get('mix') and not p.get('sup') and p.get('end') and 'B52' in tp and not tp&{'B10','B11'}:
-        e=datetime.datetime.strptime(p['end'],'%d.%m.%Y').date()
-        if (today-e).days>730:p['likely']=1;p['st']=4;likely+=1
+    # Rregulla e përfundimit: kontratë e dhënë + afati i kaluar (ose 18 muaj nga dhënia kur afati mungon), pa anulim
+    p.pop('likely',None);p.pop('stale',None)
+    x0=R0.get(p['id']) if 'R0' in globals() else None
+    if not p.get('fail') and not p.get('done') and not (p.get('sup') and p['sup'].get('open')) and not tp&{'B10','B11'}:
+        if p.get('con') or 'B52' in tp or 'B08' in tp:
+            if p.get('end'):e=datetime.datetime.strptime(p['end'],'%d.%m.%Y').date()
+            else:
+                d0=[datetime.datetime.strptime(d,'%d.%m.%Y').date() for t,d in p.get('nt',[]) if t in ('B52','B08')]
+                e=(max(d0) if d0 else datetime.date(p['y'],12,31))+datetime.timedelta(days=548)
+            if e<today and not (p.get('pay') and p['paid']<0.95*(p.get('con') or 1) and p['pay'][-1][0]>=2025):p['likely']=1;p['st']=4;likely+=1
+        else:
+            d0=[datetime.datetime.strptime(d,'%d.%m.%Y').date() for t,d in p.get('nt',[]) if t=='B05'] or [datetime.date(p['y'],6,30)]
+            if (today-max(d0)).days>365:p['stale']=1
 # 2b) kontratat nga raportet mbikëqyrëse pa tender të lidhur: shtohen si projekte kur lagjja njihet
 import sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import geo
 HD=json.load(open('data/hoods.json',encoding='utf-8'));GR=geo.load();added=0
