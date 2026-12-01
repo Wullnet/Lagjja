@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-title" content="Lagjja">
 <meta name="format-detection" content="telephone=no">
 <meta name="description" content="Lagjja: investimet publike, harta, raportimet dhe komuniteti i lagjes tënde në Prishtinë.">
-<title>Lagjja v1.033 · Prishtina</title>
+<title>Lagjja v1.034 · Prishtina</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%232448D8'/%3E%3Cg stroke-linejoin='round' stroke-width='3'%3E%3Cpath d='M14 17 33 12 35 30 16 36Z' fill='%23fff' stroke='%23fff'/%3E%3Cpath d='M39 13 52 21 50 36 40 31Z' fill='%23A6B6F2' stroke='%23A6B6F2'/%3E%3Cpath d='M19 41 37 35 50 41 45 52 22 52Z' fill='%23F2B33D' stroke='%23F2B33D'/%3E%3C/g%3E%3C/svg%3E">
 <style>
 /* ============ Tokens ============ */
@@ -472,6 +472,20 @@ body.reporting .fab .ic{transform:rotate(45deg)}
 .p-hero p{position:relative;color:var(--ink-2)}
 .p-hero .mosaic{position:absolute;right:-60px;top:-50px;width:240px}
 .p-hero .mosaic .cell{fill:var(--c);fill-opacity:.16;stroke:var(--cs);stroke-width:16}
+.tl{list-style:none;margin:0;padding:16px 16px 4px;position:relative}
+.tl::before{content:"";position:absolute;left:29px;top:30px;bottom:30px;width:2px;background:var(--line);border-radius:2px}
+.tl-fill{position:absolute;left:29px;top:30px;width:2px;height:0;background:var(--blue);border-radius:2px;transition:height .45s var(--ease)}
+.tl-st{position:relative;display:grid;grid-template-columns:28px 1fr;gap:12px;padding:4px 0 14px;opacity:.35;transition:opacity .35s}
+.tl-st.on,.tl-st.todo{opacity:1}
+.tl-dot{width:28px;height:28px;border-radius:50%;background:var(--surface-2);display:grid;place-items:center;z-index:1;color:var(--ink-3);transition:background .3s,color .3s,transform .4s var(--spring)}
+.tl-st.on .tl-dot{color:#fff;background:var(--c);transform:scale(1.06)}
+.tl-st.todo .tl-dot{background:var(--surface);border:2px dashed var(--dash)}
+.tl-st h3{margin:2px 0;font-size:15px}.tl-st.todo h3{color:var(--ink-3);font-weight:600}
+.tl-st p{margin:0;font-size:13px;color:var(--ink-2);line-height:1.45}
+.tl-st time{font-size:12px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.tl-ok{display:inline-flex;gap:6px;align-items:center;margin-top:6px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--green-soft);color:var(--green-ink)}
+.tl-src{display:flex;flex-wrap:wrap;gap:8px;margin:10px 16px 0}.tl-src a{font-size:12px;font-weight:600;color:var(--blue-ink);background:var(--blue-soft);padding:6px 11px;border-radius:999px;text-decoration:none}
+@media (prefers-reduced-motion:reduce){.tl-st,.tl-fill{transition:none}}
 .stepper{display:grid;grid-template-columns:repeat(5,1fr);margin:20px 10px 0}
 .stepper>div{position:relative;display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;font-size:11px;line-height:1.2;color:var(--ink-3);font-weight:600}
 .stepper>div::before{content:"";position:absolute;top:10px;right:50%;width:100%;height:3px;background:var(--surface-2)}
@@ -1733,7 +1747,7 @@ function burst(el,color="var(--coral)"){if(RM)return;const r=el.getBoundingClien
 function confetti(x,y){if(RM)return;const cols=["#2448D8","#F2B33D","#1E9E6A","#EF5B36","#2BA3E8","#7357F6"];for(let i=0;i<30;i++){const d=document.createElement("i");d.className="conf";d.style.cssText=`left:${x}px;top:${y}px;background:${cols[i%6]}`;document.body.appendChild(d);const a=Math.random()*Math.PI*2,v=80+Math.random()*150,dx=Math.cos(a)*v,dy=Math.sin(a)*v-90;d.animate([{transform:"translate(-50%,-50%) rotate(0)",opacity:1},{transform:`translate(calc(-50% + ${dx}px),calc(-50% + ${dy+180}px)) rotate(${Math.random()*720}deg)`,opacity:0}],{duration:1100+Math.random()*600,easing:"cubic-bezier(.2,.7,.4,1)"}).onfinish=()=>d.remove()}}
 
 /* ================= Home ================= */
-function projCard(p,showHood){const c=CATS[p.c];return `<button class="card pcard" data-act="project:${p.id}"><div class="pcard-top"><span class="cat-ic" style="${tone(c.c)}">${ic(c.i,19)}</span>${stagePill(p)}</div><h3>${p.t}</h3>${showHood?`<span class="where">${hoodName(p.h)}</span>`:""}<div class="prog" aria-label="Pagesa"><i style="--p:${p.pay?Math.min(1,p.paid/Math.max(1,p.pay[p.pay.length-1][1]||p.plan)).toFixed(3):0}"></i></div><div class="pcard-f"><span>${p.fail?p.fail:p.done?"Përfunduar ("+p.done+")":p.likely?"Përfunduar sipas afatit":p.mix?"Pagesa: e paqartë":p.pay?"Paguar "+eur(p.paid):"Pa të dhëna pagese"}</span><b>€${compact(p.con||p.plan)}</b></div></button>`}
+function projCard(p,showHood){const c=CATS[p.c];return `<button class="card pcard" data-act="project:${p.id}"><div class="pcard-top"><span class="cat-ic" style="${tone(c.c)}">${ic(c.i,19)}</span>${stagePill(p)}</div><h3>${p.t}</h3>${showHood?`<span class="where">${hoodName(p.h)}</span>`:""}<div class="prog" aria-label="Pagesa"><i style="--p:${p.pay?Math.min(1,p.paid/Math.max(1,p.pay[p.pay.length-1][1]||p.plan)).toFixed(3):0}"></i></div><div class="pcard-f"><span>${p.fail?p.fail:p.done?"Paguar plotësisht ("+p.done+")":p.likely?"Përfunduar sipas afatit":p.mix?"Pagesa: e paqartë":p.pay?"Paguar "+eur(p.paid):"Pa të dhëna pagese"}</span><b>€${compact(p.con||p.plan)}</b></div></button>`}
 function postCard(p,i=0){const liked=!!S.liked[p.id],n=p.likes+(liked?1:0),com=p.com+((S.comments[p.id]||[]).length),name=author(p);return `<article class="card post ${p.fresh?"new":""}" style="--i:${i}"><header>${avatar(name,"",!!p.v)}<div><b>${esc(name)}${p.v?`<span class="verified" title="Profil zyrtar i verifikuar">${ic("check",11)}</span>`:""}</b><small>${hoodName(p.h)}, ${p.ago}</small></div></header><span class="tag ptag" style="${tone(PCAT[p.c].c)}">${PCAT[p.c].l}</span><p>${esc(p.text)}</p><footer><button class="act-like ${liked?"on":""}" data-act="like:${p.id}" aria-pressed="${liked}" aria-label="Pëlqe">${ic("heart",20)}<span>${n}</span></button><button data-act="comments:${p.id}" aria-label="Komentet">${ic("comment",20)}<span data-cc="${p.id}">${com}</span></button><button data-act="sharepost:${p.id}" aria-label="Shpërndaje">${ic("share",20)}</button></footer></article>`}
 function hoodProjects(id){const own=PROJECTS.filter(p=>p.h===id).sort((a,b)=>(a.st===3?-1:0)-(b.st===3?-1:0)||b.st-a.st);if(own.length>=3)return own.map(p=>[p,false]);return [...own.map(p=>[p,false]),...PROJECTS.filter(p=>p.h!==id&&p.st===3).slice(0,4-own.length).map(p=>[p,true])]}
 function renderHome(anim=false){
@@ -1760,7 +1774,7 @@ function renderHome(anim=false){
       <div class="spark-x"><span>2020</span><span>€${compact(h.inv10)} që nga 2020</span><span>2026</span></div>
      </button>
      ${(()=>{const L=plan27(h.id).sort((a,b)=>b[1]-a[1]);return `<button class="card y27" data-act="y2027"><span class="tag" style="${tone("violet")}">${ic("calendar",15)}Çka vjen në ${PLAN_YEAR}</span>${L.length?`<b class="y27-n"><span data-count="${L.length}">${L.length}</span> projekte të planifikuara</b>${L.slice(0,3).map((x,i)=>`<span class="y27-i" style="--i:${i}">${esc(x[0].length>70?x[0].slice(0,68)+"…":x[0])}<em>${eur(x[1])}</em></span>`).join("")}`:`<b class="y27-n">Asnjë projekt me emrin e lagjes në buxhetin ${PLAN_YEAR}</b><span class="y27-i">Shiko projektet e mëdha për gjithë qytetin</span>`}</button>`})()}
-     ${(()=>{const c=stageCounts(h.id);return `<button class="card stage-card" data-act="summary"><div><b style="color:var(--gold)" data-count="${c.punim}">${c.punim}</b><small>duke u punuar</small></div><div><b style="color:var(--violet)" data-count="${c.tender}">${c.tender}</b><small>në tenderim</small></div><div><b style="color:var(--green)" data-count="${c.perfunduar}">${c.perfunduar}</b><small>të përfunduara nga 2020</small></div></button>`})()}
+     ${(()=>{const c=stageCounts(h.id);return `<button class="card stage-card" data-act="summary"><div><b style="color:var(--gold)" data-count="${c.punim}">${c.punim}</b><small>duke u punuar</small></div><div><b style="color:var(--violet)" data-count="${c.tender}">${c.tender}</b><small>në tenderim</small></div><div><b style="color:var(--green)" data-count="${c.perfunduar}">${c.perfunduar}</b><small>të paguara plotësisht nga 2020</small></div></button>`})()}
      <button class="card prob-card" data-act="reports"><div><b>${S.myReports.length}</b> raportime të tuat<small>Raportimet e qytetarëve ende nuk lidhen me institucionet</small></div>${ic("chev",18)}</button>
     </div>
     <div class="col">
@@ -1815,16 +1829,36 @@ function renderInvest(anim=true){
 const sumP=(p,k)=>[p,...(p.rel||[])].filter(x=>!x.fail).reduce((a,x)=>a+(x[k]||0),0);
 const yrsP=p=>[...new Set([p.y,...(p.rel||[]).map(r=>r.y)])].sort().join(" / ");
 const NTN={B05:"Shpallja e tenderit",B08:"Vendimi për dhënien e kontratës",B52:"Nënshkrimi i kontratës",B10:"Anulimi i tenderit",B11:"Anulimi i dhënies së kontratës",B54:"Korrigjim i njoftimit",B58:"Vendim pas ankesës",B06:"Konkurs projektimi",B09:"Rezultatet e konkursit"};
+function tlHTML(p){
+  const N=t=>(p.nt||[]).filter(n=>n[0]===t).map(n=>n[1]),E=[],pc=(a,b)=>Math.round(a/Math.max(1,b)*100);
+  const b05=N("B05")[0],b08=N("B08")[0],can=N("B10").concat(N("B11"))[0];
+  if(b05)E.push(["violet","doc",b05,"Tenderi u shpall","Njoftimi për kontratë në e-Prokurim."+(p.plan?` Vlera e parashikuar: ${eur(p.plan)}.`:"")]);
+  if(can)E.push(["grey","doc",can,"Procedura u anulua","Njoftim zyrtar anulimi në e-Prokurim. Nuk u lidh kontratë."]);
+  else if(b08)E.push(["violet","check",b08,"U zgjodh kontraktori",(p.con?`Oferta fituese: ${eur(p.con)}`+(p.plan&&p.con<p.plan?`, ${100-pc(p.con,p.plan)}% më pak se parashikimi.`:"."):"Vendimi për dhënien e kontratës.")]);
+  if(!can&&p.sig)E.push(["blue","doc",p.sig,"Kontrata u nënshkrua",(p.dur?`Afati sipas kontratës: ${p.dur} ditë`+(p.end?`, deri më ${p.end}.`:"."):"")]);
+  if(p.sup)E.push(["sky","doc",p.sup.m.split("-").reverse().join("."),"Raporti mbikëqyrës i Komunës",`Deri atëherë: paguar ${eur(p.sup.p)} nga ${eur(p.sup.v)}.`+(p.sup.ok?" Raporti e shënon si të përfunduar.":"")]);
+  let sum=0;if(p.pay&&!p.mix)p.pay.forEach(x=>{if(!x[2])return;sum+=x[2];E.push(["gold","EURO",String(x[0]),`Paguar gjatë ${x[0]}: ${eur(x[2])}`,`Gjithsej deri në fund të ${x[0]}: ${pc(sum,p.con)}% e kontratës.`])});
+  const full=p.con&&sum>=p.con*0.995;
+  if(full)E.push(["green","check",String(p.pay[p.pay.length-1][0]),"Paguar plotësisht","",1]);
+  const todo=[];
+  if(!can&&!p.fail){if(!b08&&!p.sig&&!p.con)todo.push("Vendimi për kontraktorin: ende jo");else if(!full&&p.con&&!p.mix)todo.push(sum?`Pa paguar ende sipas raporteve: ${eur(p.con-sum)}`:"Pagesa e plotë: nuk konfirmohet në raportet e publikuara")}
+  const dot=i=>i==="EURO"?"<b style=\"font-size:13px\">€</b>":ic(i,14);
+  const st=E.map(([c,i,d,h,t,ok])=>`<li class="tl-st" style="--c:var(--${c})"><div class="tl-dot">${dot(i)}</div><div><time>${d}</time><h3>${h}</h3>${t?`<p>${t}</p>`:""}${ok?`<span class="tl-ok">${ic("check",12)} Shuma e pagesave = vlera e kontratës</span>`:""}</div></li>`).join("")+todo.map(t=>`<li class="tl-st todo"><div class="tl-dot"></div><div><h3>${t}</h3></div></li>`).join("");
+  const note=p.mix?"Pagesat e kësaj kontrate në raportet e Komunës janë bashkë me kontrata të tjera, ndaj nuk tregohen veç.":full?"“Paguar plotësisht” do të thotë që Komuna ia ka paguar kontraktorit gjithë vlerën e kontratës. Pranimi i punës nuk publikohet, ndaj nuk themi asgjë për cilësinë.":"Tregohen vetëm hapat që kanë dokument publik. Raportet financiare tregojnë shumën e paguar brenda vitit, jo çdo pagesë veç.";
+  return `<div class="card" style="margin:0 16px"><ol class="tl" data-tl><div class="tl-fill"></div>${st}</ol><p class="note" style="margin:0 16px 14px">${note}</p></div>`;
+}
+function runTL(root){const tl=$("[data-tl]",root);if(!tl)return;const s=$$(".tl-st:not(.todo)",tl),f=$(".tl-fill",tl);if(RM){s.forEach(x=>x.classList.add("on"));if(s.length)f.style.height=Math.max(0,s[s.length-1].offsetTop-14)+"px";return}
+  s.forEach((x,i)=>setTimeout(()=>{x.classList.add("on");f.style.height=Math.max(0,x.offsetTop-14)+"px"},350+i*420))}
 function histHTML(p){const all=[p,...(p.rel||[])].sort((a,b)=>a.y-b.y);return all.map(x=>`<div class="card ilist" style="margin-bottom:10px"><div><span><b>${x.y}</b> · ${esc(x.t.slice(0,70))}</span><b>${x.fail?"Anuluar":x.sup&&x.sup.ok?"Përfunduar (mbikëqyrja)":x.sup?"Në realizim ("+x.sup.m+")":x.done?"Përfunduar":x.likely?"Me gjasë i përfunduar":x.st>=2?"Kontraktuar":"Në tender"}</b></div><div><span>Çmimi i Komunës / Oferta</span><b>${eur(x.plan)} / ${x.con?eur(x.con):"—"}</b></div>${(x.nt||[]).filter(([t])=>["B05","B08","B52","B10","B11"].includes(t)).map(([t,d])=>`<div><span>${NTN[t]}</span><b>${d}</b></div>`).join("")}</div>`).join("")}
 let _LK=null;const LINKED=()=>_LK||(_LK=new Set(PROJECTS.flatMap(p=>[p,...(p.rel||[])]).flatMap(p=>(p.pay||[]).map(x=>x[0]+"|"+norm(x[3]).slice(0,60)))));
 const TODAY=new Date(2026,11,1),dt=d=>d?new Date(d.split(".").reverse().join("-")):null;
-const STG={punim:["Në zbatim","Kontratë e nënshkruar: afati ende nuk ka kaluar, ose Komuna po paguan për të në 2025–2026","gold"],tender:["Në tenderim / të planifikuara","Tender i shpallur pa vendim ende, projekt në buxhetin 2026 pa pagesë ende, ose projekt i planifikuar në buxhetin e vitit të ardhshëm","violet"],perfunduar:["Të përfunduara (të konfirmuara)","Raportet e Komunës tregojnë që kontraktori u pagua ≥95% e kontratës (pagesa e plotë bëhet pas pranimit të punëve)","green"],panjohur:["Pa konfirmim","Kontrata u dha, por përfundimi nuk konfirmohet në dokumente publike. Sipas rregullave, kontrata quhet e kryer vetëm me Certifikatën e Pranimit Përfundimtar, e cila nuk publikohet","grey"],anuluar:["Të anuluara","Njoftim zyrtar anulimi në e-Prokurim","grey"]};
+const STG={punim:["Në zbatim","Kontratë e nënshkruar: afati ende nuk ka kaluar, ose Komuna po paguan për të në 2025–2026","gold"],tender:["Në tenderim / të planifikuara","Tender i shpallur pa vendim ende, projekt në buxhetin 2026 pa pagesë ende, ose projekt i planifikuar në buxhetin e vitit të ardhshëm","violet"],perfunduar:["Të paguara plotësisht","Raportet financiare të Komunës tregojnë që kontraktori u pagua ≥95% e kontratës. Pranimi i punës nuk publikohet","green"],panjohur:["Pa konfirmim","Kontrata u dha, por përfundimi nuk konfirmohet në dokumente publike. Sipas rregullave, kontrata quhet e kryer vetëm me Certifikatën e Pranimit Përfundimtar, e cila nuk publikohet","grey"],anuluar:["Të anuluara","Njoftim zyrtar anulimi në e-Prokurim","grey"]};
 const signed=p=>!!(p.con||p.sup||p.pay||(p.nt||[]).some(([t])=>t==="B52"||t==="B08"));
 const stage=p=>{if(p.fail)return "anuluar";if(p.done||(p.sup&&p.sup.ok))return "perfunduar";
   if(signed(p)){if(p.sup&&p.sup.open&&p.sup.m>="2025")return "punim";if(p.pay&&p.pay[p.pay.length-1][0]>=2025)return "punim";const e=dt(p.end);if(e&&e>=TODAY)return "punim";return "panjohur"}
   const b5=(p.nt||[]).filter(([t])=>t==="B05").map(([,d])=>dt(d)),last=b5.length?new Date(Math.max(...b5)):new Date(p.y,6,1);return (TODAY-last)/864e5<=365?"tender":"panjohur"};
 const stepOf=p=>({tender:1,punim:3,perfunduar:4,panjohur:2,anuluar:1})[stage(p)];
-const SPILL={punim:["Në zbatim","gold"],tender:["Në tenderim","violet"],perfunduar:["Përfunduar","green"],panjohur:["Pa konfirmim","grey"],anuluar:["Anuluar","grey"]};
+const SPILL={punim:["Në zbatim","gold"],tender:["Në tenderim","violet"],perfunduar:["Paguar plotësisht","green"],panjohur:["Pa konfirmim","grey"],anuluar:["Anuluar","grey"]};
 const stagePill=p=>{const[l,c]=SPILL[stage(p)];return `<span class="pill" style="${tone(c)}">${l}</span>`};
 const plan27=hid=>PLAN27.filter(x=>x[2].includes(hid));
 const city27=()=>PLAN27.filter(x=>!x[2].length).sort((a,b)=>b[1]-a[1]);
@@ -1859,7 +1893,7 @@ function renderTabbar(){$("#tabbar").innerHTML=`<span class="tab-pill" id="tabPi
   <button class="tab" data-act="tab:invest" data-tab="invest">${ic("invest")}<span>Investimet</span></button>
   <button class="tab" data-act="tab:community" data-tab="community">${ic("users")}<span>Komuniteti</span></button>`}
 function movePill(){const b=$(".tabbar .tab.on"),p=$("#tabPill");if(!b||!p)return;const w=Math.min(b.offsetWidth-6,92);p.style.width=w+"px";p.style.transform=`translateX(${b.offsetLeft+(b.offsetWidth-w)/2}px)`}
-function renderRail(){const unread=NOTIFS.filter(n=>!S.read[n.id]).length;$("#rail").innerHTML=`<div class="brand">${LOGO}<span>Lagjja <sup class="ver">v1.033</sup></span></div>
+function renderRail(){const unread=NOTIFS.filter(n=>!S.read[n.id]).length;$("#rail").innerHTML=`<div class="brand">${LOGO}<span>Lagjja <sup class="ver">v1.034</sup></span></div>
   ${[["home","home","Ballina"],["map","map","Harta"],["invest","invest","Investimet"],["community","users","Komuniteti"]].map(([t,i,l])=>`<button class="rlink ${TAB===t?"on":""}" data-act="tab:${t}" data-tab="${t}">${ic(i,20)}${l}</button>`).join("")}
   <div class="rsep"></div>
   <button class="rlink" data-act="reports">${ic("clock",20)}Raportimet</button>
@@ -1958,30 +1992,23 @@ function focusProject(id){const p=proj(id);if(!LAY.has("investime")){LAY.add("in
 function openProject(id){
   const p=proj(id),c=CATS[p.c],h=hood(p.h),fol=!!S.follows[id];
   const money=[["Çmimi i parashikuar nga Komuna",p.plan,1,"grey"],["Oferta e kontraktorit (kontrata)",p.con,p.con/p.plan,"sky"],...(p.pay&&!p.mix?[["Paguar kontraktorit",p.paid,p.paid/p.plan,"blue"]]:[])];
-  const docs=[["Plani i buxhetit "+p.y,"Komuna e Prishtinës, PDF",true],["Njoftimi për kontratë","e-Prokurimi, PDF",p.st>=1],["Kontrata e nënshkruar","e-Prokurimi, PDF",p.st>=2],["Raporti i pranimit teknik","Drejtoria përgjegjëse, PDF",p.st===4]].filter(d=>d[2]);
   const body=`
    <div class="p-hero" style="${tone(c.c)}">${mosaic()}<span class="big-ic">${ic(c.i,28)}</span><h1>${p.t}</h1><p>${h.name}, ${c.l.toLowerCase()}, ${yrsP(p)}</p></div>
-   <div class="stepper" role="list" aria-label="Statusi i projektit">${(()=>{const k=stepOf(p);return ST.map((s,i)=>`<div role="listitem" class="${i<=k?"on":""} ${i===k?"cur":""}" style="--i:${i}"><i>${i<k||(i===k&&k===4)?ic("check",12):""}</i><span>${s}</span></div>`).join("")})()}</div>
+   <div class="sec"><h2>Rruga e projektit</h2></div>
+   ${tlHTML(p)}
    <div class="sec"><h2>Paratë</h2></div>
    <div class="card money">${money.map(([l,val,w,col],i)=>`<div class="fn-row"><span>${l}</span><b>${val?eur(val):p.fail?"—":"ende jo"}</b><div class="fn-bar"><i style="--w:${w.toFixed(3)};--c:var(--${col});--i:${i}"></i></div></div>`).join("")}</div>
    <p class="note">${p.fail?p.fail+". Kjo procedurë nuk përfundoi me kontratë.":p.mix?"Pagesat e këtij projekti në raportet e Komunës përfshijnë edhe kontrata të tjera, ndaj shuma për këtë kontratë nuk dihet saktë.":p.pay?"Burimi i pagesave: raportet financiare të Komunës së Prishtinës.":"Pagesat për këtë kontratë nuk janë publikuar ende."}</p>
-   <div class="sec"><h2>Afatet</h2></div>
-   <div class="card ilist"><div><span>Kontrata e nënshkruar</span><b>${p.sig||"pa të dhëna"}</b></div><div><span>Kohëzgjatja sipas kontratës</span><b>${p.dur?p.dur+" ditë":"pa të dhëna"}</b></div><div><span>Afati i përfundimit (i planifikuar)</span><b>${p.end||"pa të dhëna"}</b></div><div><span>Statusi</span><b>${(()=>{const past=p.end&&new Date(p.end.split(".").reverse().join("-"))<new Date();const g=stage(p);return p.fail?p.fail:g==="perfunduar"?(p.sup&&p.sup.ok?`Përfunduar: sipas raportit mbikëqyrës (${p.sup.m})`:`Përfunduar: kontraktori u pagua ${Math.round(p.paid/Math.max(1,p.con)*100)}% e kontratës (${p.done})`):g==="punim"?(p.end&&dt(p.end)>=TODAY?`Në zbatim: afati i kontratës ${p.end}`:"Në zbatim: Komuna po paguan në 2025–2026"):g==="panjohur"?(signed(p)?"Kontrata u dha; Certifikata e Pranimit Përfundimtar nuk publikohet, ndaj përfundimi nuk konfirmohet":"Tender pa vendim të publikuar në e-Prokurim"):"Në tenderim: pa vendim ende"})()}</b></div>${p.sup?`<div><span>Paguar sipas mbikëqyrjes (${p.sup.m})</span><b>${eur(p.sup.p)} nga ${eur(p.sup.v)}</b></div>`:""}</div>
-   <p class="note">Burimi: e-Prokurimi${p.sup?" dhe raportet mbikëqyrëse të Komunës":""}.${p.b52?` <a href="${p.b52}" target="_blank" rel="noopener">Njoftimi i kontratës</a>`:""}</p>
-   <div class="sec"><h2>Historia${p.rel?` (${p.rel.length+1} procedura)`:""}</h2></div>
-   ${histHTML(p)}
+   <div class="tl-src">${p.b52?`<a href="${p.b52}" target="_blank" rel="noopener">Njoftimi i kontratës (e-Prokurimi)</a>`:""}<a href="https://e-prokurimi.rks-gov.net" target="_blank" rel="noopener">e-Prokurimi</a>${p.pay?`<a href="https://prishtinaonline.com" target="_blank" rel="noopener">Raportet financiare të Komunës</a>`:""}</div>
+   ${p.rel?`<div class="sec"><h2>Të gjitha procedurat për këtë projekt (${p.rel.length+1})</h2></div>${histHTML(p)}`:""}
    <div class="sec"><h2>Për projektin</h2></div>
    <p class="pdesc">${p.d}</p>
-   <div class="card ilist"><div><span>Lagjja</span><b data-hoodname-p>${h.name}</b></div><div><span>Viti</span><b>${p.y}</b></div><div><span>Investitori</span><b>Komuna e Prishtinës${p.co?` (në bashkëpunim me ${esc(p.co)})`:""}</b></div><div><span>Kontraktori</span><b>${p.ctr}</b></div><div><span>Statusi</span><b>${ST[p.st]}</b></div></div>
-   <div class="sec"><h2>Para dhe pas</h2></div>
-   ${p.prog>0?`<div class="ba" role="group" aria-label="Krahasimi para dhe pas"><div class="ba-img">${scene(true,`var(--${c.c})`)}</div><div class="ba-img ba-before">${scene(false)}</div><div class="ba-line"><span>${ic("drag",20)}</span></div><span class="ba-lab l">Para</span><span class="ba-lab r">Pas</span><span class="ba-cap">Ilustrim. Fotot reale shtohen nga qytetarët dhe komuna.</span><input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Lëviz ndarësin para dhe pas"></div>`:`<div class="card ph-empty">${ic("camera",24)}<span>Fotot para dhe pas shtohen kur fillojnë punimet.</span></div>`}
-   <div class="sec"><h2>Dokumentet</h2></div>
-   <div class="card docs">${docs.map(d=>`<button class="docrow" data-act="doc">${ic("doc",20)}<span><b>${d[0]}</b><small>${d[1]}</small></span>${ic("chev",18)}</button>`).join("")}</div>
+   <div class="card ilist"><div><span>Lagjja</span><b data-hoodname-p>${h.name}</b></div><div><span>Viti</span><b>${p.y}</b></div><div><span>Investitori</span><b>Komuna e Prishtinës${p.co?` (në bashkëpunim me ${esc(p.co)})`:""}</b></div><div><span>Kontraktori</span><b>${p.ctr}</b></div></div>
    <div class="sec"><h2>Vendndodhja</h2></div>
    <button class="card loc-card" data-act="onmap:${p.id}"><svg viewBox="${(p.mx-170).toFixed(0)} ${(p.my-80).toFixed(0)} 340 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="mosaic" style="--gap:var(--surface)">${HOODS.map((hh,i)=>`<path class="cell t${i%6+1} ${hh.id===p.h?"me":""}" d="${CPATH[i]}" style="stroke-width:6"/>`).join("")}</g><g transform="translate(${p.mx} ${p.my}) scale(1.6)"><path d="M0 0C-3 -6 -13 -11 -13 -22a13 13 0 1 1 26 0C13 -11 3 -6 0 0z" fill="var(--gold)" stroke="#fff" stroke-width="2"/><circle cx="0" cy="-22" r="5" fill="#fff"/></g></svg><span>Shiko në hartë${ic("chev",18)}</span></button>
    <div class="p-actions"><button class="btn ${fol?"ghost":"primary"} block" data-act="follow:${p.id}">${ic("bell",18)}<span>${fol?"Po e ndjek":"Ndiq projektin"}</span></button></div>`;
   const el=openScreen({title:"Projekti",right:`<button class="ibtn ghost" data-act="share:${p.id}" aria-label="Shpërndaje">${ic("share",20)}</button>`,body});
-  bindBA(el);
+  runTL(el);
 }
 function scene(after,accent){
   const C=after?{sky:"#CFE8FA",b1:"#EAEFF7",b2:"#D3DCEB",win:"#9CC2EA",gr:"#C6CFD9",side:"#EEF1F5"}:{sky:"#CBCED3",b1:"#BABEC5",b2:"#A9AEB6",win:"#8D939B",gr:"#949AA1",side:"#ACB0B6"};
@@ -2306,7 +2333,7 @@ function setupPWA(){try{const icon=size=>{const c=document.createElement("canvas
   if(location.protocol.startsWith("http")){const m={name:"Lagjja",short_name:"Lagjja",description:"Lagjja jote, transparente.",start_url:location.href.split("#")[0],scope:location.href.split("#")[0].replace(/[^/]*$/,""),display:"standalone",orientation:"portrait",background_color:"#2448D8",theme_color:"#2448D8",lang:"sq",icons:[{src:i192,sizes:"192x192",type:"image/png"},{src:i512,sizes:"512x512",type:"image/png",purpose:"any maskable"}]};const l=document.createElement("link");l.rel="manifest";l.href=URL.createObjectURL(new Blob([JSON.stringify(m)],{type:"application/manifest+json"}));document.head.appendChild(l)}}catch(e){}}
 
 /* ================= Splash & onboarding ================= */
-function splash(){return new Promise(res=>{const sp=$("#splash");sp.innerHTML=`${mosaic({hl:S.onboarded?S.hood:"qendra",cls:"splash-mo",delays:true})}<div class="wordmark">Lagjja<small>Prishtina · v1.033</small></div>`;setTimeout(()=>{sp.classList.add("out");applyTheme();res();setTimeout(()=>sp.remove(),650)},RM?300:2050)})}
+function splash(){return new Promise(res=>{const sp=$("#splash");sp.innerHTML=`${mosaic({hl:S.onboarded?S.hood:"qendra",cls:"splash-mo",delays:true})}<div class="wordmark">Lagjja<small>Prishtina · v1.034</small></div>`;setTimeout(()=>{sp.classList.add("out");applyTheme();res();setTimeout(()=>sp.remove(),650)},RM?300:2050)})}
 const SLIDES=[
  {t:"Investimet në lagjen tënde",d:"Çka po punohet, çka ka përfunduar nga 2020 dhe çka vjen vitin e ardhshëm. Vetëm nga dokumentet zyrtare të Komunës.",art:`<svg viewBox="0 0 280 230" aria-hidden="true"><g class="ob-doc"><rect x="22" y="18" width="120" height="74" rx="14" fill="var(--surface)" stroke="var(--line)"/><rect x="38" y="36" width="64" height="8" rx="4" fill="var(--ink-3)" opacity=".5"/><rect x="38" y="52" width="88" height="6" rx="3" fill="var(--ink-3)" opacity=".25"/><rect x="38" y="64" width="72" height="6" rx="3" fill="var(--ink-3)" opacity=".25"/><circle cx="128" cy="24" r="12" fill="var(--green)"/><path d="M122 24l4 4 7-8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>${[60,96,78,128,158].map((h,i)=>`<rect class="ob-bar" style="--i:${i}" x="${34+i*46}" y="${206-h}" width="34" height="${h}" rx="9" fill="var(--blue)" opacity="${.3+i*.17}"/>`).join("")}<rect x="18" y="206" width="244" height="4" rx="2" fill="var(--dash)"/><g class="ob-coin"><circle cx="236" cy="40" r="28" fill="var(--gold)"/><text x="236" y="41" text-anchor="middle" dominant-baseline="middle" font-size="28" font-weight="800" fill="#fff" font-family="var(--display)">€</text></g></svg>`},
  {t:"Raporto një problem",d:"Fotografo dhe shëno vendin e problemit. Për tani, raportimi ruhet vetëm në telefonin tënd.",art:`<svg viewBox="0 0 280 230" aria-hidden="true"><g stroke="var(--bg)" stroke-width="7" stroke-linejoin="round"><path d="M30 34 128 20 138 104 44 120Z" fill="var(--t1)"/><path d="M146 20 250 40 240 114 152 104Z" fill="var(--t2)"/><path d="M44 128 138 112 148 170 58 180Z" fill="var(--t3)"/><path d="M154 112 238 122 230 176 160 174Z" fill="var(--coral-soft)"/></g><g class="ob-pin"><path transform="translate(196 150)" d="M0 0C-4 -8 -18 -15 -18 -30a18 18 0 1 1 36 0C18 -15 4 -8 0 0z" fill="var(--coral)" stroke="#fff" stroke-width="3"/><circle cx="196" cy="120" r="7" fill="#fff"/></g><line x1="40" y1="208" x2="240" y2="208" stroke="var(--dash)" stroke-width="4" stroke-linecap="round"/><line class="ob-line" x1="40" y1="208" x2="240" y2="208" stroke-linecap="round"/>${[0,1,2,3,4].map(i=>`<circle class="ob-dot" style="--i:${i}" cx="${40+i*50}" cy="208" r="9"/>`).join("")}</svg>`},
