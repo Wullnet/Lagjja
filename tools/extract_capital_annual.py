@@ -18,7 +18,7 @@ def run(pdf,out,year):
                 for k,(h,i) in enumerate(hd):
                     if pred(h):out.append((i,hd[k+1][1] if k+1<len(hd) else len(rows[0])))
                 return out
-            RB=reg(lambda h:h.startswith('Buxheti'));RS=reg(lambda h:h.startswith('Shpenz') or h.startswith('Totali i Shpenz'));RN=reg(lambda h:h.startswith('Përshkrimi'))
+            RB=reg(lambda h:h.startswith('Buxheti'));RM=reg(lambda h:h.startswith('Mbetja'));RS=reg(lambda h:h.startswith('Shpenz') or h.startswith('Totali i Shpenz'));RN=reg(lambda h:h.startswith('Përshkrimi'))
             if not RB or not RS:continue
             def val(r,R):
                 o=[]
@@ -37,6 +37,9 @@ def run(pdf,out,year):
                 name=' '.join(c for a,b in RN for c in r[a:b] if c and not NUM.fullmatch(c))
                 codes=re.findall(r'\b\d{5}\b',' '.join(r[:RN[0][0]] if RN else r[:1]))
                 bv=val(r,RB)[0];sv=[x for x in val(r,RS)]
+                if not bv and RM and len(RS)==1 and sv and sv[0] and len(codes)==1:  # buxheti mungon në nxjerrje: Buxheti = Shpenzimet + Mbetja (formula e raportit)
+                    mv=val(r,RM)[0]
+                    if mv:bv=[round(sv[0][0]+mv[0],2)]
                 if re.match(r'(TOTALI|GJITHSEJ|N[EË]NTOTAL)',re.sub(r'\s','',name).upper()) or re.match(r'(TOTALI|GJITHSEJ|N[EË]NTOTAL)',re.sub(r'\s','',joined).upper()):
                     allv=nums(' '.join(c for c in r if c and not c.endswith('%')))
                     tb=bv[0] if bv else (allv[0] if allv else None)

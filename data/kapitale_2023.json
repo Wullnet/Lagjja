@@ -72,7 +72,7 @@
  {
   "kodi": "52484",
   "drejtoria": "Drejtoria e Parqeve -18039",
-  "emri": "NDERTIMI I PARQEVE DHE HAPESIRAVE TE REJA PUBLIKE REKREATIVE",
+  "emri": "Ndërtimi i parqeve dhe hapësirave të reja publike rekreative në lagjen \" Kalabria\", Mati, Zona Qendër, \"Kodra e Trimave\", Barilevë, Drenoc, \"Gollaku\", \"Ulpiana\" -rr. \"Eqrem Çabej\"-Xhepat urban -Blloku",
   "buxheti": 3674058.78,
   "paguar": 1778978.15,
   "viti": 2023,
@@ -1350,6 +1350,16 @@
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2023"
  },
  {
+  "kodi": "53174",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350",
+  "emri": "Renovimi i rrjetit të ujësjellsit dhe kanalizimit në çerdhet \"Yllkat\" dhe \"Dielli\", sh 100,261.99",
+  "buxheti": 100261.99,
+  "paguar": 5727.0,
+  "viti": 2023,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2023"
+ },
+ {
   "kodi": "53336",
   "drejtoria": "Drejtoria e Arsimit - 92030-94350",
   "emri": "Ndërtimi i çerdhes \"Lulevera\"",
@@ -1420,11 +1430,51 @@
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2023"
  },
  {
+  "kodi": "53600",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350",
+  "emri": "Renovimi i shkollave fillore: \"Asim Vokshi\", \"Zenel Hajdini\", \"Nazim Gafurri\", \"N 1,950,504.38",
+  "buxheti": 1950504.38,
+  "paguar": 1324609.59,
+  "viti": 2023,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2023"
+ },
+ {
   "kodi": "53601",
   "drejtoria": "Drejtoria e Arsimit - 92030-94350",
   "emri": "Rregullimi i oborreve dhe terreneve sportive në shkollën \"Gjergj Fishta\" dhe \"Ali",
   "buxheti": 301715.1,
   "paguar": 255522.97,
+  "viti": 2023,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2023"
+ },
+ {
+  "kodi": "53602",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350",
+  "emri": "Blerja e pajisjeve për bibliotekat shkollore në shkollat \"Ismail Qemali\", \"Hasan Pr 378,969.00",
+  "buxheti": 378969.0,
+  "paguar": 378893.38,
+  "viti": 2023,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2023"
+ },
+ {
+  "kodi": "53607",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350",
+  "emri": "Pajisje, rekuizita sportive dhe pajisje tjera \"Ismail Qemajli\", \"Gjergj Fishta\", \"Faik 197,288.00",
+  "buxheti": 197288.0,
+  "paguar": 174608.2,
+  "viti": 2023,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2023"
+ },
+ {
+  "kodi": "53609",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350",
+  "emri": "Vendosja e kamerave të sigurisë: \"Meto Bajraktari\", \"Asim Vokshi\", \"Zenel Hajdin 224,000.00",
+  "buxheti": 224000.0,
+  "paguar": 98497.0,
   "viti": 2023,
   "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2023"
@@ -1440,6 +1490,16 @@
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2023"
  },
  {
+  "kodi": "53637",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350",
+  "emri": "Instalimi i ngrohjes qendrore në Meto Bajraktari,Asim Vokshi,Zenel Hajdini,Nazim 108,062.21",
+  "buxheti": 108062.21,
+  "paguar": 38016.64,
+  "viti": 2023,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2023"
+ },
+ {
   "kodi": "52717",
   "drejtoria": "Drejtoria e Arsimit - 92030-94350",
   "emri": "Ndërtimi i Liceut Artistik",
@@ -1450,11 +1510,31 @@
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2023"
  },
  {
+  "kodi": "53598",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350",
+  "emri": "Renovimi i shkollave të mesme: \"Sami Frasheri\", \"Hoxhë Kadri Prishtina\", \"Xhev 500,000.00",
+  "buxheti": 500000.0,
+  "paguar": 117151.32,
+  "viti": 2023,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2023"
+ },
+ {
   "kodi": "49682",
   "drejtoria": "Drejtoria e Arsimit - 92030-94350",
   "emri": "Renovimi i shkolles \"Gjin Gazulli\"",
   "buxheti": 399046.0,
   "paguar": 262862.42,
+  "viti": 2023,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2023"
+ },
+ {
+  "kodi": "51676",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350",
+  "emri": "Ndërtimi i sallave të edukatës fizike të SHF \"Gjergj Fishta\" dhe shkollës ekonomik 650,000.00",
+  "buxheti": 650000.0,
+  "paguar": 109178.99,
   "viti": 2023,
   "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2023"
@@ -1475,6 +1555,16 @@
   "emri": "Ndërtimi i shkollës së mesme \"7 Shtatori\"",
   "buxheti": 2200000.0,
   "paguar": 735166.46,
+  "viti": 2023,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2023"
+ },
+ {
+  "kodi": "53605",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350",
+  "emri": "PAJISJE (IT, SHKENCË) PËR KABINETE NË SHKOLLAT \"HOXHE KADRI P 471,781.00",
+  "buxheti": 471781.0,
+  "paguar": 126842.0,
   "viti": 2023,
   "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2023"

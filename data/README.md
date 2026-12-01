@@ -39,5 +39,5 @@ të 12 drejtorive. Raportet e viteve 2024 e më herët nuk janë të publikuara 
 # data/kapitale_vjetore.json, data/kapitale_2023.json, data/kapitale_2024.json (+2025 rifreskuar)
 Totalet zyrtare të pagesave kapitale 2020–2025, nga raportet financiare buxhetore vjetore (2022–2025, prishtina.rks-gov.net dhe
 prishtinaonline.com) dhe raporti TM-4 2021. Çdo raport përsërit 3 vitet e mëparshme me të njëjtat shifra.
-Listat e projekteve (`tools/extract_capital_annual.py`): 2024 dhe 2025 përputhen me totalin zyrtar; 2023 mbulon 94% të pagesave
-(një pjesë e tabelës së Arsimit nuk lexohet). Për 2020–2022 tabelat e PDF-ve nuk mund të pajtohen me totalet, ndaj ruhen vetëm totalet.
+Listat e projekteve (`tools/extract_capital_annual.py`): 2023, 2024 dhe 2025 përputhen me totalin zyrtar (kur buxheti mungon në
+nxjerrje, rikthehet me formulën e raportit: Buxheti = Shpenzimet + Mbetja). Për 2020–2022 tabelat e PDF-ve nuk mund të pajtohen me totalet, ndaj ruhen vetëm totalet.

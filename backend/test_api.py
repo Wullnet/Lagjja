@@ -27,3 +27,5 @@ def test_kapitale_2025(c):
 def test_kapitale_zyrtare(c):
     v={x['viti']:x for x in c.get('/capital/official').json()['vitet']};assert v[2024]['paguar']==56358577.25 and v[2020]['buxheti'] is None
     assert round(sum(x['paguar'] for x in c.get('/capital?year=2024').json()))==56358578
+def test_kapitale_2023_perputhet(c):
+    d=c.get('/capital?year=2023').json();assert round(sum(x['paguar'] for x in d))==37524476 and round(sum(x['buxheti'] for x in d))==86501200
