@@ -76,3 +76,10 @@ Lista zyrtare e rrugëve sipas Bashkësive Lokale (draft-rregullorja për BL, An
 të shkurtër ose të përgjithshëm (p.sh. "Fontana") nuk pranohen.
 # data/mbikeqyrja_palidhur.json
 Kontratat nga raportet mbikëqyrëse pa tender të gjetur në KRPP; shtohen si projekte kur lagjja njihet (14).
+
+# data/zka/ (raportet e auditimit 2020–2024) dhe data/zka_gjetjet.json
+Raportet vjetore të ZKA për Komunën e Prishtinës (Prishtina Online; teksti i trupit është i koduar me zhvendosje +29 dhe
+deshifrohet me `tools/zka_text.py`). `tools/extract_zka.py` nxjerr 47 gjetje për kontrata/projekte; `tools/link_zka.py`
+i lidh me projektet kur fraza e titullit gjendet në gjetje dhe tregon fjalinë përkatëse.
+# Periudha
+Nga v1.023 aplikacioni tregon vetëm projektet nga viti 2020 e tutje.

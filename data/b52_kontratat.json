@@ -628,5 +628,21 @@
 "muaj": null,
 "fillimi": null,
 "perfundimi": null
+},
+"ocds-uhzcmx-616-22-10557-5-2-1": {
+"b52": "https://e-prokurimi.rks-gov.net/SPIN_PROD/APPLICATION/IPN/DocumentManagement/DokumentPodaciFrm.aspx?id=2199904",
+"nenshkrimi": "14.11.2022",
+"dite": 10,
+"muaj": null,
+"fillimi": null,
+"perfundimi": null
+},
+"ocds-uhzcmx-616-23-10571-5-1-1": {
+"b52": "https://e-prokurimi.rks-gov.net/SPIN_PROD/APPLICATION/IPN/DocumentManagement/DokumentPodaciFrm.aspx?id=3346855",
+"nenshkrimi": "08.11.2024",
+"dite": 120,
+"muaj": null,
+"fillimi": null,
+"perfundimi": null
 }
 }

@@ -1,4 +1,4 @@
-# Lagjja: statusi i projektit (v1.019)
+# Lagjja: statusi i projektit (v1.023)
 
 Ky dokument shpjegon, në shqip të thjeshtë, çfarë ka aplikacioni, nga vijnë të dhënat dhe çfarë mbetet.
 

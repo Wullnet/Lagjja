@@ -10,6 +10,7 @@ def cat(t):
         if re.search(p,t):return k
 r=json.load(open('data/krpp_prishtina.json',encoding='utf-8'));out=[];seen=set()
 for x in r:
+    if x['data'][:4]<'2020':continue  # vetëm nga 2020
     t=n(x['titulli'])
     if x['kategoria']!='works' and not x['infrastrukture']:continue
     hs=[k for k,p in H.items() if re.search(p,t)];loc=None
@@ -32,6 +33,7 @@ s=open('www/index.html',encoding='utf-8').read()
 s=re.sub(r'const PROJECTS=\[.*?\];\n',lambda m:js+'\n',s,count=1,flags=re.S)
 city=[];seen2=set()
 for x in r:
+    if x['data'][:4]<'2020':continue
     if x['kategoria']!='works' and not x['infrastrukture']:continue
     if any(re.search(p,n(x['titulli'])) for p in H.values()):continue
     L0=geo.locate(x['titulli'],*GR);L=geo.official(x['titulli'],GR[2],L0) or L0

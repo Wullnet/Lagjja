@@ -63,7 +63,7 @@ for k,u in UN.items():
     if not hs:
         lo=geo.locate(u['emri'],*GR);L=geo.official(u['emri'],GR[2],lo) or lo
         if L and L.get('hood'):hs=[L['hood']]
-    if len(hs)!=1 or not u['vlera'] or u['vlera']<1000:continue
+    if len(hs)!=1 or not u['vlera'] or u['vlera']<1000 or u['viti']<2020:continue
     v=u['vlera'];done=u['perfunduar'] or u['paguar']>=0.95*v
     P.append({'id':'m'+re.sub(r'\W','',k),'t':u['emri'][:110],'h':hs[0],'c':next(c for c,r in CATS if re.search(r,t)),'y':u['viti'],'plan':round(v),'con':round(v),'paid':round(u['paguar']),'prog':0,
       'st':4 if done else 3,'ctr':(u['operatori'] or '')[:60],'d':'Burimi: raporti mbikëqyrës mujor i Drejtorisë së Investimeve Kapitale ('+u['muaji']+'). Tenderi në KRPP nuk u gjet.',
