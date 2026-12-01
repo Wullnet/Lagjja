@@ -1,5 +1,7 @@
 """Ndërton PROJECTS në www/index.html nga data/krpp_prishtina.json (vetëm projekte me lagje të përmendur qartë në titull)."""
-import json,re,unicodedata
+import json,re,unicodedata,sys,os
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import geo
+GR=geo.load()
 n=lambda s:unicodedata.normalize('NFKD',s.lower()).encode('ascii','ignore').decode()
 H={k:v['regex'] for k,v in json.load(open('data/hoods.json',encoding='utf-8')).items() if v['regex']}
 C=[('arsim',r'shkoll|cerdh|gjimnaz'),('shendet',r'shendet|ambulanc|qmf|spital'),('uje',r'kanaliz|uje|gyp'),('ndricim',r'ndri[cç]im'),('sport',r'sport|palestr|tribun|fush'),('gjelber',r'park|gjelb|lojra|lojer'),('rruge',r'.')]
@@ -10,13 +12,17 @@ r=json.load(open('data/krpp_prishtina.json',encoding='utf-8'));out=[];seen=set()
 for x in r:
     t=n(x['titulli'])
     if x['kategoria']!='works' and not x['infrastrukture']:continue
-    hs=[k for k,p in H.items() if re.search(p,t)]
+    hs=[k for k,p in H.items() if re.search(p,t)];loc=None
+    if not hs:
+        loc=geo.locate(x['titulli'],*GR)
+        if loc and loc['hood']:hs=[loc['hood']]
     if len(hs)!=1:continue
     con=x['vlera_dhenies'] or 0
     p={'id':'k'+x['ocid'][-14:],'t':re.sub(r'\s+',' ',x['titulli']).strip(' "“”')[:110],'h':hs[0],'c':cat(t),'y':int(x['data'][:4]),
        'plan':round(x['vlera_tenderit'] or con),'con':round(con),'paid':0,'prog':0,'st':2 if con else 1,
        'ctr':', '.join(x['fituesit'])[:60] if con else 'Në proces tenderimi',
-       'd':'Burimi: KRPP (e-Prokurimi), '+x['data']+'. Pagesat dhe realizimi fizik nuk publikohen në KRPP.'}
+       'd':'Burimi: KRPP (e-Prokurimi), '+x['data']+'.'+(' Lagjja u gjet nga rruga në titull ('+loc['rruga']+', OSM).' if loc else '')}
+    if loc:p.update(rr=loc['rruga'],lat=loc['lat'],lon=loc['lon'])
     if (p['t'],p['y']) in seen or not p['plan']:continue
     seen.add((p['t'],p['y']));out.append(p)
 js='const PROJECTS='+json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('},{','},\n{')+';'
@@ -26,6 +32,8 @@ city=[];seen2=set()
 for x in r:
     if x['kategoria']!='works' and not x['infrastrukture']:continue
     if any(re.search(p,n(x['titulli'])) for p in H.values()):continue
+    L=geo.locate(x['titulli'],*GR)
+    if L and L['hood']:continue
     v=x['vlera_tenderit'] or x['vlera_dhenies'] or 0;t=re.sub(r'\s+',' ',x['titulli']).strip(' "“”')[:100]
     if not v or (t,x['data'][:4]) in seen2:continue
     seen2.add((t,x['data'][:4]));city.append({'t':t,'y':int(x['data'][:4]),'v':round(v),'k':1 if x['vlera_dhenies'] else 0})
