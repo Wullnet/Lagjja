@@ -21,12 +21,13 @@ for r in ws.iter_rows(values_only=True):
     elif not hs:
         lo=geo.locate(name,*GR);L=geo.official(name,GR[2],lo) or lo
         if L and L.get('hood'):hs=[L['hood']]
-    out.append({'e':name[:140],'b':round(tot),'d':dr.title()[:60],'hs':sorted(set(hs))})
+    lo2=geo.locate(name,*GR);ll=[lo2['lat'],lo2['lon']] if lo2 and lo2.get('lat') else None
+    out.append({'e':name[:140],'b':round(tot),'d':dr.title()[:60],'hs':sorted(set(hs)),'ll':ll})
 json.dump(out,open(f'data/plan_{Y}.json','w',encoding='utf-8'),ensure_ascii=False,indent=0)
 s=open('www/index.html',encoding='utf-8').read()
-s=re.sub(r'const PLAN27=.*?;\n','const PLAN27='+json.dumps([[x['e'],x['b'],x['hs'],x['d']] for x in out],ensure_ascii=False,separators=(',',':'))+';\n',s,count=1,flags=re.S)
+s=re.sub(r'const PLAN27=.*?;\n','const PLAN27='+json.dumps([[x['e'],x['b'],x['hs'],x['d'],x['ll']] for x in out],ensure_ascii=False,separators=(',',':'))+';\n',s,count=1,flags=re.S)
 s=re.sub(r'const PLAN_YEAR=\d+;','const PLAN_YEAR=%d;'%Y,s,count=1)
 s=re.sub(r'const P27SRC=".*?";','const P27SRC='+json.dumps(SRC,ensure_ascii=False)+';',s,count=1)
 open('www/index.html','w',encoding='utf-8').write(s)
-print(len(out),'projekte kapitale 2027 | gjithsej €',round(sum(x['b'] for x in out)),'| me lagje',sum(1 for x in out if x['hs']))
+print(len(out),'projekte kapitale 2027 | gjithsej €',round(sum(x['b'] for x in out)),'| me lagje',sum(1 for x in out if x['hs']),'| me pozicion në hartë',sum(1 for x in out if x['ll']))
 for x in [x for x in out if x['hs']][:14]:print('  ',x['hs'],'|',x['e'][:70],'|',x['b'])
