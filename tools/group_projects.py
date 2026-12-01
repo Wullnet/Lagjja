@@ -41,7 +41,12 @@ for p in P:
         p['pay'].sort();p['paid']=sum(x[2] for x in p['pay'])
         con=p.get('con') or 0
         if con and p['paid']>con*1.15:p['mix']=1;p.pop('done',None)
-        elif con and p['paid']>=con*.95:p['done']=p['pay'][-1][0];p['st']=4
+        elif con and p['paid']>=con*.95:
+            cum=0
+            for yy,_,pd,_ in p['pay']:
+                cum+=pd
+                if cum>=con*.95:p['done']=yy;break
+            p['st']=4
     p.pop('sup',None)
     sp=SUP.get(OC.get(p['id']))
     if sp:
@@ -69,6 +74,11 @@ for k,u in UN.items():
       'st':4 if done else 3,'ctr':(u['operatori'] or '')[:60],'d':'Burimi: raporti mbikëqyrës mujor i Drejtorisë së Investimeve Kapitale ('+u['muaji']+'). Tenderi në KRPP nuk u gjet.',
       'sup':{'m':u['muaji'],'v':round(v),'p':round(u['paguar']),'pr':u['progresi'][:220],'op':u['operatori'],**({'ok':1} if done else {'open':1})},**({'done':'mbikëqyrja '+u['muaji']} if done else {})});added+=1
 print('nga raportet mbikëqyrëse pa tender, të shtuara:',added)
+# bashkëpunimi me institucione të tjera (vetëm nëse përmendet në titull/përshkrim)
+CO=re.compile(r'(?i)(?:në |ne )?bashk[eë](?:punim|financim)\w* (?:me |nga )?((?:ministri|qeveri|bashkimi evropian|kfw|usaid|undp|giz|banka bot)[^,.;)]{0,60})')
+for p in P:
+    m=CO.search(p['t']+' '+(p.get('d') or ''))
+    if m:p['co']=m.group(1).strip()
 # 3) grupimi
 used=set();out=[]
 for i,p in enumerate(P):

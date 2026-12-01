@@ -45,7 +45,12 @@ for p in P:
         p['paid']=sum(x[2] for x in p['pay'])
         con=p.get('con') or 0
         if con and p['paid']>con*1.15:p['mix']=1  # pagesat e linjës buxhetore përfshijnë edhe kontrata/faza të tjera
-        elif con and p['paid']>=con*.95:p['done']=p['pay'][-1][0];p['st']=4;done+=1
+        elif con and p['paid']>=con*.95:
+            cum=0
+            for yy,_,pd,_ in p['pay']:
+                cum+=pd
+                if cum>=con*.95:p['done']=yy;break
+            p['st']=4;done+=1
         elif p['paid']>0:p['st']=max(p['st'],3)
     x=R.get(p['id']);k=B52.get(x['ocid']) if x else None
     if k and k.get('nenshkrimi'):
