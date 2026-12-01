@@ -36,7 +36,7 @@ for p in P:
         fz=faza(e)
         if FZ and fz and FZ!=fz:continue
         sh=len(T&E);j=sh/len(T|E)
-        if sh>=2 and sh/len(T)>=.7 and sh/len(E)>=.5 and (h in (None,p['h'])) and (not TY or not EY or TY&EY):
+        if sh>=2 and sh/len(T)>=.8 and sh/len(E)>=.7 and (h in (None,p['h'])) and (not TY or not EY or TY&EY):
             if y not in best or j>best[y][0]:best[y]=(j,e,b,pd)
     for k in ('pay','done','sig','dur','end','mix','b52','fail','nt'):p.pop(k,None)
     p['paid']=0

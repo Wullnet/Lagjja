@@ -35,7 +35,7 @@ for p in P:
     for y,code,name,b,pd in ROWS:
         if y in old or y<p['y'] or y>endy+1:continue
         E=tok(name);EY=typ(name);sh=len(T&E)
-        if E and T and sh>=2 and sh/len(T)>=.7 and sh/len(E)>=.5 and (not TY or not EY or TY&EY):
+        if E and T and sh>=2 and sh/len(T)>=.8 and sh/len(E)>=.7 and (not TY or not EY or TY&EY):
             p.setdefault('pay',[]).append([y,round(b),round(pd),name[:90]]);old.add(y);found+=1
     if p.get('pay'):
         p['pay'].sort();p['paid']=sum(x[2] for x in p['pay'])
@@ -55,19 +55,8 @@ for p in P:
         if sp['perfunduar'] or (v and sp['paguar']>=0.95*v):p['done']='mbikëqyrja '+sp['muaji'];p['st']=4;p['sup']['ok']=1
         else:p['st']=3;p.pop('likely',None);p['sup']['open']=1
     tp={t for t,_ in p.get('nt',[])}
-    # Rregulla e përfundimit: kontratë e dhënë + afati i kaluar (ose 18 muaj nga dhënia kur afati mungon), pa anulim
+    # Pa hamendësime: asnjë status 'përfunduar' nga afati. Ruhen vetëm faktet (afati, pagesat, njoftimet).
     p.pop('likely',None);p.pop('stale',None)
-    x0=R0.get(p['id']) if 'R0' in globals() else None
-    if not p.get('fail') and not p.get('done') and not (p.get('sup') and p['sup'].get('open')) and not tp&{'B10','B11'}:
-        if p.get('con') or 'B52' in tp or 'B08' in tp:
-            if p.get('end'):e=datetime.datetime.strptime(p['end'],'%d.%m.%Y').date()
-            else:
-                d0=[datetime.datetime.strptime(d,'%d.%m.%Y').date() for t,d in p.get('nt',[]) if t in ('B52','B08')]
-                e=(max(d0) if d0 else datetime.date(p['y'],12,31))+datetime.timedelta(days=548)
-            if e<today and not (p.get('pay') and p['paid']<0.95*(p.get('con') or 1) and p['pay'][-1][0]>=2025):p['likely']=1;p['st']=4;likely+=1
-        else:
-            d0=[datetime.datetime.strptime(d,'%d.%m.%Y').date() for t,d in p.get('nt',[]) if t=='B05'] or [datetime.date(p['y'],6,30)]
-            if (today-max(d0)).days>365:p['stale']=1
 # 2b) kontratat nga raportet mbikëqyrëse pa tender të lidhur: shtohen si projekte kur lagjja njihet
 import sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import geo
 HD=json.load(open('data/hoods.json',encoding='utf-8'));GR=geo.load();added=0

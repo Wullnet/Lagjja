@@ -83,3 +83,10 @@ deshifrohet me `tools/zka_text.py`). `tools/extract_zka.py` nxjerr 47 gjetje pë
 i lidh me projektet kur fraza e titullit gjendet në gjetje dhe tregon fjalinë përkatëse.
 # Periudha
 Nga v1.023 aplikacioni tregon vetëm projektet nga viti 2020 e tutje.
+
+# Statusi sipas fakteve (v1.026) dhe ligji
+Pa hamendësime: "Përfunduar" vetëm kur raportet e Komunës (financiare ose mbikëqyrëse) tregojnë pagesë ≥95% të kontratës.
+Sipas Doracakut të KRPP për menaxhimin e kontratave (2024, data/doracaku_menaxhimi_kontratave_2024.pdf): kontrata konsiderohet e
+realizuar plotësisht vetëm me Certifikatën e Pranimit Përfundimtar (lëshohet brenda 30 ditëve pas skadimit të periudhës së garancisë);
+kjo certifikatë nuk publikohet në e-Prokurim. Kontratat e nënshkruara publikohen me njoftimin B52. Dëmet e likuiduara: maks. 10%.
+Kontratat pa konfirmim pagese shfaqen "Pa konfirmim"; tenderët pa vendim mbi 12 muaj, gjithashtu.
