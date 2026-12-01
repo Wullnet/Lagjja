@@ -24,6 +24,10 @@ for y,f in ((2021,'data/raporti_financiar_2021_vjetor.pdf'),(2022,'data/raporti_
 s=open('www/index.html',encoding='utf-8').read()
 P=json.loads(re.search(r'const PROJECTS=(\[.*?\]);\n',s,re.S).group(1))
 today=datetime.date(2026,12,1);found=likely=0
+import os
+SUP=json.load(open('data/mbikeqyrja_lidhur.json',encoding='utf-8')) if os.path.exists('data/mbikeqyrja_lidhur.json') else {}
+OC={('k'+x['ocid'][-14:]):x['ocid'] for x in json.load(open('data/krpp_prishtina.json',encoding='utf-8'))}
+nsup=0
 for p in P:
     T=tok(p['t']);TY=typ(p['t']);old={x[0] for x in p.get('pay',[])}
     if p.get('fail'):continue
@@ -38,8 +42,15 @@ for p in P:
         con=p.get('con') or 0
         if con and p['paid']>con*1.15:p['mix']=1;p.pop('done',None)
         elif con and p['paid']>=con*.95:p['done']=p['pay'][-1][0];p['st']=4
+    p.pop('sup',None)
+    sp=SUP.get(OC.get(p['id']))
+    if sp:
+        nsup+=1;v=sp['vlera'] or p.get('con') or 0
+        p['sup']={'m':sp['muaji'],'v':round(v),'p':round(sp['paguar']),'pr':sp['progresi'][:220],'op':sp['operatori']}
+        if sp['perfunduar'] or (v and sp['paguar']>=0.95*v):p['done']='mbikëqyrja '+sp['muaji'];p['st']=4;p['sup']['ok']=1
+        else:p['st']=3;p.pop('likely',None);p['sup']['open']=1
     tp={t for t,_ in p.get('nt',[])}
-    if not p.get('done') and not p.get('mix') and p.get('end') and 'B52' in tp and not tp&{'B10','B11'}:
+    if not p.get('done') and not p.get('mix') and not p.get('sup') and p.get('end') and 'B52' in tp and not tp&{'B10','B11'}:
         e=datetime.datetime.strptime(p['end'],'%d.%m.%Y').date()
         if (today-e).days>730:p['likely']=1;p['st']=4;likely+=1
 # 3) grupimi
@@ -54,11 +65,11 @@ for i,p in enumerate(P):
         if T and U and len(T&U)/len(T|U)>=.75 and typ(p['t'])==typ(q['t']) and faza(p['t'])==faza(q['t']):grp.append(j)
     if grp:
         rel=[P[j] for j in grp];used.update(grp)
-        p['rel']=[{k:q[k] for k in ('id','t','y','plan','con','st','fail','nt','sig','end','paid','pay','done','likely','b52') if k in q} for q in rel]
+        p['rel']=[{k:q[k] for k in ('id','t','y','plan','con','st','fail','nt','sig','end','paid','pay','done','likely','b52','sup') if k in q} for q in rel]
     out.append(p)
 js='const PROJECTS='+json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('},{','},\n{')+';\n'
 s=re.sub(r'const PROJECTS=\[.*?\];\n',lambda m:js,s,count=1,flags=re.S)
 open('www/index.html','w',encoding='utf-8').write(s)
-print('rreshta të validuar në raportet 2021–22:',len(ROWS),'| pagesa të reja:',found,'| me gjasë të përfunduar:',likely,'| projekte pas bashkimit:',len(out),'nga',len(P))
+print('me raport mbikëqyrës:',nsup);print('rreshta të validuar në raportet 2021–22:',len(ROWS),'| pagesa të reja:',found,'| me gjasë të përfunduar:',likely,'| projekte pas bashkimit:',len(out),'nga',len(P))
 for p in out:
     if p.get('rel'):print('  ',p['t'][:50],p['y'],'+',[(q['y'],q['plan']) for q in p['rel']])

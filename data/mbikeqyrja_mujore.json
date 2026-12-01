@@ -1,0 +1,4216 @@
+{
+"616-17-60-5-2-1": [
+{
+"muaji": "2018-06",
+"emri": "Ndërtimi i disa rrugëve me kubze betoni në Hajvali",
+"vlera": 359351.97,
+"operatori": "NTP ”REXHA COM”",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 300000.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2018-07",
+"emri": "Ndërtimi i disa rrugëve me kubze betoni në Hajvali",
+"vlera": 359351.97,
+"operatori": "N.T.P ”REXHA COM”",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 300000.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2018-08",
+"emri": "Ndërtimi i rrugës në fshatin Barilevë",
+"vlera": 324457.38,
+"operatori": "NNP ”SOPI”",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+71567.22
+],
+"paguar": 321567.22,
+"progresi": "Punimet janë zhvilluar në bazë të planit dinamik të paraparë, duke i pasur parasysh pengesat e fshatarëve gjate realizimit të punimeve.",
+"perfunduar": false
+},
+{
+"muaji": "2018-09",
+"emri": "Ndërtimi i disa rrugëve me kubze betoni në Hajvali",
+"vlera": 359351.97,
+"operatori": "NTP ”REXHA COM”",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 300000.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2018-10",
+"emri": "Ndërtimi i disa rrugëve me kubze betoni në Hajvali",
+"vlera": 359351.97,
+"operatori": "NTP ”REXHA COM”",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 300000.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2018-11",
+"emri": "Ndërtimi i disa rrugëve me kubze betoni në Hajvali",
+"vlera": 359351.97,
+"operatori": "NTP ”REXHA COM”",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 300000.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2018-12",
+"emri": "Ndërtimi i disa rrugëve me kubze betoni në Hajvali",
+"vlera": 359351.97,
+"operatori": "NTP ”REXHA COM”",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+54979.02
+],
+"paguar": 354979.02,
+"progresi": "",
+"perfunduar": false
+}
+],
+"616-17-87-5-2-1": [
+{
+"muaji": "2018-06",
+"emri": "Ndërtimi i disa rrugëve dhe i kanalizimit fekal dhe atmosferik, në krahun e djathtë dhe të majtë të rrugës “Bajram Bahtiri” në Prishtinë",
+"vlera": 286655.32,
+"operatori": "SHPK “Gerlica Company”",
+"situacionet": [
+50000.0,
+50000.0
+],
+"paguar": 100000.0,
+"progresi": "Punimet janë duke u zhvilluar në bazë të planit dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2018-07",
+"emri": "Ndërtimi i disa rrugëve dhe i kanalizimit fekal dhe atmosferik në krahun e djathtë dhe të majtë të rrugës “Bajram Bahtiri” në Prishtinë",
+"vlera": 286655.32,
+"operatori": "SHPK “Gerlica Company”",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 150000.0,
+"progresi": "Punimet janë duke u zhvilluar në bazë të planit dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2018-08",
+"emri": "Ndërtimi i disa rrugëve dhe i kanalizimit fekal dhe atmosferik në krahun e djathtë dhe të majtë të rrugës “Bajram Bahtiri” në Prishtinë",
+"vlera": 286655.32,
+"operatori": "SHPK “Gerlica Company”`",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 200000.0,
+"progresi": "Punimet jane duke u zhvilluar në bazë të planit dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2018-09",
+"emri": "Ndërtimi i disa rrugëve dhe i kanalizimit fekal dhe atmosferik në krahun e djathtë dhe të majtë të rrugës “Bajram Bahtiri” në Prishtinë",
+"vlera": 286655.32,
+"operatori": "SHPK “Gerlica Company”",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 200000.0,
+"progresi": "Punimet janë duke u zhvilluar në bazë të planit dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2018-10",
+"emri": "Ndërtimi i disa rrugëve dhe i kanalizimit fekal dhe atmosferik në krahun e djathtë dhe të majtë të rrugës “Bajram Bahtiri” në Prishtinë",
+"vlera": 286655.32,
+"operatori": "SHPK “Gerlica Company”",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 250000.0,
+"progresi": "Punimet janë duke u zhvilluar në bazë të planit dinamik",
+"perfunduar": false
+},
+{
+"muaji": "2018-11",
+"emri": "Ndërtimi i disa rrugëve dhe i kanalizimit fekal dhe atmosferik në krahun e djathtë dhe të majtë të rrugës “Bajram Bahtiri” në Prishtinë",
+"vlera": 286655.32,
+"operatori": "SHPK “Gerlica Company”",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 250000.0,
+"progresi": "Punimet janë duke u zhvilluar në bazë të planit dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2018-12",
+"emri": "Ndërtimi i disa rrugëve dhe i kanalizimit fekal dhe atmosferik në krahun e djathtë dhe të majtë të rrugës “Bajram Bahtiri” në Prishtinë",
+"vlera": 286655.32,
+"operatori": "SHPK “Gerlica Company”",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+31602.51
+],
+"paguar": 281602.51,
+"progresi": "Punimet jane duke u zhvilluar ne baze te planit dinamik",
+"perfunduar": false
+}
+],
+"616-17-132-5-2-1": [
+{
+"muaji": "2018-06",
+"emri": "Rindërtimi, sanimi dhe zgjerimi i disa rrugëve sekondare në territorrin e komunës së Prishtinës",
+"vlera": 247853.52,
+"operatori": "NTP ”Bashkimi” dhe NPSH “Bageri”",
+"situacionet": [
+11198.4,
+20316.6,
+50000.0
+],
+"paguar": 81515.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2018-07",
+"emri": "Rindërtimi , sanimi dhe zgjerimi i disa rrugëve sekondare në territorrin e komunës së Prishtinës",
+"vlera": 247853.52,
+"operatori": "NTP ”Bashkimi” dhe NPSH “Bageri”",
+"situacionet": [
+11198.4,
+20316.6,
+50000.0
+],
+"paguar": 81515.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2018-08",
+"emri": "Rindërtimi, sanimi dhe zgjerimi i disa rrugëve sekondare në territorrin e Komunës së Prishtinës",
+"vlera": 247853.52,
+"operatori": "NTP ”Bashkimi” dhe NPSH “Bageri”",
+"situacionet": [
+11198.4,
+20316.6,
+50000.0,
+18400.0
+],
+"paguar": 99915.0,
+"progresi": "- Kemi kerkuar nga operatori që të rritet kapacitetin dinamik te punimeve, gjegjësisht hapje në shumë fronte të punishteve në terren.",
+"perfunduar": false
+},
+{
+"muaji": "2018-09",
+"emri": "Rindërtimi, sanimi dhe zgjerimi i disa rrugëve sekondare në territorrin e komunës së Prishtinës",
+"vlera": 247853.52,
+"operatori": "NTP ” Bashkimi”, NPSH “Bageri”",
+"situacionet": [
+11198.4,
+20316.6,
+50000.0,
+18400.0
+],
+"paguar": 99915.0,
+"progresi": "- Kemi kerkuar nga operatori që të rritë kapacitetin dinamik të punimeve, gjegjësisht hapje në shumë fronte të punishteve në terren.",
+"perfunduar": false
+},
+{
+"muaji": "2018-10",
+"emri": "Rindërtimi, sanimi dhe zgjerimi i disa rrugëve sekondare në territorrin e komunës së Prishtinës",
+"vlera": 247853.52,
+"operatori": "NTP ”Bashkimi” dhe NPSH “Bageri”",
+"situacionet": [
+11198.4,
+20316.6,
+50000.0,
+18400.0,
+71850.0
+],
+"paguar": 171765.0,
+"progresi": "- Kemi kërkuar nga operatori që të rritë kapacitetin dinamik të punimeve, gjegjësisht hapje në shumë fronte të punishteve në terren.",
+"perfunduar": false
+},
+{
+"muaji": "2018-11",
+"emri": "Rindërtimi, sanimi dhe zgjerimi i disa rrugëve sekondare në territorrin e Komunës së Prishtinës",
+"vlera": 247853.52,
+"operatori": "NTP ”Bashkimi” dhe NPSH “Bageri”",
+"situacionet": [
+11198.4,
+20316.6,
+50000.0,
+18400.0,
+71850.0,
+40855.2
+],
+"paguar": 212620.2,
+"progresi": "",
+"perfunduar": false
+}
+],
+"616-17-114-2-2-1": [
+{
+"muaji": "2018-06",
+"emri": "Hartimi i projekteve të infrastrukturës rrugore në Prishtinë",
+"vlera": 192.0,
+"operatori": "“3D Project’’, Prishtinë",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Parashihen vonesa në projekt, për shkak të kontestimeve të mundëshme nga komuniteti i këtyre vendbanimeve. 45",
+"perfunduar": false
+}
+],
+"616-17-110-5-2-1": [
+{
+"muaji": "2018-06",
+"emri": "Sanimi i dyshemesë urbane të sheshit “Adem Jashari’’",
+"vlera": 311853.0,
+"operatori": null,
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet jane duke u zhvilluar në bazë të planit dinamik",
+"perfunduar": false
+}
+],
+"616-17-2026-5-2-1": [
+{
+"muaji": "2018-06",
+"emri": "Rregullimi i oborrit të objekteve me banim social në Hajvali",
+"vlera": 196579.09,
+"operatori": "OE ”Delta-Ing” SHPK, Prishtinë",
+"situacionet": [
+260.4
+],
+"paguar": 260.4,
+"progresi": "- Punët kanë përfunduar dhe është duke u bër pastrami i terenit",
+"perfunduar": true
+},
+{
+"muaji": "2018-07",
+"emri": "Rregullimi i oborrit të objekteve me banim social në Hajvali",
+"vlera": 196579.09,
+"operatori": "OE. ”Delta-Ing” SHPK, Prishtinë",
+"situacionet": [
+260.4
+],
+"paguar": 260.4,
+"progresi": "- Punimet janë përfunduar me dinamikën e paraparë me kontratë.",
+"perfunduar": true
+}
+],
+"616-17-53-5-2-1": [
+{
+"muaji": "2018-06",
+"emri": "Ndërtimi i rrugës në fshatin Hajkobillë, lagjja “Taliri",
+"vlera": 70153.05,
+"operatori": "OE NTP ”Bashkimi ”, nga Koliqi - Prishtinë",
+"situacionet": [],
+"paguar": 0,
+"progresi": "- Projekti është duke u realizuar sipas planit dinamik. 53 54",
+"perfunduar": false
+},
+{
+"muaji": "2018-07",
+"emri": "Ndërtimi i rrugës në fshatin Hajkobillë, lagjja “Taliri",
+"vlera": 70153.05,
+"operatori": "OE NTP ”Bashkimi ”, Koliqi, Prishtinë",
+"situacionet": [
+153.05
+],
+"paguar": 153.05,
+"progresi": "- Projekti është realizuar sipas planit dinamik të paraparë me kontratë. 80 81",
+"perfunduar": false
+}
+],
+"616-17-95-5-2-1": [
+{
+"muaji": "2018-06",
+"emri": "Rregullimi i rrugeve \"Reshat Maliqi\", \"27 N[ntori\" dhe te Trafoja, si dhe rregullimi i infrastruktur[s n[ rruget \"Aziz Kelmendi\", \"Malush Kosova\" dhe ",
+"vlera": 341901.86,
+"operatori": "“Kema Company” SHPK , adresa QMI – Lipjan",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet janë duke u zhvilluar me një dinamikë mjaft të dobët, përkundër rekomandimeve dhe vërejtjeve të ekipit mbikëqyrës. 55 56",
+"perfunduar": false
+},
+{
+"muaji": "2018-08",
+"emri": "Rregullimi i rrugëve: \"Reshat Maliqi\", \"27 Nentori\" dhe te Trafoja, si dhe rregullimi i infrastrukturës në rrugët: \"Aziz Kelmendi\", \"Malush Kosova\" dh",
+"vlera": 341901.86,
+"operatori": "“Kema Company” SHPK, adresa QMI – Lipjan",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet janë duke u zhvilluar me një dinamikë mjaft të dobët, përkundër rekomandimeve dhe vërejtjeve të ekipit mbikqyrës. 102",
+"perfunduar": false
+},
+{
+"muaji": "2018-09",
+"emri": "Rregullimi i rrugeve \"Reshat Maliqi\", \"27 Nentori\" dhe te Trafoja, si dhe rregullimi i infrastrukturës në rrugët \"Aziz Kelmendi\", \"Malush Kosova\" dhe ",
+"vlera": 341901.86,
+"operatori": "“Kema Company” SHPK, adresa QMI – Lipjan",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Punimet janë duke u zhvilluar me një dinamikë mjaft të dobët, përkundër rekomandimeve dhe vërejtjeve të ekipit mbikqyrës. 61",
+"perfunduar": false
+},
+{
+"muaji": "2019-03",
+"emri": "Rregullimi i rrugeve \"Reshat Maliqi\", \"27 Nentori\" dhe te trafoja, si dhe rregullimi i infrastruktures n[ rruget \"Aziz Kelmendi\", \"Malush Kosova\" dhe ",
+"vlera": 341901.86,
+"operatori": "“Kema Company” SHPK, adresa QMI – Lipjan",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Punimet janë duke u zhvilluar me një dinamikë mjaft të dobët, për kundër rekomandimeve dhe vërejtjeve të ekipit mbikqyrës. 22 23",
+"perfunduar": false
+}
+],
+"616-17-75-5-2-1": [
+{
+"muaji": "2018-06",
+"emri": "Ndërtimi i disa rrugëve me kubza betoni në Veternik, Kalabri dhe Hajvali",
+"vlera": 325648.0,
+"operatori": "OE: NNTPP “Gashi Ing“ nga Suhareka.",
+"situacionet": [],
+"paguar": 0,
+"progresi": "- Projekti është duke u realizuar sipas planit dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2018-07",
+"emri": "Ndërtimi i disa rrugëve me kubze betoni në Veternik, Kalabri dhe Hajvali",
+"vlera": 325648.0,
+"operatori": "OE: NNTPP “Gashi Ing“ nga Suhareka.",
+"situacionet": [],
+"paguar": 0,
+"progresi": "- Projekti është duke u realizuar sipas planit dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2018-08",
+"emri": "Ndërtimi i disa rrugëve me kubze betoni në Veternik, Kalabri dhe Hajvali",
+"vlera": 325648.0,
+"operatori": "OE: NNTPP “Gashi Ing“ Suharekë.",
+"situacionet": [],
+"paguar": 0,
+"progresi": "- Projekti është duke u realizuar sipas planit dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2018-09",
+"emri": "Ndërtimi i disa rrugëve me kubze betoni në Veternik, Kalabri dhe Hajvali",
+"vlera": 325648.0,
+"operatori": "OE NNTPP “Gashi Ing“ nga Suhareka.",
+"situacionet": [],
+"paguar": 0,
+"progresi": "- Projekti është realizuar sipas planit dinamik.",
+"perfunduar": false
+}
+],
+"616-17-138-5-1-1": [
+{
+"muaji": "2018-06",
+"emri": "Ndërtimi i rrugës dhe trotuareve në fshatin Drenovc",
+"vlera": 367972.12,
+"operatori": null,
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "61",
+"perfunduar": false
+},
+{
+"muaji": "2018-08",
+"emri": "Ndërtimi i rrugës dhe trotuareve në fshatin Drenovc",
+"vlera": 367972.12,
+"operatori": null,
+"situacionet": [
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 150000.0,
+"progresi": "103",
+"perfunduar": false
+},
+{
+"muaji": "2018-09",
+"emri": "Ndërtimi i rrugës dhe trotuareve në fshatin Drenovc",
+"vlera": 367972.12,
+"operatori": null,
+"situacionet": [
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 150000.0,
+"progresi": "63",
+"perfunduar": false
+},
+{
+"muaji": "2018-10",
+"emri": "Ndërtimi i rrugës dhe trotuareve në fshatin Drenovc",
+"vlera": 367972.12,
+"operatori": null,
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 200000.0,
+"progresi": "Tash për tash punimet nuk janë duke u zhvilluar, për shkak të problemeve në projekt, për këtë është njoftuar drejtori i DIKMK-së.",
+"perfunduar": false
+},
+{
+"muaji": "2019-03",
+"emri": "Ndërtimi i rrugës dhe trotuareve në fshatin Drenovc",
+"vlera": 367972.12,
+"operatori": null,
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 250000.0,
+"progresi": "Punimet kanë rifilluar në vitin 2019. 24 25",
+"perfunduar": false
+}
+],
+"616-16-72-5-2-1": [
+{
+"muaji": "2018-06",
+"emri": "Implementimi i projektit “Bllok pas blloku” në lagjen “Bregu i Diellit",
+"vlera": 166274.11,
+"operatori": null,
+"situacionet": [
+50002.8,
+50000.02,
+10340.0
+],
+"paguar": 110342.82,
+"progresi": "Jemi në pritje të përgjigjes nga Zyra e Prokurimit. 62",
+"perfunduar": false
+},
+{
+"muaji": "2018-08",
+"emri": "Implementimi i projektit “Bllok pas blloku” në Bregun e Diellit",
+"vlera": 166274.11,
+"operatori": null,
+"situacionet": [
+50002.8,
+50000.02,
+10340.0
+],
+"paguar": 110342.82,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2018-09",
+"emri": "Implementimi i projektit “Bllok pas blloku” në lagjen “Bregu i Diellit",
+"vlera": 166274.11,
+"operatori": null,
+"situacionet": [
+50002.8,
+50000.02,
+10340.0
+],
+"paguar": 110342.82,
+"progresi": "Përkundër vendimit nga Zyra e prokurimit për ndërprerje të kontratës, për shkak të paraqitjes së defekteve në cilësi , deri në evitimin e tyre nuk mund ta përmbyllim kontratën. 62",
+"perfunduar": false
+},
+{
+"muaji": "2018-10",
+"emri": "Implementimi i projektit “Bllok pas blloku”, n[ lagjen “Bregu i Diellit",
+"vlera": 166274.11,
+"operatori": null,
+"situacionet": [
+50002.8,
+50000.02,
+10340.0
+],
+"paguar": 110342.82,
+"progresi": "Jemi duke përmbyllur kontratën. 81 82",
+"perfunduar": false
+},
+{
+"muaji": "2018-12",
+"emri": "Implementimi i projektit “Bllok pas blloku” në lagjen “Bregu i Diellit",
+"vlera": 166274.11,
+"operatori": null,
+"situacionet": [
+50002.8,
+50000.02,
+10340.0,
+42276.63
+],
+"paguar": 152619.45,
+"progresi": "Është përmbyllur kjo kontratë. 48 49",
+"perfunduar": false
+}
+],
+"616-15-236-5-1-1": [
+{
+"muaji": "2018-06",
+"emri": "Ndërtimi i urave në pjesën perëndimore të Unazës qendrore",
+"vlera": 1969163.08,
+"operatori": "O.E. “REXHA” SH.P.K.-Prishtinë",
+"situacionet": [
+390.0
+],
+"paguar": 390.0,
+"progresi": "-Dogana është rrënuar pjesërisht, sepse pengon trafo e KEDS-it dhe disa kabllo nëntoksore. Jemi duke pritur zgjidhje nga KEDS-i.",
+"perfunduar": false
+},
+{
+"muaji": "2018-07",
+"emri": "Ndërtimi i urave në pjesën perëndimore të Unazës qendrore",
+"vlera": 1969163.08,
+"operatori": "OE “REXHA” SHPK, Prishtinë",
+"situacionet": [
+406.0,
+976.61
+],
+"paguar": 1382.61,
+"progresi": "-Dogana është rrënuar pjesërisht, sepse pengon trafo e KEDS-it dhe disa kabllo nëntoksore dhe jemi duke pritur zgjidhje nga KEDS-i.",
+"perfunduar": false
+},
+{
+"muaji": "2018-08",
+"emri": "Ndërtimi I Urave ne pjesen përendimore te Unazës Qendrore",
+"vlera": 1969163.08,
+"operatori": "OE “REXHA” SHPK Prishtinë",
+"situacionet": [
+406.0,
+976.61
+],
+"paguar": 1382.61,
+"progresi": "-Dogana është rrënuar jo krejtësisht, sepse pengon trafo e KEDS-it dhe disa kabllo nëntoksore, dhe jemi duke pritur zgjidhje nga KEDS.",
+"perfunduar": false
+},
+{
+"muaji": "2018-09",
+"emri": "Ndërtimi i urave në pjesën perëndimore të Unazës qendrore.",
+"vlera": 1969163.08,
+"operatori": "OE “REXHA” SHPK, Prishtinë",
+"situacionet": [],
+"paguar": 0,
+"progresi": "-Dogana nuk është rrënuar krejtësisht, sepse pengon trafo e KEDS dhe disa kabllo nëntoksore. Jemi duke pritur zgjidhje nga KEDS.",
+"perfunduar": false
+},
+{
+"muaji": "2018-10",
+"emri": "Ndërtimi i urave në pjesën perëndimore të Unazës qendrore",
+"vlera": 1969163.08,
+"operatori": "OE “REXHA” SHPK, Prishtinë",
+"situacionet": [
+406.0,
+976.61
+],
+"paguar": 1382.61,
+"progresi": "- Ura 74 m’, është duke u përfunduar mbushja, ashtu që të përgatitet për betonim, izolim dhe asfaltim.",
+"perfunduar": true
+},
+{
+"muaji": "2018-11",
+"emri": "Ndërtimi i urave në pjesën perëndimore të Unazës qendrore",
+"vlera": 1969163.08,
+"operatori": "OE “REXHA” SHPK Prishtinë",
+"situacionet": [
+406.0,
+976.61
+],
+"paguar": 1382.61,
+"progresi": "Ura 74 m’ është duke u përfunduar mbushja, ashtu që të përgatitet për betonim, izolim dhe asfaltim.",
+"perfunduar": true
+},
+{
+"muaji": "2018-12",
+"emri": "Ndërtimi i urave në pjesen perëndimore të Unazës qendrore",
+"vlera": 1969163.08,
+"operatori": "OE “REXHA” SHPK, Prishtinë",
+"situacionet": [
+406.0,
+976.61
+],
+"paguar": 1382.61,
+"progresi": "Ura 74 m’, është duke u përfunduar mbushja, ashtu që të përgatitet për betonim, izolim dhe asfaltim.",
+"perfunduar": true
+},
+{
+"muaji": "2019-03",
+"emri": "Ndërtimi i urave në pjesën perëndimore të Unazës qendrore",
+"vlera": 1969163.08,
+"operatori": "OE “REXHA” SHPK, Prishtinë",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Ura 74 m’ është duke u përfunduar mbushja, ashtu që të përgatitet për betonim, Izolim dhe asfaltim.",
+"perfunduar": true
+}
+],
+"616-17-106-5-2-1": [
+{
+"muaji": "2018-06",
+"emri": "Ndërtimi i infrastrukturës në disa rrugë të fshatit Sinidoll, Bardhosh, Bërnicë dhe lagjja “Kodra e Trimave” në Prishtinë.",
+"vlera": 283470.5,
+"operatori": "OE: N.NT.P.P. “Gashi Ing“ nga Suhareka.",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "- Projekti është duke u realizuar sipas planit dinamik. 66 67",
+"perfunduar": false
+},
+{
+"muaji": "2018-07",
+"emri": "Ndërtimi i infrastrukturës në disa rrugë të fshatrave Sinidoll, Bardhosh, Bërnicë dhe lagjja “Kodra e Trimave” Prishtinë.",
+"vlera": 283470.5,
+"operatori": "OE: NNTPP “Gashi Ing“ nga Suhareka.",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "- Projekti është duke u realizuar sipas planit dinamik. 78 79",
+"perfunduar": false
+},
+{
+"muaji": "2018-08",
+"emri": "Ndërtimi i infrastrukturës në disa rrugë të fshatit Sinidoll,Bardhosh,Bërnicë dhe kodra e trimave” – Prishtinë.",
+"vlera": 283470.5,
+"operatori": "OE: NNTPP “Gashi Ing“, Suharekë",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "- Projekti është duke u realizuar sipas planit dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2018-09",
+"emri": "Ndërtimi i infrastrukturës në disa rrugë të fshatrave Sinidoll, Bardhosh, Bërnicë dhe lagjja “Kodra e Trimave” në Prishtinë.",
+"vlera": 283470.5,
+"operatori": "OE NNTPP “Gashi Ing“ nga Suhareka.",
+"situacionet": [],
+"paguar": 0,
+"progresi": "- Projekti është duke u realizuar sipas planit dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2018-10",
+"emri": "Ndërtimi i infrastrukturës në disa rrugë të fshatrave Sinidoll, Bardhosh, Bërnicë dhe lagjja “Kodra e Trimave” në Prishtinë.",
+"vlera": 283470.5,
+"operatori": "OE, NNTPP “Gashi Ing“ nga Suhareka.",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "- Projekti është duke u realizuar sipas planit dinamik. 92 93",
+"perfunduar": false
+},
+{
+"muaji": "2018-11",
+"emri": "Ndërtimi i infrastrukturës në disa rrugë të fshatrave Sinidoll, Bardhosh, Bërnicë dhe lagjja “Kodra e Trimave” Prishtinë.",
+"vlera": 283470.5,
+"operatori": "OE: NNTPP “Gashi Ing“ Suharekë.",
+"situacionet": [
+50000.0,
+441.54
+],
+"paguar": 50441.54,
+"progresi": "- Projekti është realizuar sipas planit dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2018-12",
+"emri": "Ndërtimi i infrastrukturës në disa rrugë të fshatrave Sinidoll, Bardhosh, Bërnicë dhe lagjja “kodra e Trimave” në Prishtinë.",
+"vlera": 283470.5,
+"operatori": "OE: NNTPP “Gashi Ing“ nga Suhareka.",
+"situacionet": [
+50000.0,
+441.54
+],
+"paguar": 50441.54,
+"progresi": "- Projekti është realizuar sipas planit dinamik.",
+"perfunduar": false
+}
+],
+"616-15-169-5-1-1": [
+{
+"muaji": "2018-06",
+"emri": "Ndërtimi i rrugës “ Barilevë-Besi",
+"vlera": 965582.96,
+"operatori": "Rexha shpk\", \"Benita company\"sh.p.k. dhe Arhiko Ing\"me lider \"Rexha sh.p.k\"",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet janë përfunduar, pritet kompletimi i dokumentacionit teknik dhe mbyllja e kontratës.",
+"perfunduar": true
+},
+{
+"muaji": "2018-07",
+"emri": "Ndërtimi i rrugës “Barilevë-Besi",
+"vlera": 965582.96,
+"operatori": "“Rexha” SHPK, \"Benita Company\" SHPK dhe “Arhiko Ing\" me lider \"Rexha” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet janë përfunduar, pritet kompletimi i dokumentacionit teknik dhe mbyllja e kontratës. Janë dëmtuar ormanët e rrymës dhe janë vjedhur disa pjesë. Kompania është e obliguar që t’i sanojë deri në pranimin e punimeve nga komisioni.",
+"perfunduar": true
+}
+],
+"616-17-134-5-2-1": [
+{
+"muaji": "2018-07",
+"emri": "Ndërtimi i rrugës Rimanishtë - Siqevë",
+"vlera": 167748.21,
+"operatori": "” Nëntë Vëllezërit ” SHPK",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 150000.0,
+"progresi": "Progresi i punëve është i kënaqshëm. 59 *Foto gjatë ekzekutimit të punimeve 60",
+"perfunduar": false
+}
+],
+"616-17-144-5-2-1": [
+{
+"muaji": "2018-07",
+"emri": "Ndërtimi i rrugëve dhe kanalizimi fekal të rrugës “Ulqinit",
+"vlera": 82625.13,
+"operatori": "NNTP “Gashi ING”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "61 *Foto gjatë ekzekutimit të punimeve 62",
+"perfunduar": false
+},
+{
+"muaji": "2018-08",
+"emri": "Ndërtimi i rrugëve dhe kanalizimi fekal te rruga “Ulqini",
+"vlera": 82625.13,
+"operatori": "NNTP ”Gashi ING”",
+"situacionet": [
+8262.51
+],
+"paguar": 8262.51,
+"progresi": "53 54",
+"perfunduar": false
+},
+{
+"muaji": "2018-09",
+"emri": "Ndërtimi i rrugëve dhe kanalizimi fekal te rruga “Ulqini",
+"vlera": 82625.13,
+"operatori": "NNTP ”Gashi ING”",
+"situacionet": [
+8262.51,
+50000.0
+],
+"paguar": 58262.51,
+"progresi": "37 *Foto gjatë ekzekutimit të punimeve 38",
+"perfunduar": false
+},
+{
+"muaji": "2018-10",
+"emri": "Ndërtimi i rrugëve dhe kanalizimi fekal te rruga “Ulqini",
+"vlera": 82625.13,
+"operatori": "NNTP ”Gashi ING”",
+"situacionet": [
+8262.51,
+50000.0
+],
+"paguar": 58262.51,
+"progresi": "54 *Foto gjatë ekzekutimit të punimeve 55",
+"perfunduar": false
+}
+],
+"616-17-142-5-2-1": [
+{
+"muaji": "2018-07",
+"emri": "Ndërtimi i disa rrugëve në fshatin Trudë",
+"vlera": 375501.3,
+"operatori": "OE ”Pro & Co Group” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "63 *Foto gjatë ekzekutimit të punimeve 64",
+"perfunduar": false
+},
+{
+"muaji": "2018-08",
+"emri": "Ndërtimi i disa rrugëve në fshatin Trudë",
+"vlera": 375501.3,
+"operatori": "OE ”Pro & Co Group” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "55 56",
+"perfunduar": false
+},
+{
+"muaji": "2018-09",
+"emri": "Ndërtimi i disa rrugëve në fshatin Trudë",
+"vlera": 375501.3,
+"operatori": "OE ” Pro & Co Group” SHPK",
+"situacionet": [
+150000.0
+],
+"paguar": 150000.0,
+"progresi": "39 *Foto gjatë ekzekutimit të punimeve 40",
+"perfunduar": false
+},
+{
+"muaji": "2018-10",
+"emri": "Ndërtimi i disa rrugëve në fshatin Trudë",
+"vlera": 375501.3,
+"operatori": "OE ”Pro & Co Group” SHPK",
+"situacionet": [
+150000.0
+],
+"paguar": 150000.0,
+"progresi": "56 *Foto gjatë ekzekutimit të punimeve 57",
+"perfunduar": false
+},
+{
+"muaji": "2018-11",
+"emri": "Ndërtimi i disa rrugëve në fshatin Trudë",
+"vlera": 375501.3,
+"operatori": "OE ”Pro & Co Group” SHPK",
+"situacionet": [
+150000.0
+],
+"paguar": 150000.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2018-12",
+"emri": "Ndërtimi i disa rrugëve në fshatin Trudë",
+"vlera": 375501.3,
+"operatori": "OE ”Pro & Co Group”, SHPK",
+"situacionet": [
+150000.0
+],
+"paguar": 150000.0,
+"progresi": "18",
+"perfunduar": false
+},
+{
+"muaji": "2019-03",
+"emri": "Ndërtimi i disa rrugëve në fshatin Trudë",
+"vlera": 375501.3,
+"operatori": "OE” Pro & Co Group” SH.P.K.",
+"situacionet": [
+150000.0,
+90000.0
+],
+"paguar": 240000.0,
+"progresi": "49",
+"perfunduar": false
+},
+{
+"muaji": "2019-05",
+"emri": "Ndërtimi i disa rrugëve në fshatin Trudë",
+"vlera": 375501.3,
+"operatori": "OE ” Pro & Co Group” SHPK",
+"situacionet": [
+150000.0,
+90000.0
+],
+"paguar": 240000.0,
+"progresi": "33",
+"perfunduar": false
+}
+],
+"616-17-146-5-2-1": [
+{
+"muaji": "2018-08",
+"emri": "Ndërtimi i rrugëve në brendësi të fshatit Slivovë",
+"vlera": 99385.36,
+"operatori": "NTP ”BASHKIMI” Koliq, Prishtinë",
+"situacionet": [],
+"paguar": 0,
+"progresi": "85",
+"perfunduar": false
+},
+{
+"muaji": "2019-05",
+"emri": "Ndërtimi i rrugëve në brendësi të fshatit Slivovë",
+"vlera": 99385.36,
+"operatori": "NTP ”BASHKIMI”, Koliq-Prishtinë",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Ka pengesa në një segment të rrugës, banorët nuk po lejojnë që lëshesat e parapara sipas projektit të zbrazen në pronat e tyre. Jemi në pritje të zgjidhjes së këtij problemi.",
+"perfunduar": false
+},
+{
+"muaji": "2019-07",
+"emri": "Ndërtimi i rrugëve në brendësi të fshatit Slivovë",
+"vlera": 99385.36,
+"operatori": "NTP “BASHKIMI”, Koliq, Prishtinë",
+"situacionet": [
+50000.0,
+43833.31
+],
+"paguar": 93833.31,
+"progresi": "Janë përfunduar të gjitha punimet, është mbyllur kontrata. Vlera e përgjithshme e punëve të përfunduara 93,833.31€",
+"perfunduar": true
+}
+],
+"616-17-4891-5-1-1": [
+{
+"muaji": "2018-09",
+"emri": "Rivitalizim i shkallëve dhe ndërtimi i mbikalimit, në lagjen “Arbëria",
+"vlera": 463262.41,
+"operatori": "“NBT - ING” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet janë duke u zhvilluar vetëm me kapacitet të vogël. 80 *Foto gjatë ekzekutimit të punimeve: Foto 1. 81 Foto 2 & 3 82",
+"perfunduar": false
+},
+{
+"muaji": "2018-10",
+"emri": "Revitalizim i shkallëve dhe ndërtimi i mbikalimit, në lagjen “Arbëria",
+"vlera": 463262.41,
+"operatori": "“NBT-ING”, SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punime nuk janë duke u zhvilluar; Presim sjelljen e atesteve për materialet të cilat kanë me u përdorur në pozicionin e shkallëve, këndin e lodrave dhe shkallëve. 86 Foto 1. Foto 2, 3 &",
+"perfunduar": false
+},
+{
+"muaji": "2018-11",
+"emri": "Revitalizim i shkallëve dhe ndërtimi i mbikalimit, në lagjen “Arbëria",
+"vlera": 463262.41,
+"operatori": "“NBT-ING” SHPK",
+"situacionet": [
+52.0,
+875.15
+],
+"paguar": 927.15,
+"progresi": "Punime janë duke u zhvilluar me një dinamikë të vogël; Presim sjelljen e atesteve për materialet të cila kanë me u përdorë në pozicionin e shkallëve, këndin e lodrave dhe mostra për analizë të pishave. 66",
+"perfunduar": false
+},
+{
+"muaji": "2018-12",
+"emri": "Revitalizim i shkallëve dhe ndërtimi i mbikalimit, në lagjen “Arbëria",
+"vlera": 463262.41,
+"operatori": "“NBT-ING” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punime janë duke u zhvilluar me dinamikë të vogël; Presim sjelljen e atesteve për materialet të cila kanë me u përdorur në pozicionin e shkallëve, këndin e lodrave dhe mostra për analizë të pishave. 17",
+"perfunduar": false
+},
+{
+"muaji": "2019-03",
+"emri": "Revitalizim i shkallëve dhe ndërtimi i mbikalimit në lagjen “Arbëria",
+"vlera": 463262.41,
+"operatori": "“NBT-ING” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punime janë duke u zhvilluar me një dinamikë të kënaqeshme, duhet rritur numrin e punëtorëve pasi kemi të bëjmë me punë perfundimtare në rregullimin e terenit dhe punë montuse; Jemi në pritje të plotësimit dhe ndryshimit të Vendimit paraprak nga Drejtoria e Urbanizmit. 56 57",
+"perfunduar": false
+},
+{
+"muaji": "2019-05",
+"emri": "Rivitalizim i shkallëve dhe ndërtimi i mbikalimit në lagjen “Arbëria",
+"vlera": 463262.41,
+"operatori": "“NBT-ING” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet janë duke u zhvilluar me një dinamikë te kënaqshme, duhet rritur numrin e punëtorëve pasi kemi te bëjmë me punë perfundimtare në rregullimin e terrenit dhe pune montuse. Jemi në pritje te plotësim dhe ndryshim të Vendimit paraprak nga Drejtoria e Urbanizmit.",
+"perfunduar": false
+},
+{
+"muaji": "2019-09",
+"emri": "Revitalizim i shkallëve dhe ndërtimi i mbikalimit në lagjen “Arbëria",
+"vlera": 463262.41,
+"operatori": "“NBT-ING” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Janë përfundu të gjitha punimet të cilat kanë mundur të realizohen.",
+"perfunduar": false
+}
+],
+"616-18-56-5-2-1": [
+{
+"muaji": "2018-09",
+"emri": "Ndërtimi i rrugëve “Evlija Qelebiu”, “Luan Qelaj” dhe “Halil Alidemaj",
+"vlera": 122234.1,
+"operatori": "OE NNTPP “Gashi Ing“ nga Suhareka.",
+"situacionet": [],
+"paguar": 0,
+"progresi": "- Projekti është duke u realizuar sipas planit dinamik. 83 84",
+"perfunduar": false
+},
+{
+"muaji": "2018-10",
+"emri": "Ndërtimi i rrugëve “Evlija Qelebiu”, “Luan Qelaj” dhe “Halil Alidemaj",
+"vlera": 122234.1,
+"operatori": "OE, NNTPP “Gashi Ing“ nga Suhareka.",
+"situacionet": [],
+"paguar": 0,
+"progresi": "- Projekti është duke u realizuar sipas planit dinamik. 94 95",
+"perfunduar": false
+},
+{
+"muaji": "2018-11",
+"emri": "Ndërtimi i rrugëve ”Evlija Qelebi”, “Luan Qelaj” dhe “Halil Alidemaj",
+"vlera": 122234.1,
+"operatori": "OE: NNTPP “Gashi Ing“ nga Suhareka.",
+"situacionet": [],
+"paguar": 0,
+"progresi": "- Projekti është duke u realizuar sipas planit dinamik. 70 71",
+"perfunduar": false
+},
+{
+"muaji": "2018-12",
+"emri": "Ndërtimi i rrugëve ”Evlija Qelebiu”, “Luan Qelaj” dhe “Halil Alidemaj",
+"vlera": 122234.1,
+"operatori": "OE: NNTPP “Gashi Ing“ nga Suhareka.",
+"situacionet": [],
+"paguar": 0,
+"progresi": "- Projekti është duke u realizuar sipas planit dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2019-03",
+"emri": "Ndërtimi i rrugëve “Evlija Qelebiu”, “Luan Qelaj” dhe “Halil Alidemaj",
+"vlera": 122234.1,
+"operatori": "NNTPP “Gashi Ing“, Suharekë",
+"situacionet": [],
+"paguar": 0,
+"progresi": "- Projekti është duke u realizuar sipas planit dinamik. 61 62",
+"perfunduar": false
+}
+],
+"616-18-5233-5-2-5": [
+{
+"muaji": "2018-11",
+"emri": "Renovimi i garazhit të Trafikut Urban, faza II",
+"vlera": 382821.1,
+"operatori": "SHPK ,,Krapi Com \"",
+"situacionet": [
+100000.0,
+100000.0,
+100000.0
+],
+"paguar": 300000.0,
+"progresi": "Progresi i punëve është i kënaqshëm. 88 *Foto gjatë ekzekutimit të punimeve",
+"perfunduar": false
+},
+{
+"muaji": "2018-12",
+"emri": "Renovimi i Garazhit të Trafikut Urban, faza II",
+"vlera": 382821.1,
+"operatori": "SHPK ,,Krapi Com \"",
+"situacionet": [
+100000.0,
+100000.0,
+100000.0
+],
+"paguar": 300000.0,
+"progresi": "Progresi i punëve është i kënaqshëm. 30 *Foto gjatë ekzekutimit të punimeve",
+"perfunduar": false
+},
+{
+"muaji": "2019-03",
+"emri": "Renovimi i garazhit të Trafikut Urban, faza II",
+"vlera": 382821.1,
+"operatori": "SHPK ,,Krapi Com \"",
+"situacionet": [
+100000.0,
+100000.0,
+100000.0,
+44000.0
+],
+"paguar": 344000.0,
+"progresi": "Progresi i punëve është i kënaqshëm. 53 *Foto gjatë ekzekutimit të punimeve 54 55",
+"perfunduar": false
+},
+{
+"muaji": "2019-05",
+"emri": "Renovimi i garazhit të Trafikut Urban, faza II",
+"vlera": 382821.1,
+"operatori": "SHPK “Krapi Com”",
+"situacionet": [
+100000.0,
+100000.0,
+100000.0,
+44000.0
+],
+"paguar": 344000.0,
+"progresi": "Progresi i punëve është i kënaqshëm. 45 *Foto gjatë ekzekutimit të punimeve 46 47",
+"perfunduar": false
+}
+],
+"616-18-3470-5-1-2": [
+{
+"muaji": "2018-12",
+"emri": "Asfaltimi i rrugës Matiçan-Butovc-Kolovicë",
+"vlera": 782656.12,
+"operatori": "OE NPSH “Bageri”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "51 52",
+"perfunduar": false
+},
+{
+"muaji": "2019-05",
+"emri": "Asfaltimi i rrugës Matiçan-Butovc-Kolovicë",
+"vlera": 782656.12,
+"operatori": "OE NPSH “Bageri”",
+"situacionet": [
+400000.0,
+201.0,
+100000.0,
+100000.0
+],
+"paguar": 600201.0,
+"progresi": "Ka pasur ndërprerje të punimeve për shkak të kabllove që gjenden përreth rrugës (kabllo të PTK-ës,Art-Motion). Këta operatorë janë njoftuar me kohë se do të fillojë montimi i pahive dhe duhet që të na i sigurojnë shënimet se ku i kanë kabllot. Nuk kemi marrë kurrfarëë shënime dhe jemi detyruar që pa",
+"perfunduar": false
+},
+{
+"muaji": "2019-07",
+"emri": "Asfaltimi i rrugës Matiçan – Butovc - Kolovicë",
+"vlera": 782656.12,
+"operatori": "OE “NPSH Bageri”",
+"situacionet": [
+400000.0,
+201.0,
+100000.0,
+100000.0,
+80000.0,
+94143.66
+],
+"paguar": 774344.66,
+"progresi": "Janë përfunduar punimet, është mbyllur kontrata. Vlera e punëve të realizuara: 774,143.66€",
+"perfunduar": true
+}
+],
+"616-18-92-5-2-1": [
+{
+"muaji": "2018-12",
+"emri": "Ndërtimi i rrugës Rimanishtë-Sharban",
+"vlera": 567648.77,
+"operatori": "NPSH “Bageri”, Prishtinë",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2019-03",
+"emri": "Ndërtimi i rrugës Rimanishtë-Sharban",
+"vlera": 564648.77,
+"operatori": "NPSH “BAGERI”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Kontestet pronësoro juridike(në disa vende), si dhe përshtatja e niveletës së rrugës me disa hyrje dhe dalje nëpër parcelat e pronarëve ku kalon kjo rrugë. 41 * Foto të realizuar gjatë ekzekutimit të punimeve 42 43",
+"perfunduar": false
+},
+{
+"muaji": "2019-05",
+"emri": "Ndërtimi i rrugës Rimanishtë-Sharban",
+"vlera": 564648.77,
+"operatori": "NPSH “BAGERI’’",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Kontestet pronësoro-juridike (në disa vende), si dhe përshtatja e niveletës së rrugës me disa hyrje dhe dalje nëpër parcelat e pronarëve ku kalon kjo rrugë. 37 38",
+"perfunduar": false
+}
+],
+"616-15-163-5-1-1": [
+{
+"muaji": "2018-12",
+"emri": "Ndërtimi i Kolektorit betonarme dhe Kanalizimi fekal në rrugën mbi lumin Prishtina",
+"vlera": 2192854.6,
+"operatori": null,
+"situacionet": [
+117.0,
+918.0,
+56.0,
+605.63
+],
+"paguar": 1696.63,
+"progresi": "",
+"perfunduar": false
+}
+],
+"616-18-76-5-2-1": [
+{
+"muaji": "2019-03",
+"emri": "Ndërtimi i parkut në Mat",
+"vlera": 153787.24,
+"operatori": "NTP “Ulpiana”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet janë duke u zhvilluar në bazë të planit dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2019-05",
+"emri": "Ndërtimi i parkut në Mat",
+"vlera": 153787.24,
+"operatori": "NTP “Ulpiana”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet jane duke u zhvilluar në bazë të planit dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2019-07",
+"emri": "Ndërtimi i parkut në Mat",
+"vlera": 153787.24,
+"operatori": "NTP “Ulpiana”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet tash për tash jane ndërprerë përkohësishte, për shkak të pengesave të banorëve të lagjes.",
+"perfunduar": false
+},
+{
+"muaji": "2019-09",
+"emri": "Ndërtimi i parkut në Mat",
+"vlera": 153787.24,
+"operatori": "NTP “Ulpiana”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet tash për tash janë ndërprerë përkohësisht përshkak të pengesave të banorëve të lagjes.",
+"perfunduar": false
+},
+{
+"muaji": "2019-10",
+"emri": "Ndërtimi i parkut në Mat",
+"vlera": 153787.24,
+"operatori": "NTP “Ulpiana”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet janë ndërprerë përkohësisht, për shkak të pengesave të banorëve të lagjes.",
+"perfunduar": false
+},
+{
+"muaji": "2019-11",
+"emri": "Ndërtimi i parkut në Mat",
+"vlera": 153787.24,
+"operatori": "NTP “Ulpiana”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet për tash për tash janë ndërprerë përkohësishte përshkak të pengesave të banorëve të lagjes.",
+"perfunduar": false
+},
+{
+"muaji": "2019-12",
+"emri": "Ndërtimi i parkut në Mat",
+"vlera": 153787.24,
+"operatori": "NTP “Ulpiana”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet për momentin janë ndërprerë përkohësishte për shkak të pengesave të banorëve të lagjes.",
+"perfunduar": false
+}
+],
+"616-18-140-5-2-1": [
+{
+"muaji": "2019-03",
+"emri": "Ndërtimi i rrugës “Elez Berisha“ te qendra tregtare “Avori",
+"vlera": 80506.3,
+"operatori": "SHPK ”Rexha”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet nuk kanë filluar ende për ekzekutim 21",
+"perfunduar": false
+},
+{
+"muaji": "2019-05",
+"emri": "Ndërtimi i rrugës “Elez Berisha“, te qendra tregtare “Avori",
+"vlera": 80506.3,
+"operatori": "SHPK ” Rexha”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet nuk kanë filluar ende për ekzekutim 31 32",
+"perfunduar": false
+},
+{
+"muaji": "2019-07",
+"emri": "Ndërtimi i rrugës “Elez Berisha“, te qendra tregtare “Avori",
+"vlera": 80506.3,
+"operatori": "SHPK ”Rexha”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet nuk kanë filluar ende për ekzekutim. 23",
+"perfunduar": false
+},
+{
+"muaji": "2019-09",
+"emri": "Ndërtimi i rrugës “ Elez Berisha “, te qendra tregtare “Avori",
+"vlera": 80506.3,
+"operatori": "SHPK ”Rexha”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet nuk kanë filluar ende për ekzekutim.",
+"perfunduar": false
+},
+{
+"muaji": "2019-10",
+"emri": "Ndërtimi i rrugës “Elez Berisha“ te qendra tregtare “Avori",
+"vlera": 80506.3,
+"operatori": "SHPK ”Rexha”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet nuk kanë filluar ende për ekzekutim.",
+"perfunduar": false
+},
+{
+"muaji": "2019-12",
+"emri": "Ndërtimi i rrugës “ Elez Berisha “ te qendra tregtare “Avori",
+"vlera": 80506.3,
+"operatori": "SHPK ”Rexha”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet nuk kanë filluar ende për ekzekutim",
+"perfunduar": false
+},
+{
+"muaji": "2020-02",
+"emri": "Ndërtimi i rrugës “Elez Berisha“, te qendra tregtare “Avori",
+"vlera": 80506.3,
+"operatori": "SHPK ”Rexha”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet nuk kanë filluar ende për ekzekutim.",
+"perfunduar": false
+},
+{
+"muaji": "2020-03",
+"emri": "Ndërtimi i rrugës “ Elez Berisha “, te qendra tregtare “Avori",
+"vlera": 80506.3,
+"operatori": "SHPK “Rexha”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-04",
+"emri": "Ndërtimi i rrugës “ Elez Berisha “ te qendra tregtare “Avori",
+"vlera": 80506.3,
+"operatori": "SHPK ”Rexha”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-05",
+"emri": "Ndërtimi i rrugës “ Elez Berisha “ te qendra tregtare “Avori",
+"vlera": 80506.3,
+"operatori": "SHPK ”Rexha”",
+"situacionet": [
+26275.38
+],
+"paguar": 26275.38,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-07",
+"emri": "Ndërtimi i rrugës “ Elez Berisha “ te qendra tregtare “Avori",
+"vlera": 80506.3,
+"operatori": "SHPK ” Rexha”",
+"situacionet": [
+26275.38
+],
+"paguar": 26275.38,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-08",
+"emri": "Ndërtimi i rrugës “ Elez Berisha “ te qendra tregtare Avori",
+"vlera": 80506.3,
+"operatori": "SHPK ”Rexha”",
+"situacionet": [
+26275.38,
+54076.07
+],
+"paguar": 80351.45,
+"progresi": "4 5",
+"perfunduar": false
+}
+],
+"616-18-143-5-2-1": [
+{
+"muaji": "2019-03",
+"emri": "Sanimi i gropave dhe deformimeve të shtresave të asfaltit në rrugët dhe trotuaret e komunës së Prishtinës.",
+"vlera": 77955.0,
+"operatori": null,
+"situacionet": [
+4405.02
+],
+"paguar": 4405.02,
+"progresi": "Punimet janë duke u zhvilluar me dinamikë të ngadalësuar. 26 27",
+"perfunduar": false
+}
+],
+"616-18-70-5-2-1": [
+{
+"muaji": "2019-03",
+"emri": "Rikonstruktimi i rrugëve “Drenica”, “Ukshin Hoti”, “Robert Doll” dhe asfaltimi i shtresës së fundit të mbistrukturës së rrugës “Enver Maloku”.",
+"vlera": 165185.5,
+"operatori": "“Rahovica Comerce” SHPK, rr.”Ahmet Kaçiku”, Ferizaj",
+"situacionet": [],
+"paguar": 0,
+"progresi": "36",
+"perfunduar": false
+},
+{
+"muaji": "2019-07",
+"emri": "Rikonstruktimi i rrugëve “Drenica”, “Ukshin Hoti”, “Robert Doll”, dhe asfaltimi i shtresës së fundit të mbistrukturës së rrugës “Enver Maloku",
+"vlera": 165185.5,
+"operatori": "“Rahovica Comerce” SHPK, rr.”Ahmet Kaçiku”, Ferizaj",
+"situacionet": [
+50000.0,
+201.0,
+50000.0,
+60152.5
+],
+"paguar": 160353.5,
+"progresi": "Janë përfunduar punimet,është mbyllur kontrata. Vlera e përgjithshme e punëve të realizuara:160,152.50€",
+"perfunduar": true
+}
+],
+"616-18-96-5-2-1": [
+{
+"muaji": "2019-03",
+"emri": "Rikonstruktimi i rrugës “Ndue Përlleshi” dhe “Shaqir Igrishta” në Prishtinë",
+"vlera": 163190.0,
+"operatori": ",,Gërlica Company’’ SHPK",
+"situacionet": [
+496.36
+],
+"paguar": 496.36,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2019-05",
+"emri": "Rikonstruktimi i rrugës “Ndue Përlleshi” dhe “Shaqir Igrishta’’ Prishtinë",
+"vlera": 163190.0,
+"operatori": ",,Gërlica Company’’ SHPK",
+"situacionet": [
+496.36
+],
+"paguar": 496.36,
+"progresi": "",
+"perfunduar": false
+}
+],
+"616-18-26-5-1-1": [
+{
+"muaji": "2019-03",
+"emri": "Ndërtimi i Parkut në Lagjen “Arbëria’’",
+"vlera": 362878.72,
+"operatori": "“REXHA” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "44 * Foto të realizuar gjatë ekzekutimit të punimeve 45 46",
+"perfunduar": false
+},
+{
+"muaji": "2019-05",
+"emri": "Ndërtimi i parkut në lagjen “Arbëri’’",
+"vlera": 362878.72,
+"operatori": "“REXHA” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+}
+],
+"616-17-74-5-2-1": [
+{
+"muaji": "2019-03",
+"emri": "Ndërtimi i Kanalizimit \"Besi - Barilevë- Lebanë - Kodra e Trimave",
+"vlera": 196675.2,
+"operatori": "“Kema company” SH.P.K & Nnsh “Dimi Bau”",
+"situacionet": [
+60000.0
+],
+"paguar": 60000.0,
+"progresi": "Nga muaji gusht 2018, nuk kemi zgjidhje të problemeve pronsore. 50",
+"perfunduar": false
+}
+],
+"616-18-12-5-1-1": [
+{
+"muaji": "2019-03",
+"emri": "Ndërtimi i kanalizimit fekal, atmosferik, ujësjellësit, si dhe rikonstruktimi i rrugës dhe trotuareve në lagjen Sofalia për rrugët “Shpëtim Robaj” dhe",
+"vlera": 933447.35,
+"operatori": "“Gashi Ing” NNTP",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "51",
+"perfunduar": false
+}
+],
+"616-18-8904-5-2-1": [
+{
+"muaji": "2019-03",
+"emri": "Ndërtimi i disa rrugëve në lagjen “Sofalia”, kreh i rrugës “Trepça” dhe disa rrugë në lagjen “Kodra e Trimave”, krah të rrugës “Dalip Alshiqi” dhe “Ka",
+"vlera": 314999.38,
+"operatori": "“Kema Company” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "52",
+"perfunduar": false
+}
+],
+"616-18-139-5-2-1": [
+{
+"muaji": "2019-05",
+"emri": "Sanimi - ngritja e kapakëve të pusetave",
+"vlera": 19650.0,
+"operatori": "NTP ”BASHKIMI”, Koliq-Prishtinë",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Nuk është duke u punuar sipas planit dinamik. I është tërhequr vërejtja OE se nëse nuk rritet dinamika e punimeve, do të ndërmirren masa konform kushteve të kontratës. 56 57",
+"perfunduar": false
+}
+],
+"616-16-96-5-1-1": [
+{
+"muaji": "2019-05",
+"emri": "Rikonstruktimi i rrugëve “Drenica”, “Ukshin Hoti”, “Robert Dol” dhe asfaltimi i shtresës së fundit të mbistrukturës së rrugës “Enver Maloku",
+"vlera": 165185.5,
+"operatori": null,
+"situacionet": [
+50000.0,
+201.0
+],
+"paguar": 50201.0,
+"progresi": "Është duke u punuar sipas planit dinamik.",
+"perfunduar": false
+}
+],
+"616-18-7780-5-2-1": [
+{
+"muaji": "2019-07",
+"emri": "Zhvendosja vertikale e gypit metalik të sistemit të ujitjes ”Iber Lepenc” në Kalabri",
+"vlera": 43893.6,
+"operatori": "“K-Ing” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet janë duke u zhvilluar në bazë të planit dinamik. 25 *Foto gjatë ekzekutimit të punimeve 26",
+"perfunduar": false
+}
+],
+"616-18-108-5-1-1": [
+{
+"muaji": "2019-07",
+"emri": "Ndërtimi i rruges nga Flotacioni, lagjja “Vakovc”, Marevc",
+"vlera": 572778.14,
+"operatori": "NTP ”Bashkimi”, NT ”Rahovica Comerce”, “ECO GROUP” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "57",
+"perfunduar": false
+},
+{
+"muaji": "2019-12",
+"emri": "Ndërtimi i rrugës nga Flotacioni, lagjja Vakovc - Marevc",
+"vlera": 572778.14,
+"operatori": "NTP ”Bashkimi”, NT ”Rahovica Comerce” “ECO GROUP” SHPK",
+"situacionet": [
+30000.0
+],
+"paguar": 30000.0,
+"progresi": "*Foto gjatë ekzekutimit të punimeve",
+"perfunduar": false
+}
+],
+"616-19-56-5-2-1": [
+{
+"muaji": "2019-07",
+"emri": "Ndërtimi i rrugës në Marevc, Vidime - Lumi i Marevcit te xhamia e fshatit",
+"vlera": 85161.24,
+"operatori": "“EUROFAMIS” SHA",
+"situacionet": [
+20000.0
+],
+"paguar": 20000.0,
+"progresi": "58",
+"perfunduar": false
+}
+],
+"616-19-1-5-2-1": [
+{
+"muaji": "2019-07",
+"emri": "Ndërtimi i bazës se monumentit “ New Born",
+"vlera": 14347.08,
+"operatori": "NTSH ”MEGRANT ING”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "59",
+"perfunduar": false
+}
+],
+"616-19-33-5-1-1": [
+{
+"muaji": "2019-07",
+"emri": "Ndërtimi i rrugëve në Bardhosh, te FSK-ja dhe rreth hekurudhës",
+"vlera": 74610.35,
+"operatori": "KNPSH “Papenburg & Adriani Company”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "60 Drejtori : Gëzim Mehmeti Korrik 2019 Prishtinë.",
+"perfunduar": false
+},
+{
+"muaji": "2019-12",
+"emri": "Ndërtimi i ujësjellësit në Gulmivadë, ndërtimi i rrugëve në lagjen “Busia”, ndërtimi i rrugicave në Shkanaj dhe asfaltimi i rrugës në Ballaban.",
+"vlera": 140004.59,
+"operatori": "“Toifor” SHPK",
+"situacionet": [
+50000.0,
+50000.0,
+39840.25
+],
+"paguar": 139840.25,
+"progresi": "Operatori ekonomik ka marrë urdhëresë për rritjen e kapacitetit të punimeve, me 01.10.2019 dhe 14.10.2019. *Foto gjatë ekzekutimit të punimeve",
+"perfunduar": false
+},
+{
+"muaji": "2020-02",
+"emri": "Ndërtimi i ujësjellësit në Gulmivadë, ndërtimi i rrugëve në lagjen “Busi”, ndërtimi i rrugivace në Shkabaj dhe asfaltimi i rrugës në Ballaban.",
+"vlera": 140004.59,
+"operatori": "“Toifor” SHPK",
+"situacionet": [
+50000.0,
+50000.0,
+39840.25
+],
+"paguar": 139840.25,
+"progresi": "Operatori ekonomik ka marr urdhëresë për rritjen e kapacitetit të punimeve, më 01.10.2019 dhe 14.10.2019. *Foto gjatë ekzekutimit të punimeve",
+"perfunduar": false
+}
+],
+"616-19-1823-5-2-1": [
+{
+"muaji": "2019-09",
+"emri": "Ndërtimi i rrugës Butovc - Mramor, rruga “Azem Sopi” faza I",
+"vlera": 117656.44,
+"operatori": "NNT “Burimi”",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Progresi i punëve është i kënaqshëm. *Foto gjatë ekzekutimit të punimeve",
+"perfunduar": false
+},
+{
+"muaji": "2019-10",
+"emri": "Ndërtimi i rrugës Butovc - Mramor, rruga “Azem Sopi” faza I",
+"vlera": 117656.44,
+"operatori": "NNT “Burimi”",
+"situacionet": [
+50000.0,
+50000.0
+],
+"paguar": 100000.0,
+"progresi": "Progresi i punëve është i kënaqshëm. *Foto gjatë ekzekutimit të punimeve",
+"perfunduar": false
+}
+],
+"616-16-99-2-1-1": [
+{
+"muaji": "2019-09",
+"emri": "Sanimi i rrugëve dhe ndërtimi i mureve në lagjet “Vreshta” dhe “Kodra e Trimave",
+"vlera": 138637.61,
+"operatori": "SHPK “Saba Belqe”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+}
+],
+"616-19-22-5-1-1": [
+{
+"muaji": "2019-10",
+"emri": "Ndërtimi i infrastrukturës rrugore në lagjen “Pejton",
+"vlera": 497763.29,
+"operatori": "”Gashi Ing” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2019-12",
+"emri": "Ndërtimi i infrastrukturës rrugore në lagjen “Pejton",
+"vlera": 497763.29,
+"operatori": "”Gashi Ing” SHPK",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2021-05",
+"emri": "Ndërtimi i infrastrukturës rrugore në lagjen “Pejton",
+"vlera": 497763.29,
+"operatori": "”Gashi Ing” SHPK",
+"situacionet": [
+50000.0,
+50000.0,
+56963.8,
+79362.2,
+84881.1,
+74804.7
+],
+"paguar": 396011.8,
+"progresi": "60 61",
+"perfunduar": false
+},
+{
+"muaji": "2021-06",
+"emri": "Ndërtimi i infrastrukturës rrugore në lagjen “Pejton",
+"vlera": 497763.29,
+"operatori": "”Gashi Ing” SHPK",
+"situacionet": [
+50000.0,
+50000.0,
+56963.8,
+79362.2,
+84881.1,
+74804.7
+],
+"paguar": 396011.8,
+"progresi": "42 43",
+"perfunduar": false
+}
+],
+"616-19-54-5-2-1": [
+{
+"muaji": "2019-10",
+"emri": "Ndërtimi i trotuarit dhe sanimi i rrugës kryesore në fshatin Bërnicë e Poshtme",
+"vlera": 77998.9,
+"operatori": "“Kema – Company”",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Progresi i punëve është i kënaqshëm. *Foto gjatë ekzekutimit të punimeve",
+"perfunduar": false
+}
+],
+"616-19-38-5-2-1": [
+{
+"muaji": "2019-10",
+"emri": "Ndërtimi i rrugës Busi – Marec, Loto 2",
+"vlera": 194607.33,
+"operatori": "“Papenburgu” dhe “Adriani Company ‘’",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 150000.0,
+"progresi": "",
+"perfunduar": false
+}
+],
+"616-18-104-5-2-1": [
+{
+"muaji": "2019-11",
+"emri": "Rikonstruktimi i rrugëve në lagjen “Arbëria",
+"vlera": 79874.0,
+"operatori": null,
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+}
+],
+"616-19-24-5-1-1": [
+{
+"muaji": "2019-12",
+"emri": "Rikonstruktimi i rrugëve në lagjen “Mati",
+"vlera": 91921.83,
+"operatori": "”Gashi Ing” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-02",
+"emri": "Rikonstruktimi i rrugëve dhe parkingjeve në lagjen “Bregu i Diellit”, Lot 2",
+"vlera": 226965.2,
+"operatori": "“Toifor” SHPK",
+"situacionet": [
+442.0
+],
+"paguar": 442.0,
+"progresi": "* Foto të realizuara gjatë ekzekutimit të punimeve",
+"perfunduar": false
+},
+{
+"muaji": "2020-03",
+"emri": "Ndërtimi i rrugëve në lagjen Emshir",
+"vlera": 93583.41,
+"operatori": "SHPK ”Murseli Company” dhe SHA “Bejta Commerce”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-04",
+"emri": "Ndërtimi i rrugëve në lagjen “Emshiri",
+"vlera": 93583.41,
+"operatori": "SHPK ”Murseli Company” SHA “Bejta Commerce”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-05",
+"emri": "Ndërtimi i rrugëve në lagjen “Emshir",
+"vlera": 93583.41,
+"operatori": "SHPK ”Murseli Company” SHA “Bejta Commerce”",
+"situacionet": [
+34528.95
+],
+"paguar": 34528.95,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-07",
+"emri": "Rikonstruktimi i rrugëve dhe parkingjeve në lagjen “Bregu i Diellit’’, Loti 2",
+"vlera": 226965.2,
+"operatori": "“Toifor” SHPK",
+"situacionet": [
+442.0,
+100.9
+],
+"paguar": 542.9,
+"progresi": "Për shkak të pandemisë, punimet nuk janë duke u zhvilluar me kapacitete të mjaftueshme.",
+"perfunduar": false
+},
+{
+"muaji": "2020-08",
+"emri": "Rekonstruimi i rrugëve dhe parkingjeve në lagjen “Bregu i Diellit’’, Loti 2",
+"vlera": 226965.2,
+"operatori": "“Toifor” SHPK",
+"situacionet": [
+442.0,
+100.9
+],
+"paguar": 542.9,
+"progresi": "Për shkak të pandemisë, punimet nuk janë duke u zhvilluar me kapacitete të mjaftueshme.",
+"perfunduar": false
+},
+{
+"muaji": "2021-05",
+"emri": "Rekonstruktimi i rrugëve dhe parkingjeve në lagjen “Bregu i Diellit’’, Loti 2",
+"vlera": 226965.2,
+"operatori": ",,Toifor’’ SHPK",
+"situacionet": [
+442.0,
+100.9,
+109.0,
+104.66
+],
+"paguar": 756.56,
+"progresi": "Punimet e këtyre rrugëve kanë vonesa si shkak i pandemisë dhe ndërtimeve të ndërtesave shumë banesore-afariste që aktualisht janë duke u ndërtuar ngjitur me rr.,,Sali Nivica’’.",
+"perfunduar": false
+}
+],
+"616-19-178-5-2-1": [
+{
+"muaji": "2019-12",
+"emri": "Ndërtimi i rrugëve në pjesën urbane me infrastrukturë përcjellëse, Gr.1",
+"vlera": 105205.52,
+"operatori": "NTP ”Ulpiana”, Matiçan, Prishtinë",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+}
+],
+"616-19-5675-5-2-1": [
+{
+"muaji": "2019-12",
+"emri": "Ndërtimi i rrethit përballë Stacionit të autobusëve,lidhja rrugore Dardani-Emshir",
+"vlera": 388258.51,
+"operatori": "OE KNPSH “Papenburg” “Adriani Company” SHPK, Ferizaj",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-02",
+"emri": "Ndërtimi i rrethit përballë Stacionit të autobusëve, lidhja rrugore Dardani-Emshir",
+"vlera": 388258.51,
+"operatori": "OE KNPSH “Papenburg &Adriani Company” SHPK, Ferizaj",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-03",
+"emri": "Ndërtimi i rrethit përballë Stacionit të Autobusëve, lidhja rrugore “Dardania” – “Emshiri",
+"vlera": 388258.51,
+"operatori": "OE KNPSH “Papenburg\" dhe ni Company” SHPK, Ferizaj",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-05",
+"emri": "Ndërtimi i rrethit përballë Stacionit të Autobusëve, lidhja rrugore “Dardani” – “Emshir",
+"vlera": 388258.51,
+"operatori": "OE KNPSH “Papenburg”, “Adriani Company” SHPK, Ferizaj",
+"situacionet": [
+50000.0,
+202.0
+],
+"paguar": 50202.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-08",
+"emri": "Ndërtimi i rrethit përballë Stacionit të Autobusëve, lidhja rrugore “Dardani” – “Emshir",
+"vlera": 388258.51,
+"operatori": "OE KNPSH “Papenburg” & “Adriani Company” SHPK, Ferizaj",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+202.0,
+50000.0
+],
+"paguar": 200202.0,
+"progresi": "Ka vonesa në realizimin e kontratës në afatin e paraparë, për shkak të pandemisë dhe për shkak se nuk po mund t’i hapim punimet në të gjitha rrugët e parapara për rikonstruktim, sepse do të bllokohej e tërë lagjja “Dardania”.",
+"perfunduar": false
+},
+{
+"muaji": "2020-10",
+"emri": "Ndërtimi i rrethit përballë Stacionit të Autobusëve, lidhja rrugore “Dardania” – “Emshiri",
+"vlera": 388258.51,
+"operatori": "OE KNPSH “Papenburg &Adriani Company” SHPK, Ferizaj",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+202.0,
+50000.0,
+50000.0,
+202.0
+],
+"paguar": 250404.0,
+"progresi": "Ka vonesa në realizimin e kontratës në afatin e paraparë, për shkak të pandemisë dhe për shkak se nuk po mund t’i hapim punimet në të gjitha rrugët e parapara për rikonstruktim, sepse do të bllokohej e tërë lagjja “Dardania”.",
+"perfunduar": false
+}
+],
+"616-19-1832-5-1-2": [
+{
+"muaji": "2019-12",
+"emri": "Rikonstruimi i rrugëve: “Gazmend Zajmi”, “Ali Pashë Tepelena” dhe “Karl Gega",
+"vlera": 680742.5,
+"operatori": "OE “JOOS&KRASNIQI-BAZE” SHPK, Junik-Deçan",
+"situacionet": [
+50000.0,
+201.0,
+201.0,
+60000.0
+],
+"paguar": 110402.0,
+"progresi": "Nuk jemi të kënaqur me dinamikën e punimeve, kemi sugjeruar rritjen e kapaciteteve njerëzore dhe mekanizimit.",
+"perfunduar": false
+},
+{
+"muaji": "2020-02",
+"emri": "Rikonstruimi i rrugëve: “Gazmend Zajmi”, “Ali Pashë Tepelena” dhe “Karl Gega",
+"vlera": 680742.5,
+"operatori": "OE”JOOS&KRASNIQI-BAZE” SHPK, Junik-Deçan",
+"situacionet": [
+50000.0,
+201.0,
+60000.0
+],
+"paguar": 110201.0,
+"progresi": "Nuk jemi të kënaqur me dinamikën e punimeve, kemi sugjeruar rritjen e kapaciteteve njerëzore dhe mekanizimit",
+"perfunduar": false
+},
+{
+"muaji": "2020-03",
+"emri": "Rikonstruktimi i rrugëve: ”Gazmend Zajmi”, “Ali Pashë Tepelena” dhe “Karl Gega",
+"vlera": 680742.5,
+"operatori": "OE ”JOOS&KRASNIQI-BAZE” SHPK, Junik-Deçan",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Për shkak të gjendjes aktuale, nuk është duke u punuar me kapacitet të plotë.",
+"perfunduar": false
+},
+{
+"muaji": "2020-05",
+"emri": "Rikonstruktimi i rrugëve “Gazmend Zajmi”, “Ali Pashë Tepelena” dhe “Karl Gega",
+"vlera": 680742.5,
+"operatori": "OE ”OOS&KRASNIQI-BAZE” SHPK, Junik",
+"situacionet": [
+50000.0,
+201.0,
+60000.0,
+202.0,
+55000.0
+],
+"paguar": 165403.0,
+"progresi": "Prej dt.01.06.2020, janë rritur kapacitetet në punishte.",
+"perfunduar": false
+},
+{
+"muaji": "2020-07",
+"emri": "Rikonstruktimi i rrugëve: “Gazmend Zajmi”, “Ali Pashë Tepelena” dhe “Karl Gega",
+"vlera": 680742.5,
+"operatori": "OE ”JOOS&KRASNIQI-BAZE” SHPK – Junik - Deçan",
+"situacionet": [
+50000.0,
+201.0,
+60000.0,
+202.0,
+55000.0,
+202.0,
+250000.0
+],
+"paguar": 415605.0,
+"progresi": "Nga dt. 01.06.2020, janë rritur kapacitetet në punishte. RIASFALTIMI I RRUGËS “XHELADIN HANA”",
+"perfunduar": false
+},
+{
+"muaji": "2020-08",
+"emri": "Rikonstruktimi i rrugëve “Gazmend Zajmi”, “Ali Pashë Tepelena” dhe “Karl Gega",
+"vlera": 680742.5,
+"operatori": "OE ”JOOS&KRASNIQI-BAZE” SHPK, Junik, Deçan",
+"situacionet": [
+50000.0,
+201.0,
+60000.0,
+202.0,
+55000.0,
+202.0,
+250000.0
+],
+"paguar": 415605.0,
+"progresi": "Prej dt. 01.06.2020 janë rritur kapacitetet në punishte.",
+"perfunduar": false
+},
+{
+"muaji": "2020-09",
+"emri": "Rikonstruimi i rrugëve: “Gazmend Zajmi”, “Ali Pashë Tepelena” dhe “Karl Gega",
+"vlera": 680742.5,
+"operatori": "OE ”JOOS&KRASNIQI-BAZE” SHPK, Junik - Deçan",
+"situacionet": [
+50000.0,
+201.0,
+60000.0,
+202.0,
+55000.0,
+202.0,
+250000.0,
+202.0,
+140000.0
+],
+"paguar": 555807.0,
+"progresi": "Prej dt.01.06.2020, janë rritur kapacitetet në punishte.",
+"perfunduar": false
+},
+{
+"muaji": "2020-10",
+"emri": "Rikonstruktimi i rrugëve “Gazmend Zajmi”, “Ali Pashë Tepelena” dhe “Karl Gega",
+"vlera": 680742.5,
+"operatori": "OE”JOOS & KRASNIQI-BAZE” SHPK, Junik-Deçan",
+"situacionet": [
+50000.0,
+201.0,
+60000.0,
+202.0,
+55000.0,
+202.0,
+250000.0,
+202.0,
+140000.0
+],
+"paguar": 555807.0,
+"progresi": "Prej dt. 01.06.2020 janë rritur kapacitetet në punishte.",
+"perfunduar": false
+},
+{
+"muaji": "2020-11",
+"emri": "Rikonstruimi i rrugëve “Gazmend Zajmi”, “Ali Pashë Tepelena” dhe “Karl Gega",
+"vlera": 680742.5,
+"operatori": "OE ”JOOS&KRASNIQI-BAZE” SHPK, Junik-Deçan",
+"situacionet": [
+201.0,
+50000.0,
+201.0,
+60000.0,
+202.0,
+55000.0,
+202.0,
+250000.0,
+202.0,
+140000.0,
+66585.12
+],
+"paguar": 622593.12,
+"progresi": "Nga dt. 01.06.2020, janë rritur kapacitetet në punishte.",
+"perfunduar": false
+},
+{
+"muaji": "2020-12",
+"emri": "Rikonstruktimi i rrugëve: “Gazmend Zajmi”, “Ali Pashë Tepelena” dhe “Karl Gega",
+"vlera": 680742.5,
+"operatori": "OE ”JOOS&KRASNIQI – BAZE” SHPK Junik - Deçan",
+"situacionet": [
+50000.0,
+201.0,
+60000.0,
+202.0,
+55000.0,
+202.0,
+250000.0,
+202.0,
+140000.0,
+66585.12
+],
+"paguar": 622392.12,
+"progresi": "Prej dt. 01.06.2020, janë rritur kapacitetet në punishte.",
+"perfunduar": false
+}
+],
+"616-19-1011-5-1-1": [
+{
+"muaji": "2019-12",
+"emri": "Ndërtimi i rrugëve Loto 4 – Rikonstruktimi i rrugeve në lagjen “Kodra e Trimave",
+"vlera": 155555.55,
+"operatori": "”Kema Company” SHPK “Eskavatori” SHPK",
+"situacionet": [
+50000.0,
+60000.0
+],
+"paguar": 110000.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-02",
+"emri": "Ndërtimi i rrugëve, Loto 4 – Rikonstruktimi i rrugëve në lagjen “Kodra e Trimave",
+"vlera": 155555.55,
+"operatori": "”Kema Company” SHPK dhe “Eskavatori” SHPK",
+"situacionet": [
+50000.0,
+60000.0
+],
+"paguar": 110000.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-05",
+"emri": "Ndërtimi i rrugëve, Loti 4 – Rikonstruktimi i rrugeve në lagjen “Kodra e Trimave",
+"vlera": 155555.55,
+"operatori": "”Kema Company” SHPK “Ekskavatori” SHPK",
+"situacionet": [
+50000.0,
+60000.0,
+45180.94
+],
+"paguar": 155180.94,
+"progresi": "Është përfunduar projekti-kontrata.",
+"perfunduar": true
+},
+{
+"muaji": "2020-07",
+"emri": "Rikonstruktimi i rrugëve dhe parkingjeve në lagjen “Dardania",
+"vlera": 348738.94,
+"operatori": "OE ”ALKO-IMPEX-General Construction”, SHPK, Prishtinë",
+"situacionet": [
+55000.0,
+202.0,
+50000.0,
+202.0
+],
+"paguar": 105404.0,
+"progresi": "Për shkak të gjendjes aktuale, nuk është duke u punuar me kapacitet të plotë. Prej dt.01.06.2020 janë rritur kapacitet. Parkingu te rruga “Ilaz Kodra” Parkingu te rruga”Ilaz Kodra” Parkingu te ndërmarrja “Termokos” Parkingu te ndërmarrja “Termokos” Parkingu te ndërmarrja “Termokos”",
+"perfunduar": false
+},
+{
+"muaji": "2020-08",
+"emri": "Rekonstruimi i Rrugëve dhe Parkingjeve në lagjen Dardania",
+"vlera": 348738.94,
+"operatori": "OE ”ALKO-IMPEX-General Construction”, SHPK, Prishtinë",
+"situacionet": [
+55000.0,
+202.0,
+50000.0,
+202.0,
+90000.0
+],
+"paguar": 195404.0,
+"progresi": "Për shkak të gjendjes aktuale, nuk është duke u punuar me kapacitet të plotë. Prej dt. 01.06.2020, janë rritur kapacitet. 74 Parkingu te rruga “Ilaz Kodra” 75 Parkingu te rruga”Ilaz Kodra” 76 Parkingu te “Termokosi” Parkingu te “Termokosi” 77 PARKINGU TE TERMOKOSI”",
+"perfunduar": false
+},
+{
+"muaji": "2020-10",
+"emri": "Rekonstruktimi i rrugëve dhe parkingjeve në lagjen “Dardania",
+"vlera": 348738.94,
+"operatori": "OE ”ALKO-IMPEX-General Construction” SHPK, Prishtinë",
+"situacionet": [
+55000.0,
+202.0,
+50000.0,
+202.0,
+90000.0,
+50000.0,
+202.0
+],
+"paguar": 245606.0,
+"progresi": "Për shkak të gjendjes aktuale, nuk është duke u punuar me kapacitet të plotë. Prej dt. 01.06.2020, janë rritur kapacitet. 32 Parkingu te rruga “Ilaz Kodra” 33 Parkingu te rruga”Ilaz Kodra” Parkingu te “Termokosi” 34 Parkingu te “Termokosi” 35 PARKINGU TE “TERMOKOSI”",
+"perfunduar": false
+},
+{
+"muaji": "2020-11",
+"emri": "Rekonstruktimi i rrugëve dhe parkingjeve në lagjen “Dardania",
+"vlera": 348738.94,
+"operatori": "OE “ALKO-IMPEX-General Construction” SHPK, Prishtinë",
+"situacionet": [
+55000.0,
+202.0,
+50000.0,
+202.0,
+90000.0,
+50000.0,
+202.0,
+60000.0
+],
+"paguar": 305606.0,
+"progresi": "45 Parkingu te rruga “Ilaz Kodra” 46 Parkingu te rruga ”Ilaz Kodra” 47 Parkingu te ndërmarrja “Termokos” Parkingu te ndërmarrja “Termokos” 48 PARKINGU TE NDËRMARRJA “TERMOKOS”",
+"perfunduar": false
+},
+{
+"muaji": "2020-12",
+"emri": "Rikonstruiktmi i rrugëve dhe parkingjeve në lagjen “Dardania",
+"vlera": 348738.94,
+"operatori": "OE ”ALKO-IMPEX” – “General Construction” SHPK, Prishti",
+"situacionet": [
+55000.0,
+202.0,
+50000.0,
+202.0,
+90000.0,
+50000.0,
+202.0,
+60000.0
+],
+"paguar": 305606.0,
+"progresi": "45 Parkingu te rruga “Ilaz Kodra” 46 Parkingu te rruga ”Ilaz Kodra” 47 Parkingu te ndërmarrja “Termokos” Parkingu te n. “Termokos” 48 PARKINGU TE NDËRMARRJA “TERMOKOS”",
+"perfunduar": false
+}
+],
+"616-19-57-5-2-1": [
+{
+"muaji": "2019-12",
+"emri": "Rikonstruktimi i rrugës “Hasan Remniku",
+"vlera": 143837.79,
+"operatori": "“LEDI ING” SHPK",
+"situacionet": [
+50000.0,
+50000.0,
+51562.34
+],
+"paguar": 151562.34,
+"progresi": "Punimet kanë përfunduar në vitin 2019.",
+"perfunduar": true
+}
+],
+"616-19-27-5-1-1": [
+{
+"muaji": "2019-12",
+"emri": "Ndërtimi i infrastrukturës rrugore në lagjen “Taslixhe",
+"vlera": 312542.32,
+"operatori": "“Rexha ” SHPK",
+"situacionet": [
+50000.0,
+212919.0
+],
+"paguar": 262919.0,
+"progresi": "Punimet do të përfundojnë në vitin 2020 .",
+"perfunduar": false
+},
+{
+"muaji": "2020-02",
+"emri": "Ndërtimi i infrastrukturës rrugore në lagjen “Taslixhe",
+"vlera": 312542.32,
+"operatori": "“Rexha ” SHPK",
+"situacionet": [
+50000.0,
+212919.0
+],
+"paguar": 262919.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-05",
+"emri": "Ndërtimi i infrastrukturës rrugore në lagjen “Taslixhe",
+"vlera": 312542.32,
+"operatori": "“Rexha” SHPK",
+"situacionet": [
+50000.0,
+212919.0
+],
+"paguar": 262919.0,
+"progresi": "Punimet do të përfundojnë në vitin 2020 . 43 44",
+"perfunduar": false
+},
+{
+"muaji": "2020-07",
+"emri": "Ndërtimi i infrastrukturës rrugore në lagjen “Taslixhe",
+"vlera": 312542.32,
+"operatori": "“Rexha” SHPK",
+"situacionet": [
+50000.0,
+212919.0
+],
+"paguar": 262919.0,
+"progresi": "Punimet do të përfundojnë në vitin 2020.",
+"perfunduar": false
+}
+],
+"616-19-110-5-1-1": [
+{
+"muaji": "2019-12",
+"emri": "Ndërtimi i parqeve rekroativo-sportive, renovimi i kompleksit Qafa",
+"vlera": 883783.42,
+"operatori": "“Rexha ” SHPK",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Mendojmë që punimet do të përfundojnë në vitin 2020 nëse nuk paraqitet ndonjë pengesë tjetër.",
+"perfunduar": false
+},
+{
+"muaji": "2020-02",
+"emri": "Ndërtimi i parqeve rekroativo-sportive – renovimi i kompleksit “Qafa",
+"vlera": 883783.42,
+"operatori": "“Rexha ” SHPK",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Mendojmë se punimet do të përfundojnë në vitin 2020, nëse nuk paraqitet ndonjë pengesë tjetër. @@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+"perfunduar": false
+},
+{
+"muaji": "2020-05",
+"emri": "Ndërtimi i parqeve rekroativo-sportive, renovimi i kompleksit “Qafa",
+"vlera": 883783.42,
+"operatori": "“Rexha ” SHPK",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Shpresojmë të zgjidhen problemet pronësoro - juridike. 41 42",
+"perfunduar": false
+},
+{
+"muaji": "2020-07",
+"emri": "Ndërtimi i parqeve rekroativo-sportive, renovimi i kompleksit “Qafa",
+"vlera": 883783.42,
+"operatori": "“Rexha” SHPK",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Shpresojmë të zgjidhen problemet pronësoro – juridike për zonat 1, 2 dhe 4 .",
+"perfunduar": false
+},
+{
+"muaji": "2020-08",
+"emri": "Ndërtimi i parqeve rekroativo-sportive –renovimi I kompleksit “Qafa",
+"vlera": 883783.42,
+"operatori": "“Rexha”SHPK",
+"situacionet": [
+50000.0,
+50000.0
+],
+"paguar": 100000.0,
+"progresi": "Shpresojmë të zgjidhen problemet me banorët për zonën 2 dhe 4 . 28 29",
+"perfunduar": false
+},
+{
+"muaji": "2020-09",
+"emri": "Ndërtimi i parqeve rekroativo-sportive, renovimi i kompleksit “Qafa",
+"vlera": 883783.42,
+"operatori": "“Rexha” SHPK",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 150000.0,
+"progresi": "Shpresojmë të zgjidhen problemet me banorët për zonën 2 dhe 4 . 30 31",
+"perfunduar": false
+},
+{
+"muaji": "2020-10",
+"emri": "Ndërtimi i parqeve rekroativo-sportive, renovimi i kompleksit “Qafa",
+"vlera": 883783.42,
+"operatori": "“Rexha” SHPK",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 150000.0,
+"progresi": "Shpresojmë të zgjidhen problemet me banorët për zonën 2 dhe 4. 39 40",
+"perfunduar": false
+},
+{
+"muaji": "2020-11",
+"emri": "Ndërtimi i parqeve rekroativo-sportive – renovimi i kompleksi “Qafa",
+"vlera": 883783.42,
+"operatori": "“Rexha” SHPK",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 200000.0,
+"progresi": "Shpresojmë të zgjidhen problemet me banorët për zonat 2 dhe 4 . 18 19",
+"perfunduar": false
+},
+{
+"muaji": "2020-12",
+"emri": "Ndërtimi i parqeve rekroativo-sportive, renovimi i kompleksit “Qafa” në Prishtinë",
+"vlera": 883783.42,
+"operatori": "“Rexha” SHPK",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 200000.0,
+"progresi": "Shpresojmë të zgjidhen problemet me banorët për zonën 2 dhe 4. 19 20",
+"perfunduar": false
+},
+{
+"muaji": "2021-04",
+"emri": "Ndërtimi i parqeve rekroativo-sportive, renovimi i kompleksit “Qafa",
+"vlera": 883783.42,
+"operatori": "“Rexha ”SHPK",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0,
+100000.0,
+50000.0
+],
+"paguar": 350000.0,
+"progresi": "Shpresojmë të zgjidhen problemet me banorët për zonën 2 dhe 4 . 22 23",
+"perfunduar": false
+},
+{
+"muaji": "2021-05",
+"emri": "Ndërtimi i parqeve rekroativo-sportive, renovimi I, KompleksitQafa",
+"vlera": 883783.42,
+"operatori": "“Rexha ”SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Shpresojmë të zgjidhen problemet me banorët për zonën 2 dhe 4 . 18 19",
+"perfunduar": false
+},
+{
+"muaji": "2021-06",
+"emri": "Ndërtimi I parqeve rekroativo-sportive – renovimi i Kompleksit Qafa",
+"vlera": 883783.42,
+"operatori": "“Rexha” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Shpresojmë të zgjidhen problemet me banorët për zonën 2 dhe 4 . 50 Drejtori : Gëzim Mehmeti Prishtinë, qershor 2021",
+"perfunduar": false
+},
+{
+"muaji": "2021-09",
+"emri": "Ndërtimi i parqeve rekroativo-sportive –renovimi i kompleksit “Qafa",
+"vlera": 883783.42,
+"operatori": "“Rexha” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Shpresojmë të zgjidhen problemet me banorët për zonën 2 dhe 4 .",
+"perfunduar": false
+}
+],
+"616-19-1037-5-1-1": [
+{
+"muaji": "2019-12",
+"emri": "Implementimi i Planit të mobilitetit – Sanimi, rikonstruktimi i parkingjeve dhe hapësirave gjelbruse- loto 1",
+"vlera": 500.0,
+"operatori": "“ Joos & Krasniqi – baze” SPK, adresa Junik - Deqan",
+"situacionet": [
+58000.0
+],
+"paguar": 58000.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-02",
+"emri": "Implementimi i Planit të mobilitetit , sanimi, rikonstruktimi i parkingjeve dhe hapësirave gjelbëruse - Loto 1",
+"vlera": 500.0,
+"operatori": "“ Joos & Krasniqi – baze” SHPK, Junik - Deqan",
+"situacionet": [
+58451.94
+],
+"paguar": 58451.94,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-05",
+"emri": "Implementimi i Planit të mobilitetit – Sanimi, rikonstruktimi i parkingjeve dhe hapsirave gjelbruse- Loti 1",
+"vlera": 500.0,
+"operatori": "“ Joos & Krasniqi – baze” SHPK, Junik",
+"situacionet": [
+58451.94,
+78008.36
+],
+"paguar": 136460.3,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-08",
+"emri": "Implementimi i Planit te mobilitetit – Sanimi, rikonstruktimi i parkingjeve dhe hapësirave gjelbëruse - Loti 1",
+"vlera": 500.0,
+"operatori": "“ Joos & Krasniqi – Baze” SHPK, adresa Junik – Deqan",
+"situacionet": [
+58451.94,
+78008.36
+],
+"paguar": 136460.3,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-09",
+"emri": "Implementimi i planit të mobilitetit – Sanimi, rikonstruimi i parkingjeve dhe hapësirave gjelbëruse - Loti 1",
+"vlera": 500.0,
+"operatori": "“ Joos& Krasniqi – baze” SHPK, Junik - Deqan",
+"situacionet": [
+58451.94,
+78008.36
+],
+"paguar": 136460.3,
+"progresi": "35 36",
+"perfunduar": false
+}
+],
+"616-18-105-5-2-1": [
+{
+"muaji": "2019-12",
+"emri": "Rikonstruktimi i rrugëve në lagjen “Arbëria",
+"vlera": 79874.0,
+"operatori": "SHPK “Seti Comerce”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+}
+],
+"616-19-151-5-2-1": [
+{
+"muaji": "2020-02",
+"emri": "Ndërtimi i infrastrukturës për rrugët në Lagjen e Ramabajve- Hajvali",
+"vlera": 207977.0,
+"operatori": "“Noti Beton” SHPK, Llazarevë",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-03",
+"emri": "Ndërtimi i infrastrukturës për rrugët në Lagjen e Ramabajve- Hajvali",
+"vlera": 207977.0,
+"operatori": "“Noti – Beton” SHPK, Llazarevë",
+"situacionet": [],
+"paguar": 0,
+"progresi": "26 27",
+"perfunduar": false
+},
+{
+"muaji": "2020-04",
+"emri": "Ndërtimi i infrastrukturës per rrugët ne lagjen e Ramabajve- Hajvali",
+"vlera": 207977.0,
+"operatori": "“Noti – Beton” Sh.p.k. Llazarevë",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "12 13",
+"perfunduar": false
+},
+{
+"muaji": "2020-05",
+"emri": "Ndërtimi i infrastrukturës për rrugët në Lagjen e Ramabajve, Hajvali",
+"vlera": 207977.0,
+"operatori": "“Noti – Beton” SHPK, Llazarevë",
+"situacionet": [
+50000.0,
+50000.0
+],
+"paguar": 100000.0,
+"progresi": "23 24",
+"perfunduar": false
+},
+{
+"muaji": "2020-07",
+"emri": "Ndërtimi i infrastrukturës për rrugët në Lagjen e Ramabajve- Hajvali",
+"vlera": 207977.0,
+"operatori": "“Noti – Beton” SHPK, Llazarevë",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+40000.0
+],
+"paguar": 190000.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-08",
+"emri": "Ndërtimi i infrastrukturës rrugore në Lagjen e Ramabajve-Hajvali",
+"vlera": 207977.0,
+"operatori": "“Noti – Beton” SHPK, Llazarevë",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+40000.0
+],
+"paguar": 190000.0,
+"progresi": "6 7",
+"perfunduar": false
+},
+{
+"muaji": "2020-09",
+"emri": "Ndërtimi i infrastrukturës për rrugët në Lagjen e Ramabajve- Hajvali",
+"vlera": 207977.0,
+"operatori": "“Noti – Beton” SHPK, Llazarevë",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+40000.0
+],
+"paguar": 190000.0,
+"progresi": "4 5",
+"perfunduar": false
+}
+],
+"616-19-189-5-2-1": [
+{
+"muaji": "2020-02",
+"emri": "Ndërtimi i bazës së Monumentit “ New Born",
+"vlera": 22245.36,
+"operatori": "NP “Izolimi”, adresa” “Përroi i Njelmët”, Prishtinë",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-05",
+"emri": "Ndërtimi i bazës së monumentit “NeW Born",
+"vlera": 22245.36,
+"operatori": "NP “Izolimi”, adresa “Përroi i Njelmët”, Prishtinë",
+"situacionet": [],
+"paguar": 0,
+"progresi": "71 72 Drejtori : Gëzim Mehmeti Prishtinë, maj 2020",
+"perfunduar": false
+},
+{
+"muaji": "2020-08",
+"emri": "Ndërtimi i bazës së monumentit “NewBorn",
+"vlera": 22245.36,
+"operatori": "NP “Izolimi”, adresa, Përroi i Njelmët, Prishtinë",
+"situacionet": [
+21959.12
+],
+"paguar": 21959.12,
+"progresi": "",
+"perfunduar": false
+}
+],
+"616-19-26-5-1-1": [
+{
+"muaji": "2020-02",
+"emri": "Implementimi i planit të mobilitetit - sanimi, rekonstruimi i rrugëve - Lot II",
+"vlera": 500000.0,
+"operatori": "“Papenburgu” dhe “Adriani Company“",
+"situacionet": [
+111264.92,
+41067.26
+],
+"paguar": 152332.18,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-07",
+"emri": "Implementimi i Planit të mobilitetit - Sanimi, rikonstruktimi i rrugëve - Loti II",
+"vlera": 500000.0,
+"operatori": "“Papenburg & Adrianicompany ‘’,",
+"situacionet": [
+111264.92,
+41067.26,
+121095.05
+],
+"paguar": 273427.23,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-08",
+"emri": "Implementimi i Planit të mobilitetit - sanimi, rekonstruimi i rrugëve - Loti II",
+"vlera": 500000.0,
+"operatori": "“Papenburg” & “Adrianicompany‘’",
+"situacionet": [
+111264.92,
+41067.26,
+121095.0,
+83612.83
+],
+"paguar": 357040.01,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-10",
+"emri": "Implementimi i planit të mobilitetit, sanimi, rikonstruktimi i rrugëve - Loti II",
+"vlera": 500000.0,
+"operatori": "“Papenburgu” & “Adriani Company ‘’",
+"situacionet": [
+111264.92,
+41067.26,
+121095.05,
+83612.83
+],
+"paguar": 357040.06,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-11",
+"emri": "Implementimi i planit të mobilitetit - sanimi, rekonstruktimi i rrugëve - Loti II",
+"vlera": 500000.0,
+"operatori": "“Papenburgu” & “Adrianicompany ‘’",
+"situacionet": [
+111264.92,
+41067.26,
+121095.05,
+83612.83,
+142959.94
+],
+"paguar": 500000.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-12",
+"emri": "Implementimi i planit të mobilitetit - sanimi, rikonstruktimi i rrugëve - Loti II",
+"vlera": 500000.0,
+"operatori": "“Papenburgu” dhe “Adriani Company‘’",
+"situacionet": [
+111264.92,
+41067.26,
+121095.05,
+83612.83,
+142959.94
+],
+"paguar": 500000.0,
+"progresi": "",
+"perfunduar": false
+}
+],
+"616-19-185-5-2-1": [
+{
+"muaji": "2020-05",
+"emri": "Ndërtimi i rrugëve ne lagjet “Canolli”, “Qazimaj” dhe “Sekiraqa” në fshatin Prapashticë",
+"vlera": 279385.68,
+"operatori": "”Milenium Konstruction” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet do të përfundojnë në vitin 2020.",
+"perfunduar": false
+},
+{
+"muaji": "2020-07",
+"emri": "Ndërtimi i rrugëve ne lagjet: “Canolli”, “Qazimi” dhe “Sekiraqa” ne fshatin Prapashticë",
+"vlera": 279385.68,
+"operatori": "”Milenium KonstructionSh.p.k.”",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Punimet do të përfundojnë në vitin 2020. @@@@@@@@@@@",
+"perfunduar": false
+},
+{
+"muaji": "2020-08",
+"emri": "Ndërtimi i rrugëve në lagjet “Canolli”, “Qazimaj” dhe “Sekiraqa” në fshatin Prapashticë, si dhe aneks- kontrata",
+"vlera": 279385.68,
+"operatori": "”Milenium Konstruction” SHPK",
+"situacionet": [
+50000.0,
+45000.0
+],
+"paguar": 95000.0,
+"progresi": "Punimet do të përfundojnë në vitin 2020.",
+"perfunduar": false
+},
+{
+"muaji": "2020-09",
+"emri": "Ndërtimi i rrugëve në lagjet “Canolli”, “Qazimaj” dhe “Sekiraqa” ne fshatin Prapashticë, si dhe aneks-kontrata",
+"vlera": 279385.68,
+"operatori": "”Milenium Konstruction”, SHPK",
+"situacionet": [
+50000.0,
+45000.0,
+120000.0,
+64119.54,
+27930.0
+],
+"paguar": 307049.54,
+"progresi": "Kane përfunduar të gjitha punimet",
+"perfunduar": true
+}
+],
+"616-19-28-5-1-1": [
+{
+"muaji": "2020-07",
+"emri": "Rikonstruktimi i rrugës “Agim Ramadani",
+"vlera": 398092.4,
+"operatori": "SHPK ”RSM Company”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "- Punimet kanë filluar të ekzekutohen më 08.06.2020.",
+"perfunduar": false
+},
+{
+"muaji": "2020-08",
+"emri": "Rikonstruktimi i rrugës “Agim Ramadani",
+"vlera": 398092.4,
+"operatori": "SHPK ”RSM Company”",
+"situacionet": [
+50410.0
+],
+"paguar": 50410.0,
+"progresi": "- Punimet kane filluar të ekzekutohen më 08.06.",
+"perfunduar": false
+},
+{
+"muaji": "2020-09",
+"emri": "Rikonstruktimi i rrugës “Agim Ramadani",
+"vlera": 398092.4,
+"operatori": "SHPK ”RSM Company”",
+"situacionet": [
+50410.0,
+50000.0
+],
+"paguar": 100410.0,
+"progresi": "- Punimet kanë filluar të ekzekutohen më 08.06.2020.",
+"perfunduar": false
+},
+{
+"muaji": "2020-10",
+"emri": "Rikonstruktimi i rrugës “Agim Ramadani",
+"vlera": 398092.4,
+"operatori": "SHPK ”RSM Company”",
+"situacionet": [
+50410.0,
+50000.0
+],
+"paguar": 100410.0,
+"progresi": "Duke i pasur parasysh pengesat nga qarkullimi i dendur i veturave dhe zhvillimi i punimeve nga operatori i KEDS, punimet jane duke u zhvilluar me kapacitet jo të plotë dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2020-11",
+"emri": "Rikonstruktimi i rrugës “Agim Ramadani",
+"vlera": 398092.4,
+"operatori": "SHPK ”RSM Company”",
+"situacionet": [
+50410.0,
+50000.0,
+106858.5
+],
+"paguar": 207268.5,
+"progresi": "Duke i pasur parasysh pengesat nga qarkullimi i dendur i veturave dhe zhvillimit të punimeve nga operatori KEDS, punimet jane duke u zhvilluar me kapacitet jo të plotë dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2020-12",
+"emri": "Rikonstruimi i rrugës “Agim Ramadani",
+"vlera": 398092.4,
+"operatori": "SHPK ”RSM Company”",
+"situacionet": [
+50410.0,
+50000.0,
+106858.5,
+150160.11
+],
+"paguar": 357428.61,
+"progresi": "Duke i pasur parasysh pengesat nga qarkullimi i dendur i veturave dhe zhvillimit të punimeve nga operatori KEDS, punimet jane duke u zhvilluar me kapacitet jo të plotë dinamik. 4 5",
+"perfunduar": false
+},
+{
+"muaji": "2021-04",
+"emri": "Rikonstruktimi i rrugës “Agim Ramadani",
+"vlera": 398092.4,
+"operatori": "SHPK ”RSM Company”",
+"situacionet": [
+50410.0,
+50000.0,
+106858.5,
+150160.11
+],
+"paguar": 357428.61,
+"progresi": "Duke i pasur parasysh pengesat nga qarkullimi i dendur i veturave dhe zhvillimit të punimeve nga operatori i KEDS-it, punimet jane duke u zhvilluar me kapacitet jo të plotë dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2021-05",
+"emri": "Rikonstruktimi i rrugës “Agim Ramadani",
+"vlera": 398092.4,
+"operatori": "SHPK “RSM Company”",
+"situacionet": [
+50410.0,
+50000.0,
+106858.5,
+150160.11
+],
+"paguar": 357428.61,
+"progresi": "Duke i pasur parasysh pengesat nga qarkullimi i dendur i veturave dhe zhvillimit të punimeve nga operatori i KEDS-it, punimet jane duke u zhvilluar me kapacitet jo të plotë dinamik.",
+"perfunduar": false
+},
+{
+"muaji": "2021-06",
+"emri": "Rikonstruktimi i rrugës “Agim Ramadani",
+"vlera": 398092.4,
+"operatori": "SHPK ”RSM Company”",
+"situacionet": [
+50410.0,
+50000.0,
+106858.5,
+150160.11,
+22239.26
+],
+"paguar": 379667.87,
+"progresi": "- Më 05.05.2021 kanë përfunduar të gjitha punimet. ( Në bazë të ditarit ndërtimor)",
+"perfunduar": true
+}
+],
+"616-19-1118-5-1-1": [
+{
+"muaji": "2020-07",
+"emri": "Ndërtimi i infrastrukturës rrugore në rrugën “Llapi",
+"vlera": 112340.0,
+"operatori": "SHPK “NOTI – BETON “",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Kontrata nuk ka arritur të realizohet sipas projektit, pas ndërtimi të urës nga Ministria e Infrastrukturës, andaj menaxheri paraprak ka definuar trasenë e re, e cila është në përfundim. *Foto gjatë ekzekutimit të punimeve",
+"perfunduar": false
+},
+{
+"muaji": "2020-08",
+"emri": "Ndërtimi i infrastrukturës rrugore në rrugën “Llapi",
+"vlera": 112340.0,
+"operatori": "N.P.N “LINDI“",
+"situacionet": [
+28149.6,
+50000.0
+],
+"paguar": 78149.6,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-10",
+"emri": "Ndërtimi i infrastrukturës rrugore në rrugën “Llapi",
+"vlera": 112340.0,
+"operatori": "NPN “LINDI“",
+"situacionet": [
+28149.6,
+50000.0,
+33325.4
+],
+"paguar": 111475.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-11",
+"emri": "Ndërtimi i kanalizimit fekal dhe atmosferik në fshatin Mramor – Busi – Suteskë",
+"vlera": 112340.0,
+"operatori": "NPN “LINDI“",
+"situacionet": [
+28149.6,
+50000.0,
+33325.4
+],
+"paguar": 111475.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-12",
+"emri": "Ndërtimi i kanalizimit fekal dhe atmosferik në fshatrat Mramor, Busi, Suteskë",
+"vlera": 112340.0,
+"operatori": "NPN “LINDI“",
+"situacionet": [
+28149.6,
+50000.0,
+33325.4
+],
+"paguar": 111475.0,
+"progresi": "",
+"perfunduar": false
+}
+],
+"616-19-115-5-2-1": [
+{
+"muaji": "2020-07",
+"emri": "Ndërtimi i infrastrukturës rrugore në rrugën “Llapi",
+"vlera": 194438.0,
+"operatori": "SHPK “NOTI – BETON “",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-08",
+"emri": "Ndërtimi i infrastrukturës rrugore në rrugën “Llapi",
+"vlera": 194438.0,
+"operatori": "SHPK “NOTI – BETON “",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Kontrata nuk ka arritur të realizohet për shkak të mos koordinimit ndërinstitucional, andaj jemi në pritje. Tenderimi i rrjetit të ujësjellësit është në fazën përfundimtare. Pas realizimit të rrjetit të ujit do të vazhdohet kontrata. 40 *Foto gjatë ekzekutimit të punimeve 41",
+"perfunduar": false
+},
+{
+"muaji": "2020-10",
+"emri": "Ndërtimi i infrastrukturës rrugore në rrugën “Llapi",
+"vlera": 194438.0,
+"operatori": "SHPK “NOTI – BETON “",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Kontrata nuk ka arritur të realizohet për shkak të mos koordinimit ndërinstitucional, andaj jemi në pritje. KEDS ka bërë shtrirjen e rrjetit në rrugën “Llapi”, tani jemi duke realizuar rrjetitn e ujësjellësit me kontratë të re. Pas përfundimit të ujësjellësit do të vazhdojmë kontratën. 54 *Foto gjat",
+"perfunduar": false
+},
+{
+"muaji": "2020-11",
+"emri": "Ndërtimi i infrastrukturës rrugore në rrugën “Llapi",
+"vlera": 194438.0,
+"operatori": "SHPK “NOTI – BETON“",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Nuk është bërë realizimi i kontratës për shkak të mos koordinimit ndërinstitucional, andaj jemi në pritje. KEDS ka bërë shtrirjen e rrjetit në rrugën “Llapi”, tani jemi duke realizuar rrjetitn e ujësjellësit, me kontratë të re. Pas përfundimit të ujësjellësit do të vazhdojmë kontratën. 22 *Foto gjat",
+"perfunduar": false
+},
+{
+"muaji": "2020-12",
+"emri": "Ndërtimi i infrastrukturës rrugore në rrugën “Llapi",
+"vlera": 194438.0,
+"operatori": "SHPK “NOTI – BETON “",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Kontrata nuk ka arritur të realizohet për shkak të mos koordinimit ndërinstitucional, andaj jemi në pritje. KEDS i ka bërë shtrirjen e rrjetit në rrugën “Llapi”, tani jemi duke realizuar rrjetitn e ujësjellësit, me kontratë të re. Pas përfundimit të ujësjellësit do të vazhdojmë kontratën. 23 *Foto g",
+"perfunduar": false
+},
+{
+"muaji": "2021-05",
+"emri": "Ndërtimi i infrastrukturës rrugore në rrugën “Llapi",
+"vlera": 194438.0,
+"operatori": "SHPK “NOTI – BETON “",
+"situacionet": [
+50000.0,
+50000.0
+],
+"paguar": 100000.0,
+"progresi": "Kontrata nuk ka arritur të realizohet për shkak të mos koordinimit ndërinstitucional, andaj jemi në pritje. KEDS ka bërë shtrirjen e rrjetit në rrugën “Llapi”, gjithashtu është bërë shtrirja e rrjetit të ujësjellësit. Tani jemi duke vazhduar kontratën, ku me punë kemi arritur të bëjmë përgatitjen e ",
+"perfunduar": false
+}
+],
+"616-19-211-5-2-1": [
+{
+"muaji": "2020-08",
+"emri": "Ndërtimi i rrugës paralel me rrugën “B’’",
+"vlera": 298327.13,
+"operatori": "“Beni-Com” SHPK & “All Stone” SHPK",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Progresi i punëve ka qenë i kënaqshëm. 30 *Foto gjat ekzekutimit të punimeve 31",
+"perfunduar": false
+},
+{
+"muaji": "2020-10",
+"emri": "Ndërtimi i rrugës paralel me rrugën “B’’",
+"vlera": 298327.13,
+"operatori": "“Beni-Com” SHPK & “All Stone” SHPK",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Progresi i punëve ka qenë i kënaqshëm. 44 *Foto gjatë ekzekutimit të punimeve 45",
+"perfunduar": false
+},
+{
+"muaji": "2020-11",
+"emri": "Ndërtimi i rrugës paralel me rrugën “B’’",
+"vlera": 298327.13,
+"operatori": "“Beni-Com” SHPK & “All Stone” SHPK",
+"situacionet": [
+50000.0,
+50000.0
+],
+"paguar": 100000.0,
+"progresi": "Progresi i punëve ka qene i kënaqshëm. 38 *Foto gjatë ekzekutimit të punimeve 39 40",
+"perfunduar": false
+},
+{
+"muaji": "2021-04",
+"emri": ",, Ndërtimi i rrugës paralel me rrugën B’’",
+"vlera": 298327.13,
+"operatori": "“Beni-Com” SHPK “All Stone” SHPK",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 200000.0,
+"progresi": "Progresi i punëve ka qenë i kënaqshëm. 30 *Foto gjatë ekzekutimit të punimeve",
+"perfunduar": false
+},
+{
+"muaji": "2021-05",
+"emri": "Ndërtimi i rrugës paralel me rrugën “B",
+"vlera": 298327.13,
+"operatori": "“Beni-Com” SHPK “All Stone” SHPK",
+"situacionet": [
+50000.0,
+50000.0,
+50000.0,
+50000.0
+],
+"paguar": 200000.0,
+"progresi": "Progresi i punëve ka qenë i kënaqshëm. 26 *Foto gjat ekzekutimit të punimeve",
+"perfunduar": false
+}
+],
+"616-14-176-5-2-1": [
+{
+"muaji": "2020-09",
+"emri": "Rikonstruktimi i rrugëve në lagjen “Arbëria",
+"vlera": 79874.0,
+"operatori": "SHPK “Seti Comerce”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+}
+],
+"616-20-81-5-2-1": [
+{
+"muaji": "2020-10",
+"emri": "Hapja e rrugëve të reja në Prishtinë",
+"vlera": 241064.8,
+"operatori": "“Ekskavatori” SHPK & “DT Mining” SHPK",
+"situacionet": [
+39945.0
+],
+"paguar": 39945.0,
+"progresi": "Progresi i punëve ka qenë i kënaqshëm. 41 *Foto gjat ekzekutimit të punimeve 42 43",
+"perfunduar": false
+},
+{
+"muaji": "2020-11",
+"emri": "Hapja e rrugëve të reja në Prishtinë",
+"vlera": 241064.8,
+"operatori": "“Ekskavatori” SHPK & DT “Mining” SHPK",
+"situacionet": [
+39945.0
+],
+"paguar": 39945.0,
+"progresi": "Progresi i punëve ka qenë i kënaqshëm. 28 *Foto gjat ekzekutimit të punimeve 29 @@@@@@@@@@@@@@@@@@@@@@@@@@@ 30",
+"perfunduar": false
+},
+{
+"muaji": "2020-12",
+"emri": "Hapja e rrugëve të reja në Prishtinë",
+"vlera": 241064.8,
+"operatori": "“Eskavatori” SHPK , DT “Mining” SHPK",
+"situacionet": [
+39945.0
+],
+"paguar": 39945.0,
+"progresi": "Progresi i punëve ka qenë i kënaqshëm. 29 *Foto gjat ekzekutimit të punimeve 30 31",
+"perfunduar": false
+},
+{
+"muaji": "2021-07",
+"emri": "Hapja e rrugëve te reja në Prishtinë",
+"vlera": 241064.8,
+"operatori": "“Ekskavatori” SHPK DT “Mining” SHPK",
+"situacionet": [
+39945.0,
+20000.0,
+81081.0,
+54523.5
+],
+"paguar": 195549.5,
+"progresi": "Progresi i punëve ka qenë i kënaqshëm.",
+"perfunduar": false
+}
+],
+"616-18-415-5-1-1": [
+{
+"muaji": "2020-10",
+"emri": "Ndërtimi i kanalizimit fekal, atmosferik, ujësjellësit, si dhe rikonstruimi i rrugës dhe trotuareve në lagjen “Sofalia”, për rrugët “Shpëtim Robaj” dh",
+"vlera": 933447.35,
+"operatori": "OE “Gashi Ing” SHPK, Suharekë",
+"situacionet": [
+605814.39,
+50000.0
+],
+"paguar": 655814.39,
+"progresi": "",
+"perfunduar": false
+},
+{
+"muaji": "2020-11",
+"emri": "Ndërtimi i kanalizimit fekal, atmosferik, ujësjellësit, si dhe rikonstruktimi i rrugës dhe trotuareve në lagjen “Sofalia” për rrugët “Shpëtim Robaj” d",
+"vlera": 933447.35,
+"operatori": "OE “Gashi Ing” SHPK, Suharekë",
+"situacionet": [
+605814.39,
+50000.0
+],
+"paguar": 655814.39,
+"progresi": "Punimet janë duke vazhduar në rrugën “Sabit Mushica”, përkundër asaj që nuk është arritur marrveshje me pronarin e parcelës që e atakon projektin. 24 *Foto gjatë ekzekutimit të punimeve 25",
+"perfunduar": false
+},
+{
+"muaji": "2020-12",
+"emri": "Ndërtimi i kanalizimit fekal, atmosferik, ujësjellësit, si dhe rikonstruktimi i rrugës dhe trotuareve në lagjen “Sofalia”, në rrugët “Shpetim Robaj” d",
+"vlera": 933447.35,
+"operatori": "OE “Gashi Ing” SHPK, Suharekë",
+"situacionet": [
+605814.39,
+50000.0
+],
+"paguar": 655814.39,
+"progresi": "Punët janë duke vazhduar në rrugën “Sabit Mushica”, përkundër që nuk është arritur marrveshje me pronarin e parcelës që e atakon projektin. 25 *Foto gjatë ekzekutimit të punimeve 26",
+"perfunduar": false
+},
+{
+"muaji": "2021-08",
+"emri": "Ndërtimi i kanalizimit fekal, atmosferik, ujësjellësit, si dhe rikonstruktimi i rrugës dhe trotuareve në lagjen “Sofalia” për rrugët “Shpetim Robaj” d",
+"vlera": 933447.35,
+"operatori": "“Gashi Ing” SHPK, Suharekë",
+"situacionet": [
+605814.39,
+50000.0,
+50000.0,
+50000.0,
+83371.0
+],
+"paguar": 839185.39,
+"progresi": "Punët jan duke vazhduar në rrugën “Sabit Mushica”, përkundër që nuk është arritur marrëveshje me pronarin e parcelës që atakohet në këtë projekt. Është shtruar shtresa e parë e asfaltbetonit t=8cm, pritet së shpejti të shtrohet edhe shtresa finale pas ngritjes së pusetave. 30 *Foto gjatë ekzekutimit",
+"perfunduar": false
+}
+],
+"616-20-39-5-1-1": [
+{
+"muaji": "2020-11",
+"emri": "Ndërtimi i rrugës në lagjen “Isufi”, Keqekollë",
+"vlera": 117164.07,
+"operatori": "NPSH ”Bageri”",
+"situacionet": [
+30100.0
+],
+"paguar": 30100.0,
+"progresi": "Punimet janë duke u zhivlluar sipas planit të paraparë dinamik",
+"perfunduar": false
+},
+{
+"muaji": "2020-12",
+"emri": "Ndertimi i rruges në lagjen “Isufi”, Keqekollë",
+"vlera": 117164.07,
+"operatori": "NPSH ”Bageri”",
+"situacionet": [
+30100.0,
+72466.97
+],
+"paguar": 102566.97,
+"progresi": "Punimet kanë përfunduar sipas planit të paraparë dinamik. Afati për përfundimin e punëve ka qenë 90 ditë kalendarike.",
+"perfunduar": true
+},
+{
+"muaji": "2021-05",
+"emri": "Ndërtimi i rrugëve rurale me infrastructurë përcjellëse-Loti7 Ndërtimi i rrugës Dragovc-Gulmivadë",
+"vlera": 257597.79,
+"operatori": ",,Kosova Asfalt’’ SHPK ‘’ADNAN BISLIMI’’ BI",
+"situacionet": [
+210.0,
+172.22
+],
+"paguar": 382.22,
+"progresi": "Punëkryerësi aktualisht është duke e përgatitur dokumentacionin teknik për përmbylljen e kontratës.",
+"perfunduar": false
+},
+{
+"muaji": "2021-06",
+"emri": "Ndërtimi i rrugës në lagjen Kllokoqi - Marevc",
+"vlera": 191198.0,
+"operatori": "OE ”Ledi Ing” SHPK, Caralevë.",
+"situacionet": [
+316.0,
+54.4
+],
+"paguar": 370.4,
+"progresi": "-Punimet janë duke u realizuar sipas dinamikës së paraparë. 32 33",
+"perfunduar": false
+},
+{
+"muaji": "2021-07",
+"emri": "Ndërtimi i rrugës në Lagjen e Kllokoqve - Marevc",
+"vlera": 191198.0,
+"operatori": "”Ledi Ing”, SHPK, Carralevë",
+"situacionet": [
+316.0,
+54.4
+],
+"paguar": 370.4,
+"progresi": "-Punimet janë duke u realizuar sipas dinamikës së paraparë. 36 37",
+"perfunduar": false
+},
+{
+"muaji": "2021-09",
+"emri": "Ndërtimi i rrugës Stallovë-Zllashë” – Loti 1",
+"vlera": 789377.55,
+"operatori": null,
+"situacionet": [
+100.0
+],
+"paguar": 100.0,
+"progresi": "-Punimet janë duke u realizuar sipas dinamikës së paraparë. 18 19",
+"perfunduar": false
+},
+{
+"muaji": "2021-11",
+"emri": "Ndërtimi i rrugës në lagjen Kllokoqi - Marevc",
+"vlera": 191198.0,
+"operatori": "OE ”Ledi Ing” SHPK, rr. “Milaim Beha”, Carralevë.",
+"situacionet": [
+316.0,
+54.4
+],
+"paguar": 370.4,
+"progresi": "-Punimet janë duke u realizuar sipas një dinamike të re, për shkak të rrëshqitjes së gurëve në disa pozicione dhe disa problemeve pronësore juridike.",
+"perfunduar": false
+}
+],
+"616-20-0-3-9-5": [
+{
+"muaji": "2020-11",
+"emri": "Ndërtimi i rrugës në Mramor, lagjja “Kullaj",
+"vlera": 144822.25,
+"operatori": "NPSH ”Beni Contruction” SHPK, Vb Tofaj",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet janë duke u zhivlluar sipas planit të paraparë dinamik 16 17",
+"perfunduar": false
+},
+{
+"muaji": "2020-12",
+"emri": "Ndërtimi i rrugës në Mramor, lagjja “Kullaj",
+"vlera": 144822.25,
+"operatori": "NPSH ”Beni Contruction” SHPK, VB Tofaj",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet janë duke u zhivlluar sipas planit të paraparë dinamik. 17 18",
+"perfunduar": false
+},
+{
+"muaji": "2021-05",
+"emri": "Ndertimi i rruges në lagjen “Mramor”, lagjen “Kullaj",
+"vlera": 144822.25,
+"operatori": "NPSH ”Beni Contruction, SHPK, Vb Tofaj",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet janë duke u zhivlluar sipas planit dinamik të paraparë.",
+"perfunduar": false
+},
+{
+"muaji": "2021-06",
+"emri": "Ndërtimi i rrugës në fshatin Mramor, lagjen Kullaj",
+"vlera": 144822.25,
+"operatori": "NPSH ”Beni Contruction” SHPK Vb Tofaj",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet janë duke u zhivlluar sipas planit dinamik të paraparë 16 17",
+"perfunduar": false
+},
+{
+"muaji": "2021-07",
+"emri": "Ndërtimi i rrugës në Mramor, lagjja Kullaj",
+"vlera": 144822.25,
+"operatori": "NPSH ”Beni Contruction” SHPK Vb ”Tofaj”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet janë duke u zhivlluar sipas planit dinamik të paraparë. 17 18",
+"perfunduar": false
+}
+],
+"616-20-5039-5-2-1": [
+{
+"muaji": "2020-11",
+"emri": "Ndërtimi i rrjetit të furnizimit me ujë dhe kyqjeve shtëpiake në rrugën “Llapi",
+"vlera": 47060.35,
+"operatori": "OE “CO-ING” NNSH, Prishtinë",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punët janë duke u zhvilluar sipas kontratës, me përjashtim të disa punëve të parapara kryesisht nëntokësore. 26 *Foto gjatë ekzekutimit të punimeve 27",
+"perfunduar": false
+},
+{
+"muaji": "2020-12",
+"emri": "Ndërtimi i rrjetit të furnizimit me ujë dhe kyçjeve shtëpiake në rrugën “Llapi",
+"vlera": 47060.35,
+"operatori": "OE “CO-ING” NN – Prishtinë",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punët janë duke u zhvilluar sipas kontratës, me përjashtim të disa punëve të parapakryesishtë nëntokësore. 27 *Foto gjatë ekzekutimit të punimeve 28",
+"perfunduar": false
+}
+],
+"616-20-119-5-2-1": [
+{
+"muaji": "2021-04",
+"emri": "Rikonstruktimi i rrugës “Haxhi Zeka”, krahu 1, 2, 3, rr. “Mentor Ratkoceri",
+"vlera": 350006.51,
+"operatori": "“Kema Company”",
+"situacionet": [
+30000.0,
+30000.0
+],
+"paguar": 60000.0,
+"progresi": "Progresi i punëve ka qene i kënaqshëm. 28 *Foto gjat ekzekutimit të punimeve 29",
+"perfunduar": false
+},
+{
+"muaji": "2021-05",
+"emri": "Rikonstruimi i rrugës “Haxhi Zeka”, krahu 1, 2, 3 “Mentor Ratkoceri",
+"vlera": 350006.51,
+"operatori": "“Kema Company” SHPK",
+"situacionet": [
+30000.0,
+50000.0
+],
+"paguar": 80000.0,
+"progresi": "Progresi i punëve ka qene i kënaqshëm. 24 *Foto gjat ekzekutimit të punimeve 25",
+"perfunduar": false
+},
+{
+"muaji": "2021-07",
+"emri": "Rikonstruimi i rrugës “Haxhi Zeka”, krahu 1, 2, 3, rr. “ Mentor Ratkoceri",
+"vlera": 350006.51,
+"operatori": "“Kema Company” SHPK",
+"situacionet": [
+30000.0,
+50000.0
+],
+"paguar": 80000.0,
+"progresi": "Progresi i punëve ka qenë i kënaqshëm. 50 *Foto gjat ekzekutimit të punimeve 51 52",
+"perfunduar": false
+}
+],
+"616-20-40-5-1-1": [
+{
+"muaji": "2021-05",
+"emri": "Ndërtimi i rrugës nga Pallati I Panaireve deri te rruga “Vll[rzërit Fazliu",
+"vlera": 153430.0,
+"operatori": "“Bashkim Meti” SHPK “Bashkim Mali”SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "20 *Foto gjat ekzekutimit të punimeve",
+"perfunduar": false
+},
+{
+"muaji": "2021-06",
+"emri": "Ndërtimi i rugës nga Pallati i panaireve deri te rruga “Vëllezërit Fazliu",
+"vlera": 153430.0,
+"operatori": "“Bashkim Meti” SHPK “Bashkim Mali” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "49",
+"perfunduar": false
+},
+{
+"muaji": "2021-07",
+"emri": "Ndërtimi i rrugëve “Dëshmorët e Ponoshecit” dhe “Sylejman Vuçiterna’’",
+"vlera": 134293.07,
+"operatori": "“ETNO GROUP” LLC “Mirusha Company” SHPK",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Progresi i punëve ka qenë i kënaqshëm. 57 *Foto gjatë ekzekutimit të punimeve 58 Drejtori: Gëzim Mehmeti Prishtinë, korrik 2021",
+"perfunduar": false
+},
+{
+"muaji": "2021-08",
+"emri": "Ndërtimi i rrugëve “Azem Bejta” dhe “Shkodra",
+"vlera": 42224.4,
+"operatori": "”Seticommerc“ SHPK dhe “Burimi” SHPK",
+"situacionet": [
+20000.0
+],
+"paguar": 20000.0,
+"progresi": "Punimet janë duke u zhvilluar sipas planit dinamik kalendarik, mirëpo kemi ngecje për shkak të instalimve nentokesore, respektivisht kabllot e rrjetit elektrik të ekzekutuar nga kompania e KEDS-it, ku presim intervenimin e fundit, në mënyrë që ne të mund vazhdojmë punimet sipas paramasës, gjegjesish",
+"perfunduar": false
+},
+{
+"muaji": "2021-09",
+"emri": "Ndërtimi i rrugës nga Pallati I panaireve deri te rruga “Vëllerzërit Fazliu",
+"vlera": 153430.0,
+"operatori": "“Bashkim Meti” SHPK “Bashkim Mali ” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Operatori ekonomik ka kërkuar ndërprerje të kontratës, për shkak të çmimeve të ulëta që ka në kontratë. 23 24",
+"perfunduar": false
+}
+],
+"616-20-126-5-2-1": [
+{
+"muaji": "2021-05",
+"emri": ",,Rikonstruktimi i rrugës “Isa Kastrati",
+"vlera": 349736.55,
+"operatori": "KNPSH ,,PAPENBURG” “ADRIANI COMPANY’’ SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet po hasin në pengesa, si shkak i qarkullimit të dendur të automjeteve dhe pamundësisë që të bllokohet e tërë rruga për punime.",
+"perfunduar": false
+}
+],
+"616-20-8609-5-1-1": [
+{
+"muaji": "2021-05",
+"emri": "Ndërtimi i rrugës Dragovc-Gulmivade (Marec) - faza II dhe Lagjja Haxholli dhe Lagjja e Gërbeshëve",
+"vlera": 169937.7,
+"operatori": ",,Quality Asphalt’’ SHPK,, “Ndërtimi ing’’ SHPK NNSH ,,Word Medium’’",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Punimet janë në përputhje me planin dinamik.",
+"perfunduar": false
+}
+],
+"616-20-1374-5-1-1": [
+{
+"muaji": "2021-05",
+"emri": "Rikonstruktimi i rrugëve në: Bardhosh, Bërnicë e Epërme, Lebanë, Vranidoll, Barilevë dhe Mramuer",
+"vlera": 431470.58,
+"operatori": "“BAGERI”, SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Sipas planit dinamik",
+"perfunduar": false
+},
+{
+"muaji": "2021-06",
+"emri": "Rikonstruktimi i rrugëve në: Bardhosh, Bërnicë e Epërme, Lebanë, Vranidoll, Barilevë dhe Mramuer",
+"vlera": 431470.58,
+"operatori": "“BAGERI” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Sipas planit dinamik",
+"perfunduar": false
+},
+{
+"muaji": "2021-07",
+"emri": "Rikonstruktimi i rrugëve në fshatrat: Bardhosh, Bërnicë e Epërme, Lebanë, Vranidoll, Barilevë dhe Mramor",
+"vlera": 431470.58,
+"operatori": "“BAGERI”, SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Ka vonesa, sipas kësaj dinamike kompania nuk do të mund t’i përfundojë punimet në afat.",
+"perfunduar": false
+},
+{
+"muaji": "2021-08",
+"emri": "Ndërtimi i rrugëve në pjesën urbane me infrastrukturë përcjellëse (kanalizimi fekal dhe atmosferik), rr. “Xhevat Begolli”.",
+"vlera": 59085.24,
+"operatori": "OE “CO-ING” NNSH, Prishtinë",
+"situacionet": [
+30000.0,
+28992.61
+],
+"paguar": 58992.61,
+"progresi": "Punët janë zhvilluar në dinamikë të përshejtuar dhe kontrata është realizuar pa pengesa. 32 *Foto gjatë ekzekutimit të punimeve 33",
+"perfunduar": false
+},
+{
+"muaji": "2021-09",
+"emri": "Rikonstruktimi i rrugëve në Bardhosh, Bërnicë të Epërme, Lebanë, Vranidoll, Barilevë dhe Mramor",
+"vlera": 431470.58,
+"operatori": "“BAGERI” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Ka vonesa, sipas kësaj dinamike kompania nuk do të mund t’i përfundojë punimet në afat.",
+"perfunduar": false
+},
+{
+"muaji": "2021-11",
+"emri": "Rikonstruktimi i rrugëve në Bardhosh, Bërnicë e Epërme, Lebanë, Vranidoll, Barilevë dhe Mramur",
+"vlera": 431470.58,
+"operatori": "“BAGERI”, SHPK",
+"situacionet": [
+95345.94
+],
+"paguar": 95345.94,
+"progresi": "Ka vonesa, sipas kësaj dinamike kompania nuk do të mund t’i përfundojë punimet në afat. Do të aplikohet dënimi sipas kushteve të kontratës.",
+"perfunduar": false
+}
+],
+"616-20-59-5-2-1": [
+{
+"muaji": "2021-05",
+"emri": "Rregullimi i rrugëve dhe infrastrukturës te trafoja",
+"vlera": 104682.6,
+"operatori": "”SETICOMMERCE” SHPK",
+"situacionet": [
+29294.89
+],
+"paguar": 29294.89,
+"progresi": "62 63",
+"perfunduar": false
+},
+{
+"muaji": "2021-06",
+"emri": "Rregullimi i rrugëve dhe infrastrukturës te trafoja",
+"vlera": 104682.6,
+"operatori": "”SetiCommerce” SHPK",
+"situacionet": [
+29294.89,
+50000.0
+],
+"paguar": 79294.89,
+"progresi": "44 45",
+"perfunduar": false
+}
+],
+"616-20-120-2-2-1": [
+{
+"muaji": "2021-05",
+"emri": "Punimi i shpimeve dhe elaboratit gjeomekanik",
+"vlera": 55000.0,
+"operatori": "GEOKOS A dhe A O P",
+"situacionet": [],
+"paguar": 0,
+"progresi": "64 65",
+"perfunduar": false
+},
+{
+"muaji": "2021-06",
+"emri": "Punimi i shpimeve dhe elaboratit gjeomekanik",
+"vlera": 55000.0,
+"operatori": "GEOKOS A & A O,P",
+"situacionet": [],
+"paguar": 0,
+"progresi": "46 47",
+"perfunduar": false
+},
+{
+"muaji": "2021-09",
+"emri": "Punimi i shpimeve dhe elaboratit gjeomekanik",
+"vlera": 55000.0,
+"operatori": "GEOKOS A & A O P",
+"situacionet": [
+25370.0
+],
+"paguar": 25370.0,
+"progresi": "16",
+"perfunduar": false
+},
+{
+"muaji": "2021-11",
+"emri": "Punimi i shpimeve dhe elaboratit gjeomekanik",
+"vlera": 55000.0,
+"operatori": "GEOKOS A A O,P",
+"situacionet": [
+25370.0,
+5375.0
+],
+"paguar": 30745.0,
+"progresi": "46 47",
+"perfunduar": false
+}
+],
+"616-19-215-5-2-1": [
+{
+"muaji": "2021-05",
+"emri": "Rigjenerimi i rrugës “Mehmet Kaçurri” ( Rruga Model )- Prishtinë",
+"vlera": 276529.0,
+"operatori": "“ALBI COMPANY” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "66",
+"perfunduar": false
+},
+{
+"muaji": "2021-06",
+"emri": "Rikonstruktimi i rrugës “Mehmet Kaçurri” (Rruga Model)- Prishtinë",
+"vlera": 276529.0,
+"operatori": "“ALBI COMPANY” SH.P.K.",
+"situacionet": [],
+"paguar": 0,
+"progresi": "48",
+"perfunduar": false
+},
+{
+"muaji": "2021-09",
+"emri": "Rigjenerimi i rrugës “Mehmet Kaçurri” ( Rruga Model )- Prishtinë",
+"vlera": 276529.0,
+"operatori": "ALBI COMPANY SHPK",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "17",
+"perfunduar": false
+},
+{
+"muaji": "2021-11",
+"emri": "Rikonstruktimi i rrugës “Mehmet Kaçurri” (Rruga Model) Prishtinë",
+"vlera": 276529.0,
+"operatori": "“ALBI COMPANY” SHPK",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "48",
+"perfunduar": false
+}
+],
+"616-19-173-5-1-1": [
+{
+"muaji": "2021-05",
+"emri": "Ndërtimi i parkut rekreativo – sportiv në Dardani dhe renovimi i hapësirës",
+"vlera": 473369.61,
+"operatori": "O.E. ”Rexha” SHPK nga Prishtina.",
+"situacionet": [],
+"paguar": 0,
+"progresi": "-Punimet janë duke u realizuar sipas dinamikës së paraparë. 67 68",
+"perfunduar": false
+},
+{
+"muaji": "2021-07",
+"emri": "Ndërtimi i parkut rekreativo – sportiv në Dardani dhe renovimi i hapësirës",
+"vlera": 473369.61,
+"operatori": "”Rexha” SHPK, Prishtinë",
+"situacionet": [],
+"paguar": 0,
+"progresi": "-Punimet janë duke u realizuar sipas dinamikës së paraparë. 34 35",
+"perfunduar": false
+},
+{
+"muaji": "2021-11",
+"emri": "Ndërtimi i parkut rekreativo – sportiv në lagjen “Dardania” dhe renovimi i hapësirës.",
+"vlera": 473369.61,
+"operatori": "O E ”Rexha”, SHPK nga Prishtina.",
+"situacionet": [],
+"paguar": 0,
+"progresi": "-Punimet janë duke u realizuar me dinamikë të re, për shkak të ndërhyrjes së Termokosit dhe kerkesave të ndryshme të banorëve të cilët kanë penguar punimet me kerkesat e tyre. 74 75",
+"perfunduar": false
+}
+],
+"616-20-30-5-1-1": [
+{
+"muaji": "2021-05",
+"emri": "Ndërtimi i rrugës nga Flotacioni, Lagja Vakovc",
+"vlera": 497358.78,
+"operatori": null,
+"situacionet": [
+100.0
+],
+"paguar": 100.0,
+"progresi": "-Punimet jan duke u realizuar sipas dinamikës së paraparë. 71 72",
+"perfunduar": false
+},
+{
+"muaji": "2021-06",
+"emri": "Ndërtimi i rrugës nga Flotacioni, lagjja Vakovc",
+"vlera": 497358.78,
+"operatori": null,
+"situacionet": [],
+"paguar": 0,
+"progresi": "-Punimet jan duke u realizuar sipas dinamikës se paraparë. 30 31",
+"perfunduar": false
+},
+{
+"muaji": "2021-07",
+"emri": "Ndërtimi i rrugës nga Flotacioni, lagja “Vakovc",
+"vlera": 497358.78,
+"operatori": null,
+"situacionet": [
+100.0,
+260.0
+],
+"paguar": 360.0,
+"progresi": "Punimet janë në pritje të përgjigjes rreth kërkesës për kompensim të çmimit për armaturë dhe pahi për shkak të pandemisë. 32 33",
+"perfunduar": false
+},
+{
+"muaji": "2021-11",
+"emri": "Ndërtimi i rrugës nga Flotacioni, lagja “Vakovc",
+"vlera": 497358.78,
+"operatori": null,
+"situacionet": [
+100.0,
+260.0
+],
+"paguar": 360.0,
+"progresi": "Punimet janë në pritje të përgjigjes rreth kërkesës për kompensim të çmimt për armaturë dhe pahi për shkak të pandemisë. 79 Drejtori : Gëzim Mehmeti Prishtinë, nëntor 2021",
+"perfunduar": false
+}
+],
+"616-20-74-5-2-1": [
+{
+"muaji": "2021-05",
+"emri": "Ndërtimi i parqeve rekreativo-sportive në kryeqytet ”Dodona",
+"vlera": 336436.16,
+"operatori": ",,Rexha’’ SHPK",
+"situacionet": [
+100000.0,
+73.0
+],
+"paguar": 100073.0,
+"progresi": "Për shkak të pandemisë, deri më tani punimet nuk janë zhvilluar me kapacitete të mjaftueshme.",
+"perfunduar": false
+},
+{
+"muaji": "2021-08",
+"emri": "Ndërtimi i parqeve rekreativo-sportive në kryeqytet” – “Dodona",
+"vlera": 336436.16,
+"operatori": "“Rexha” SHPK",
+"situacionet": [
+100000.0
+],
+"paguar": 100000.0,
+"progresi": "Për shkak të pandemisë, deri më tani punimet nuk janë zhvilluar me kapacitet të mjaftueshëm.",
+"perfunduar": false
+}
+],
+"616-19-208-5-1-1": [
+{
+"muaji": "2021-06",
+"emri": "Ndërtimi i rrugës “Haxhi Bejta” në Grashticë",
+"vlera": 67537.38,
+"operatori": "SHPK ”Beni Construction“",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Është kërkuar nga operatori ekonomik, përmes shkresës zyrtare, që të rritë kapacitetin dinamik të punimeve.",
+"perfunduar": false
+},
+{
+"muaji": "2021-07",
+"emri": "Ndërtimi i rrugës “Haxhi Bejta” në Grashticë",
+"vlera": 67537.38,
+"operatori": "SHPK ”Beni Construction“",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Përmes shkresës zyrtare, është kërkuar nga operatori ekonomik që të rritë kapacitetin dinamik të punimeve.",
+"perfunduar": false
+},
+{
+"muaji": "2021-08",
+"emri": "Ndërtimi i Qendrës kulturore për të rinj, Bibliotekës në lagjen “Kodra e Trimave",
+"vlera": 424257.61,
+"operatori": "Grup operatorësh ”Con Des” SHPK, “Euroconstrution” SHPK",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Punimet janë duke u zhivlluar sipas planit dinamik të paraparë, mirëpo kemi ngecje në fazën e gërmimit të objektit për shkak të dislokimit të bërë, në mënyrë që të mos rrezikohen objektet individuale ekzistuese përreth.",
+"perfunduar": false
+},
+{
+"muaji": "2021-11",
+"emri": "Ndërtimi i Qendrës kulturore për të rinj, Bibliotekës në lagjen “Kodra e Trimave",
+"vlera": 424257.61,
+"operatori": "Grup operatorësh ”ConDes” SHPK, “Euroconstrution” SHPK",
+"situacionet": [
+50000.0
+],
+"paguar": 50000.0,
+"progresi": "Punimet janë duke u zhivlluar sipas planit dinamik të paraparë, mirepo kemi ngecje në fazën e gërmimit të objektit per shkak të dislokimit të bërë, në mënyrë që të mos rrezikohen objektet individuale ekzistuese perreth.",
+"perfunduar": false
+}
+],
+"616-19-6284-5-1-1": [
+{
+"muaji": "2021-06",
+"emri": "Implementimi i planit të mobilitetit – rekonstruimi i rrugës “Muharrem Fejza",
+"vlera": 704163.3,
+"operatori": "“RAHOVICA COMERCE” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Nuk po mund të punohet sipas planit dinamik, për shkak të punimeve që i ka filluar Termokosi.",
+"perfunduar": false
+},
+{
+"muaji": "2021-07",
+"emri": "Implementimi i Planit të mobilitetit – rikonstruktimi i rrugës “Muharrem Fejza",
+"vlera": 704163.3,
+"operatori": "“RAHOVICA COMERCE” SHPK",
+"situacionet": [
+96000.0
+],
+"paguar": 96000.0,
+"progresi": "Nuk po mund të punohet sipas planit dinamik, për shkak të punimeve që i ka filluar Termokosi.",
+"perfunduar": false
+},
+{
+"muaji": "2021-09",
+"emri": "Implementimi i Planit të mobilitetit –rikonstruktimi i rrugës “Muharrem Fejza",
+"vlera": 704163.3,
+"operatori": "“RAHOVICA COMERCE” SHPK",
+"situacionet": [
+96000.0
+],
+"paguar": 96000.0,
+"progresi": "Nuk po mund të punohet sipas planit dinamik, për shkak të punimeve të kompanive tjera dhe problemeve pronësore.",
+"perfunduar": false
+},
+{
+"muaji": "2021-11",
+"emri": "Zbatimi i Planit të mobilitetit – rikonstruktimi i rrugës “Muharrem Fejza”.",
+"vlera": 704163.3,
+"operatori": "“RAHOVICA COMERCE”, SHPK",
+"situacionet": [
+96000.0
+],
+"paguar": 96000.0,
+"progresi": "Nuk po mund të punohet sipas planit dinamik, për shkak të punimeve të kompanive tjera, si Termokos, Ipko, Kujtesa, ArtMotion, Keds, si dhe problemeve pronësore.",
+"perfunduar": false
+}
+],
+"616-21-76-5-1-1": [
+{
+"muaji": "2021-09",
+"emri": "Ndërtimi i rrugës “Uran Ajeti",
+"vlera": 206724.93,
+"operatori": "“Noti Beton” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Shpresojmë të zgjidhen problemete lartëcekura 25",
+"perfunduar": false
+}
+],
+"616-21-90-5-2-1": [
+{
+"muaji": "2021-09",
+"emri": "Rikonstruktimi i rrugëve në: Bardhosh, Bërnicë të Epërme, Lebanë, Vranidoll, Barilevë dhe Mramor",
+"vlera": 147373.74,
+"operatori": "BAGERI SH.P.K",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Sipas planit dinamik 38 Drejtori : Gëzim Mehmeti Prishtinë, shtator 2021",
+"perfunduar": false
+},
+{
+"muaji": "2021-11",
+"emri": "Ndërtimi i rrugës në Lagjen e Ramabajve, Hajvali",
+"vlera": 147373.74,
+"operatori": "“BAGERI” SHPK",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Pengesa në realizimin e punimeve, për shkak se banorët nuk lejojnë punimet ku gjerësia e asfaltit sipas paramasës është 5.5m. Banorët kërkojnë realizimin e punimeve sipas projektit me gjërsi b=6m. Për realizimin e punëve sipas projektit duhen punë shtesë. Kam proceduar kërkesën, ende nuk kam marrë a",
+"perfunduar": false
+}
+],
+"616-21-2947-5-1-1": [
+{
+"muaji": "2021-11",
+"emri": "Ndërtimi i rrugëve në Shraban – Loti 3",
+"vlera": 94901.57,
+"operatori": "”Nëntë Vëllezërit“ SHPK NV Company, SHPK",
+"situacionet": [
+32346.75,
+30000.0
+],
+"paguar": 62346.75,
+"progresi": "8 Disa foto gjatë realizimit të punimeve",
+"perfunduar": false
+}
+],
+"616-21-3284-5-2-1": [
+{
+"muaji": "2021-11",
+"emri": "Ndërtimi i urave betonarme",
+"vlera": 350000.0,
+"operatori": "SHPK ”Rexha”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "",
+"perfunduar": false
+}
+],
+"616-21-2707-5-1-1": [
+{
+"muaji": "2021-11",
+"emri": "Ndërtimi i rrugës “Aziz Abrashi",
+"vlera": 199590.63,
+"operatori": "SHPK. “Ekskavatori Company”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "44 45",
+"perfunduar": false
+}
+],
+"616-20-131-5-2-1": [
+{
+"muaji": "2021-11",
+"emri": "Ndërtimi i lapidarit në Prapashticë kushtuar dëshmorëve të vitit 1921",
+"vlera": 167358.14,
+"operatori": "NNP “Wenda”",
+"situacionet": [],
+"paguar": 0,
+"progresi": "Kemi pasur ngecje në realizimin e kontratës sipas planit dinamik,, pasi që kemi hasur në shumë pengesa pronësore dhe pengesa të tjera të paparapara në projekt.",
+"perfunduar": false
+}
+]
+}

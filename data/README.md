@@ -63,3 +63,9 @@ Shkaku: në OSM mungojnë katet/blloqet e banimit në qendër. Duhet burim tjet�
   pagesat 2021–2022 kërkohen në tekstin e raporteve (pranohet vetëm rreshti ku Buxheti = Paguar + Mbetja);
   "Me gjasë i përfunduar" = kontratë e nënshkruar (B52), afati kaloi para >2 vjetësh, pa anulim (B10/B11).
 - Pipeline: build_projects -> build_capital -> link_payments -> group_projects (shih tools/update_data.sh).
+
+# data/mbikeqyrja_mujore.json, data/mbikeqyrja_lidhur.json
+37 raporte mbikëqyrëse mujore të Drejtorisë së Investimeve Kapitale (qershor 2018 – nëntor 2021, Prishtina Online,
+`investimet_kapitale_<muaji>_<viti>.pdf`; PDF-të nuk ruhen në Git, shih .gitignore). `tools/extract_mujore.py` nxjerr për 89 kontrata:
+vlerën, operatorin, situacionet e paguara dhe vlerësimin e progresit. `tools/link_mujore.py` i lidh me tenderët e KRPP
+(numri i procedurës ose operatori = fituesi + vlera ±3% + titull): 54 të lidhura. Ky burim ka përparësi ndaj "me gjasë i përfunduar".

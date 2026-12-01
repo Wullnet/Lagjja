@@ -5,3 +5,4 @@ android/app/build/
 backend/lagjja.db
 __pycache__/
 .pytest_cache/
+data/mujore/*.pdf
