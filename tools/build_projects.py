@@ -36,7 +36,7 @@ for x in r:
     if L and L['hood']:continue
     v=x['vlera_tenderit'] or x['vlera_dhenies'] or 0;t=re.sub(r'\s+',' ',x['titulli']).strip(' "“”')[:100]
     if not v or (t,x['data'][:4]) in seen2:continue
-    seen2.add((t,x['data'][:4]));city.append({'t':t,'y':int(x['data'][:4]),'v':round(v),'k':1 if x['vlera_dhenies'] else 0})
+    seen2.add((t,x['data'][:4]));city.append({'o':x['ocid'],'t':t,'y':int(x['data'][:4]),'v':round(v),'k':1 if x['vlera_dhenies'] else 0})
 city.sort(key=lambda c:-c['v'])
 s=re.sub(r'const CITY=\[.*?\];',lambda m:'const CITY='+json.dumps(city,ensure_ascii=False,separators=(',',':'))+';',s,count=1,flags=re.S)
 open('www/index.html','w',encoding='utf-8').write(s);print(len(out),'projekte reale |',len(city),'në nivel qyteti')

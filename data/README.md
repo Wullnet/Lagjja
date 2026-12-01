@@ -47,3 +47,13 @@ Për projektet në aplikacion: data e nënshkrimit të kontratës dhe kohëzgjat
 (`tools/fetch_b52.py`, 1 kërkesë/sek). Afati i planifikuar = nënshkrimi + kohëzgjatja. Afati i garancionit nuk publikohet.
 `tools/link_payments.py` lidh tenderët me pagesat e raporteve financiare (titull i ngjashëm, i njëjti lloj projekti, deri 2 vjet pas afatit).
 "Përfunduar" = pagesë ≥98% e buxhetit në raportin e fundit; nuk do të thotë domosdoshmërisht përfundim fizik.
+
+# data/njoftimet_eprokurim.json
+Për 616 tenderë infrastrukturorë: lista e njoftimeve në e-Prokurim (B05 kontratë, B08 dhënie, B52 nënshkrim, B10 anulim)
+me `tools/fetch_notices.py all` (1 kërkesë/sek, ~15 min). 493 me kontratë, 104 të anuluar, 9 pa vazhdim.
+Tenderët e anuluar nuk llogariten në totalet e investimeve.
+
+# data/popullsia_lagjet_vleresim.json (NUK përdoret në aplikacion)
+Vlerësim i popullsisë sipas lagjeve nga ASK 2024 (vendbanimet) + vëllimi i ndërtesave të banimit në OSM (`tools/estimate_population.py`).
+Nuk e kalon kontrollin: Dardania del ~5,400, ndërsa studimi i Komunës (Plani Rregullues "Dardania", 2007) numëron 13,381.
+Shkaku: në OSM mungojnë katet/blloqet e banimit në qendër. Duhet burim tjetër (p.sh. votuesit sipas qendrave të votimit, KQZ).

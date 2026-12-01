@@ -1,4 +1,4 @@
-# Lagjja: statusi i projektit (v1.016)
+# Lagjja: statusi i projektit (v1.019)
 
 Ky dokument shpjegon, në shqip të thjeshtë, çfarë ka aplikacioni, nga vijnë të dhënat dhe çfarë mbetet.
 
@@ -17,7 +17,9 @@ Aplikacion (web, iOS, Android) për banorët e Prishtinës. Për çdo lagje treg
 | Pagesat sipas projekteve | Raportet financiare të Komunës | 2023–2026 | Përputhen me totalet zyrtare |
 | Zonat urbane | Rregullorja 01-030/01-0134831/18, Shtojca 1 | — | 29 Bashkësi Lokale; kufijtë me pasaktësi 50–300 m |
 | Objektet publike, rrugët | OpenStreetMap | dhjetor 2026 | Licenca ODbL, kërkon atribuim |
-| Popullsia | ASK | 2011, 2024 | Vetëm për qytetin; ASK nuk publikon sipas lagjeve |
+| Popullsia | ASK | 2011, 2024 | Komuna 227,466; qyteti 143,469. ASK nuk publikon sipas lagjeve |
+| Statusi i tenderëve | e-Prokurimi (njoftimet B05/B08/B52/B10) | 2018–2025 | 104 tenderë të anuluar nuk llogariten si investime |
+| Afatet e kontratave | e-Prokurimi (njoftimi B52) | 2018–2025 | Data e nënshkrimit + kohëzgjatja |
 
 Brenda aplikacionit: **Profili → Burimet e të dhënave**.
 
