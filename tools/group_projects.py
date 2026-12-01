@@ -53,6 +53,22 @@ for p in P:
     if not p.get('done') and not p.get('mix') and not p.get('sup') and p.get('end') and 'B52' in tp and not tp&{'B10','B11'}:
         e=datetime.datetime.strptime(p['end'],'%d.%m.%Y').date()
         if (today-e).days>730:p['likely']=1;p['st']=4;likely+=1
+# 2b) kontratat nga raportet mbikëqyrëse pa tender të lidhur: shtohen si projekte kur lagjja njihet
+import sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import geo
+HD=json.load(open('data/hoods.json',encoding='utf-8'));GR=geo.load();added=0
+UN=json.load(open('data/mbikeqyrja_palidhur.json',encoding='utf-8')) if os.path.exists('data/mbikeqyrja_palidhur.json') else {}
+CATS=[('arsim',r'shkoll|cerdh|gjimnaz'),('shendet',r'shendet|ambulanc|qmf|spital'),('uje',r'kanaliz|uje|gyp'),('ndricim',r'ndricim'),('sport',r'sport|palestr|tribun|fush'),('gjelber',r'park|gjelb|lojra|lojer'),('rruge',r'.')]
+for k,u in UN.items():
+    t=n(u['emri']);hs=[h for h,v in HD.items() if v['regex'] and re.search(v['regex'],t)]
+    if not hs:
+        lo=geo.locate(u['emri'],*GR);L=geo.official(u['emri'],GR[2],lo) or lo
+        if L and L.get('hood'):hs=[L['hood']]
+    if len(hs)!=1 or not u['vlera'] or u['vlera']<1000:continue
+    v=u['vlera'];done=u['perfunduar'] or u['paguar']>=0.95*v
+    P.append({'id':'m'+re.sub(r'\W','',k),'t':u['emri'][:110],'h':hs[0],'c':next(c for c,r in CATS if re.search(r,t)),'y':u['viti'],'plan':round(v),'con':round(v),'paid':round(u['paguar']),'prog':0,
+      'st':4 if done else 3,'ctr':(u['operatori'] or '')[:60],'d':'Burimi: raporti mbikëqyrës mujor i Drejtorisë së Investimeve Kapitale ('+u['muaji']+'). Tenderi në KRPP nuk u gjet.',
+      'sup':{'m':u['muaji'],'v':round(v),'p':round(u['paguar']),'pr':u['progresi'][:220],'op':u['operatori'],**({'ok':1} if done else {'open':1})},**({'done':'mbikëqyrja '+u['muaji']} if done else {})});added+=1
+print('nga raportet mbikëqyrëse pa tender, të shtuara:',added)
 # 3) grupimi
 used=set();out=[]
 for i,p in enumerate(P):

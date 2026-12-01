@@ -49,3 +49,28 @@ def locate(title,R,Z,H):
     hs={r[0] for r in res if r}
     if len(hs)!=1 or None in hs or any(r is None for r in res):return {'rruga':', '.join(f[2] for f in sorted(found)),'hood':None}
     r0=res[0];return {'rruga':', '.join(f[2] for f in sorted(found)),'hood':r0[0],'lat':r0[1],'lon':r0[2]}
+
+OFF=None
+GEN={'fontana','stadiumi','sheshi','parku','tregu','universiteti','spitali','kolektori','gjimnazi','ambulanta','qendra','rrethrrotullimi','bulevardi','autostrada'}
+def official(title,H,osm=None):
+    """Lagjja sipas listës zyrtare rrugë -> Bashkësi Lokale (data/rruget_bl.json). Kthen None nëse nuk ka përputhje të qartë."""
+    global OFF
+    if OFF is None:OFF=json.load(open('data/rruget_bl.json',encoding='utf-8'))
+    t=' '.join(n(title).split());m=KW.search(t)
+    if not m or RURAL.search(t):return None
+    tail=t[m.start():];hit=[]
+    for k,(nm,zs) in OFF.items():
+        if (' ' in k or (len(k)>=9 and k not in GEN)) and re.search(r'\b'+re.escape(k)+r'\b',tail):hit.append((k,nm,zs))
+    hit=[h for h in hit if not any(h[0]!=g[0] and h[0] in g[0] for g in hit)]
+    if not hit:return None
+    hs=set()
+    for k,nm,zs in hit:
+        for z in zs:hs|={h for h,v in H.items() if z in v['zonat']}
+    if len(hs)>1 and osm and osm.get('hood') in hs:hs={osm['hood']}
+    if len(hs)>1:
+        zs={z for _,_,Z in hit for z in Z}
+        if len(zs)==1:hs={sorted(hs)[0]}
+    if len(hs)!=1:return {'rruga':', '.join(h[1] for h in hit),'hood':None}
+    r={'rruga':', '.join(h[1] for h in hit),'hood':hs.pop(),'burimi':'lista zyrtare e rrugëve (BL)'}
+    if osm and osm.get('lat') and osm.get('hood')==r['hood']:r.update(lat=osm['lat'],lon=osm['lon'])
+    return r

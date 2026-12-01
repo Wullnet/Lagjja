@@ -69,3 +69,10 @@ Shkaku: në OSM mungojnë katet/blloqet e banimit në qendër. Duhet burim tjet�
 `investimet_kapitale_<muaji>_<viti>.pdf`; PDF-të nuk ruhen në Git, shih .gitignore). `tools/extract_mujore.py` nxjerr për 89 kontrata:
 vlerën, operatorin, situacionet e paguara dhe vlerësimin e progresit. `tools/link_mujore.py` i lidh me tenderët e KRPP
 (numri i procedurës ose operatori = fituesi + vlera ±3% + titull): 54 të lidhura. Ky burim ka përparësi ndaj "me gjasë i përfunduar".
+
+# data/rruget_bl.json
+Lista zyrtare e rrugëve sipas Bashkësive Lokale (draft-rregullorja për BL, Aneksi 3): 1,546 rrugë urbane -> zonat 1–29.
+`tools/parse_rruget_bl.py`. Përdoret si burimi i parë për gjetjen e lagjes sipas rrugës (OSM mbetet rezervë); emrat e një fjale
+të shkurtër ose të përgjithshëm (p.sh. "Fontana") nuk pranohen.
+# data/mbikeqyrja_palidhur.json
+Kontratat nga raportet mbikëqyrëse pa tender të gjetur në KRPP; shtohen si projekte kur lagjja njihet (14).

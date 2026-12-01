@@ -14,15 +14,17 @@ for x in r:
     if x['kategoria']!='works' and not x['infrastrukture']:continue
     hs=[k for k,p in H.items() if re.search(p,t)];loc=None
     if not hs:
-        loc=geo.locate(x['titulli'],*GR)
+        lo=geo.locate(x['titulli'],*GR);loc=geo.official(x['titulli'],GR[2],lo) or lo
         if loc and loc['hood']:hs=[loc['hood']]
     if len(hs)!=1:continue
     con=x['vlera_dhenies'] or 0
     p={'id':'k'+x['ocid'][-14:],'t':re.sub(r'\s+',' ',x['titulli']).strip(' "“”')[:110],'h':hs[0],'c':cat(t),'y':int(x['data'][:4]),
        'plan':round(x['vlera_tenderit'] or con),'con':round(con),'paid':0,'prog':0,'st':2 if con else 1,
        'ctr':', '.join(x['fituesit'])[:60] if con else 'Në proces tenderimi',
-       'd':'Burimi: KRPP (e-Prokurimi), '+x['data']+'.'+(' Lagjja u gjet nga rruga në titull ('+loc['rruga']+', OSM).' if loc else '')}
-    if loc:p.update(rr=loc['rruga'],lat=loc['lat'],lon=loc['lon'])
+       'd':'Burimi: KRPP (e-Prokurimi), '+x['data']+'.'+(' Lagjja u gjet nga rruga në titull ('+loc['rruga']+', '+loc.get('burimi','OSM')+').' if loc else '')}
+    if loc:
+        p['rr']=loc['rruga']
+        if loc.get('lat'):p.update(lat=loc['lat'],lon=loc['lon'])
     if (p['t'],p['y']) in seen or not p['plan']:continue
     seen.add((p['t'],p['y']));out.append(p)
 js='const PROJECTS='+json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('},{','},\n{')+';'
@@ -32,7 +34,7 @@ city=[];seen2=set()
 for x in r:
     if x['kategoria']!='works' and not x['infrastrukture']:continue
     if any(re.search(p,n(x['titulli'])) for p in H.values()):continue
-    L=geo.locate(x['titulli'],*GR)
+    L0=geo.locate(x['titulli'],*GR);L=geo.official(x['titulli'],GR[2],L0) or L0
     if L and L['hood']:continue
     v=x['vlera_tenderit'] or x['vlera_dhenies'] or 0;t=re.sub(r'\s+',' ',x['titulli']).strip(' "“”')[:100]
     if not v or (t,x['data'][:4]) in seen2:continue

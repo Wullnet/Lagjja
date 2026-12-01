@@ -23,5 +23,7 @@ for key,L in D.items():
         if best:x=best[1];how['op']+=1
     if x:res[x['ocid']]={'muaji':last['muaji'],'vlera':last['vlera'],'paguar':last['paguar'],'operatori':last['operatori'],'progresi':last['progresi'],
         'perfunduar':any(r['perfunduar'] for r in L),'muaj':len(L),'emri':last['emri']}
+un={k:{'emri':L[-1]['emri'],'muaji':L[-1]['muaji'],'vlera':L[-1]['vlera'],'paguar':L[-1]['paguar'],'operatori':L[-1]['operatori'],'progresi':L[-1]['progresi'],'perfunduar':any(r['perfunduar'] for r in L),'viti':int(L[0]['muaji'][:4])} for k,L in D.items() if not any(v['emri']==L[-1]['emri'] for v in res.values())}
+json.dump(un,open('data/mbikeqyrja_palidhur.json','w',encoding='utf-8'),ensure_ascii=False,indent=0)
 json.dump(res,open('data/mbikeqyrja_lidhur.json','w',encoding='utf-8'),ensure_ascii=False,indent=0)
 print(len(D),'kontrata në raporte |',len(res),'të lidhura me tenderë (nr:',how['nr'],', operator/vlerë/titull:',how['op'],')')
