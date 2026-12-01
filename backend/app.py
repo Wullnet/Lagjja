@@ -68,10 +68,11 @@ def set_status(rid:int,status:str=Query(pattern='^(i raportuar|pranuar nga insti
     if not n:raise HTTPException(404,'raportimi nuk ekziston')
     return {'id':rid,'status':status}
 @app.get('/capital')
-def capital(hood:str|None=None):
-    f=ROOT/'data'/'kapitale_2026.json'
-    if not f.exists():return []
+def capital(hood:str|None=None,year:int=2026):
+    f=ROOT/'data'/f'kapitale_{year}.json'
+    if not f.exists():raise HTTPException(404,'nuk ka raport për këtë vit')
     d=json.load(open(f,encoding='utf-8'))
+    for x in d:x.setdefault('paguar_2026',x.get('paguar'))
     return [{**x,'statusi':'i verifikuar (dokument zyrtar)','shenim':'Realizim financiar, jo fizik.'} for x in d if not hood or x['lagjja']==hood]
 @app.get('/outages')
 def outages():return rows('select * from outages order by fillimi desc limit 100')

@@ -30,3 +30,8 @@ Rrugët e Prishtinës nga OSM (ODbL), të thjeshtuara me `tools/build_roads.py`,
 Poligonet u nxorën nga vektorët e PDF-së sipas ngjyrave të legjendës dhe u georeferencuan me 8 pika kontrolli OSM
 (gabimi mesatar 48 m; në disa zona deri ~300 m). Përdoren vetëm në hartën reale; ikona/harta skematike ruan formën origjinale.
 `data/hoods.json`: 26 lagjet e aplikacionit (12 origjinale + 14 që mungonin) dhe zonat zyrtare ku bëjnë pjesë.
+
+# data/kapitale_2025.json
+112 projekte kapitale të vitit 2025 (buxheti €72,256,626; paguar €71,516,079) nga raporti vjetor
+`data/raporti_financiar_2025_vjetor.pdf`, me `tools/extract_capital_2025.py`. Pagesat përputhen me rreshtat TOTALI të
+të 12 drejtorive. Raportet e viteve 2024 e më herët nuk janë të publikuara në faqen e Komunës (raportet-financiare).

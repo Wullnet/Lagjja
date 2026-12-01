@@ -21,3 +21,6 @@ def test_portali_kerkon_token(c):
     assert c.patch('/reports/1/status?status=zgjidhur').status_code==401
     assert c.patch('/reports/1/status?status=zgjidhur',headers={'x-admin-token':'gabim'}).status_code==401
     assert c.patch('/reports/1/status?status=zgjidhur',headers={'x-admin-token':'t'}).status_code==200
+def test_kapitale_2025(c):
+    d=c.get('/capital?year=2025').json();assert round(sum(x['buxheti'] for x in d))==72256626 and round(sum(x['paguar'] for x in d))==71516079
+    assert c.get('/capital?year=1999').status_code==404
