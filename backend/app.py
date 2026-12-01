@@ -23,7 +23,7 @@ def init(reload=False):
                 c.execute('insert or replace into tenders values(?,?,?,?,?,?,?,?,?,?)',(x['ocid'],x['data'],x['titulli'],x['kategoria'],x['vlera_tenderit'],x['vlera_dhenies'],json.dumps(x['fituesit'],ensure_ascii=False),hs[0] if len(hs)==1 else None,int(x['infrastrukture']),x['url_dokumenti']))
     c.commit();c.close()
 from fastapi.middleware.cors import CORSMiddleware
-app=FastAPI(title='Lagjja API',version='1.006')
+app=FastAPI(title='Lagjja API',version='1.009')
 app.add_middleware(CORSMiddleware,allow_origins=os.environ.get('LAGJJA_CORS','*').split(','),allow_methods=['GET','POST'],allow_headers=['Content-Type'])
 @app.on_event('startup')
 def _s():init()
@@ -32,7 +32,7 @@ def rows(q,a=()):
 def src(r):  # çdo përgjigje financiare ka burimin dhe statusin e verifikimit
     return {'burimi':'KRPP/OCDS','statusi':'i përpunuar automatikisht','paguar':None,'realizimi_fizik':None,**r}
 @app.get('/health')
-def health():return {'ok':True,'versioni':'1.006'}
+def health():return {'ok':True,'versioni':'1.009'}
 @app.get('/hoods/{hood}/summary')
 def summary(hood:str):
     if hood not in HOODS:raise HTTPException(404,'lagje e panjohur')
@@ -67,5 +67,11 @@ def set_status(rid:int,status:str=Query(pattern='^(i raportuar|pranuar nga insti
     c=db();n=c.execute('update reports set status=? where id=?',(status,rid)).rowcount;c.commit();c.close()
     if not n:raise HTTPException(404,'raportimi nuk ekziston')
     return {'id':rid,'status':status}
+@app.get('/capital')
+def capital(hood:str|None=None):
+    f=ROOT/'data'/'kapitale_2026.json'
+    if not f.exists():return []
+    d=json.load(open(f,encoding='utf-8'))
+    return [{**x,'statusi':'i verifikuar (dokument zyrtar)','shenim':'Realizim financiar, jo fizik.'} for x in d if not hood or x['lagjja']==hood]
 @app.get('/outages')
 def outages():return rows('select * from outages order by fillimi desc limit 100')

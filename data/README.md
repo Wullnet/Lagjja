@@ -4,3 +4,16 @@ Tenderët e "KUVENDI I KOMUNES SE PRISHTINES" 2018–2025 (1,640), nga arkivi OC
 
 **Kujdes:** botuesi (KRPP) nuk ka deklaruar licencë ripërdorimi. Para publikimit të gjerë kërkohet leje me shkrim.
 `vlera_dhenies` = vlera e kontraktuar, jo e paguar. Lokacioni nuk është në të dhëna; nxirret më vonë nga titulli.
+
+# data/kapitale_2026.json
+119 projekte kapitale të Komunës, buxheti dhe pagesat janar–shtator 2026, nga
+`Raporti-Financiar-Buxhetor-Korrik-Shtator-2026.xlsx` (prishtina.rks-gov.net/raportet-financiare), me `tools/extract_capital.py`.
+Totalet përputhen me rreshtat "GJITHSEJ" të raportit (buxheti €47,062,048; paguar €13,232,177 + €13,884,491 vendime gjyqësore).
+"Realizimi financiar" = paguar / buxhet, jo progres fizik.
+
+# data/osm_prishtina.json
+Koordinatat e lagjeve dhe 320 objekte publike (shkolla, çerdhe, shëndetësi, parqe, sport, stacione autobusi) nga OpenStreetMap.
+Licenca ODbL: © OpenStreetMap contributors. Kodra e Diellit: pozicion i përafërt (OSM nuk ka pikë për lagjen).
+
+# data/ask_popullsia_prishtine.json
+Popullsia e vendbanimit Prishtinë (ASK): 2011 = 198,897; 2024 = 227,466 (58,710 familje). ASK nuk publikon popullsi sipas lagjeve.

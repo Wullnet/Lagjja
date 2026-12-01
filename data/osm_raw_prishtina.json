@@ -1,0 +1,8810 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-01T09:56:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 517589630,
+  "lat": 42.6443638,
+  "lon": 21.1623712,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Klinika Kirurgjike"
+  }
+},
+{
+  "type": "node",
+  "id": 517589643,
+  "lat": 42.6471864,
+  "lon": 21.1585155,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Sheshi \"Idriz Seferi\" - Sh. M. L. \"Dr. Ali Sokoli\"",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "shelter": "yes",
+    "shelter_type": "public_transport",
+    "sign": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 539509886,
+  "lat": 42.6577203,
+  "lon": 21.1593063,
+  "tags": {
+    "addr:postcode": "10000",
+    "addr:street": "Xhorxh Bush",
+    "amenity": "school",
+    "name": "SHFMU \"Faik Konica\""
+  }
+},
+{
+  "type": "node",
+  "id": 556718384,
+  "lat": 42.6479705,
+  "lon": 21.1410031,
+  "tags": {
+    "amenity": "school",
+    "name": "Qendra Social-Edukative \"Don Bosko\"",
+    "name:de": "Elektrotechnik Lyceum \"Don Bosko\""
+  }
+},
+{
+  "type": "node",
+  "id": 598795159,
+  "lat": 42.6494811,
+  "lon": 21.1405688,
+  "tags": {
+    "amenity": "school",
+    "description": "Shkolle e mesme Ekonomike",
+    "name": "Hoxhe Kadri Prishtina"
+  }
+},
+{
+  "type": "node",
+  "id": 603647263,
+  "lat": 42.6683926,
+  "lon": 21.1752568,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Ars Dent"
+  }
+},
+{
+  "type": "node",
+  "id": 612468828,
+  "lat": 42.6575805,
+  "lon": 21.1562458,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Kirurgjia"
+  }
+},
+{
+  "type": "node",
+  "id": 619081834,
+  "lat": 42.6165162,
+  "lon": 21.1423397,
+  "tags": {
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 623711397,
+  "lat": 42.6528450,
+  "lon": 21.1600792,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Body Building \"Flex\""
+  }
+},
+{
+  "type": "node",
+  "id": 623714761,
+  "lat": 42.6477019,
+  "lon": 21.1570889,
+  "tags": {
+    "advertising": "screen",
+    "animated": "screen",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rrethi i Flamurit",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "orientation": "multi",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "shelter": "yes",
+    "sides": "2",
+    "sign": "no",
+    "support": "pole",
+    "tactile_paving": "incorrect",
+    "visibility": "house",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 625872287,
+  "lat": 42.6505830,
+  "lon": 21.1582026,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "PTK - Ulpianë",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "shelter": "yes",
+    "shelter_type": "public_transport",
+    "sign": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 941178965,
+  "lat": 42.6536811,
+  "lon": 21.1514818,
+  "tags": {
+    "addr:floor": "G",
+    "amenity": "hospital",
+    "check_date": "2025-12-07",
+    "healthcare": "hospital",
+    "level": "0",
+    "name": "Poliklinika GALAXY"
+  }
+},
+{
+  "type": "node",
+  "id": 1001583083,
+  "lat": 42.6697086,
+  "lon": 21.1907247,
+  "tags": {
+    "amenity": "school",
+    "name": "Shkolla e Mesme \"Gjin Gazulli\""
+  }
+},
+{
+  "type": "node",
+  "id": 1145509926,
+  "lat": 42.6232963,
+  "lon": 21.1611245,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Lagjja '038'",
+    "network": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1213872829,
+  "lat": 42.6490915,
+  "lon": 21.1618750,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Joni Dent (Dental)"
+  }
+},
+{
+  "type": "node",
+  "id": 1215094112,
+  "lat": 42.6543716,
+  "lon": 21.1592275,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Ulpianë - \"ish-Benafi\"",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "shelter": "yes",
+    "shelter_type": "public_transport",
+    "sign": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1235769462,
+  "lat": 42.6552941,
+  "lon": 21.1789450,
+  "tags": {
+    "amenity": "doctors",
+    "emergency": "yes",
+    "healthcare": "doctor",
+    "name": "Ordinanca Pediatrika \"RRITU\"",
+    "source": "www.rritu.com",
+    "url": "http://www.rritu.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 1458787621,
+  "lat": 42.6648861,
+  "lon": 21.1605343,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Qafa",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1458787632,
+  "lat": 42.6668062,
+  "lon": 21.1649117,
+  "tags": {
+    "advertising": "screen",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rr. Agim Ramadani - te \"Plepat\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1458787654,
+  "lat": 42.6610039,
+  "lon": 21.1588070,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "NEWBORN",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1458787656,
+  "lat": 42.6689377,
+  "lon": 21.1902191,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Shkolla Normale",
+    "network": "4",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "route_ref": "4;9",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1458787663,
+  "lat": 42.6658716,
+  "lon": 21.1841902,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Parku i Taukbashçes",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "route_ref": "4",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1458787667,
+  "lat": 42.6668892,
+  "lon": 21.1645872,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rr. Agim Ramadani - Prapa Komunës",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "no",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1458787673,
+  "lat": 42.6676701,
+  "lon": 21.1686246,
+  "tags": {
+    "advertising": "poster_box",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Gjimnazi \"Ahmet Gashi\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "route_ref": "4;5",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1458787690,
+  "lat": 42.6659905,
+  "lon": 21.1841473,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. e Bledit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "route_ref": "4"
+  }
+},
+{
+  "type": "node",
+  "id": 1458787695,
+  "lat": 42.6677435,
+  "lon": 21.1877703,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Fusha e Tenisit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "route_ref": "4"
+  }
+},
+{
+  "type": "node",
+  "id": 1458787697,
+  "lat": 42.6692139,
+  "lon": 21.1905633,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Shkolla Normale (RIT)",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "route_ref": "4;9",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1493107279,
+  "lat": 42.6491493,
+  "lon": 21.1425531,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1699886331,
+  "lat": 42.6705506,
+  "lon": 21.1650470,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Qendra e Mjekësisë Familjare"
+  }
+},
+{
+  "type": "node",
+  "id": 1764242860,
+  "lat": 42.6526257,
+  "lon": 21.1575312,
+  "tags": {
+    "amenity": "clinic",
+    "emergency": "yes",
+    "healthcare": "clinic",
+    "name": "Qendra e Mjekësisë Familjare Dardani"
+  }
+},
+{
+  "type": "node",
+  "id": 1771378069,
+  "lat": 42.6455482,
+  "lon": 21.1594896,
+  "tags": {
+    "alt_name": "IKSHPK",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Instituti Kombëtar i Shëndetësisë Publike"
+  }
+},
+{
+  "type": "node",
+  "id": 2070906980,
+  "lat": 42.6519069,
+  "lon": 21.1640272,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Hyrja e Qendës Studentore",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2070906981,
+  "lat": 42.6518470,
+  "lon": 21.1637570,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Fontana",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2153347017,
+  "lat": 42.6561625,
+  "lon": 21.1721885,
+  "tags": {
+    "amenity": "kindergarten",
+    "level": "1",
+    "name": "Kiddo Land",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2153350982,
+  "lat": 42.6563576,
+  "lon": 21.1707483,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Bardha 2"
+  }
+},
+{
+  "type": "node",
+  "id": 2162845597,
+  "lat": 42.6462858,
+  "lon": 21.1608860,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Fakulteti i Mjeksise - Institutet A",
+    "note": "19-FEB-13 7:48:38AM"
+  }
+},
+{
+  "type": "node",
+  "id": 2162845598,
+  "lat": 42.6464288,
+  "lon": 21.1597790,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Fakulteti i Mjeksise - Institutet B",
+    "note": "19-FEB-13 7:50:11AM"
+  }
+},
+{
+  "type": "node",
+  "id": 2162845599,
+  "lat": 42.6458399,
+  "lon": 21.1617977,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Fakulteti i Stomatologjise/Klinika e Stomatologjise",
+    "note": "19-FEB-13 7:47:24AM"
+  }
+},
+{
+  "type": "node",
+  "id": 2162845609,
+  "lat": 42.6448343,
+  "lon": 21.1620038,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Klinika Interne",
+    "note": "19-FEB-13 7:43:24AM"
+  }
+},
+{
+  "type": "node",
+  "id": 2162845617,
+  "lat": 42.6432019,
+  "lon": 21.1600412,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Klinika Psikiatrike 2(e vjeter)",
+    "note": "19-FEB-13 8:02:42AM"
+  }
+},
+{
+  "type": "node",
+  "id": 2162845626,
+  "lat": 42.6444757,
+  "lon": 21.1634351,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Klinika e Kirurgjise",
+    "note": "19-FEB-13 8:13:10AM"
+  }
+},
+{
+  "type": "node",
+  "id": 2162845629,
+  "lat": 42.6431303,
+  "lon": 21.1605899,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Klinika e Neurologjisë",
+    "note": "19-FEB-13 8:03:27AM"
+  }
+},
+{
+  "type": "node",
+  "id": 2162845633,
+  "lat": 42.6445863,
+  "lon": 21.1624228,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Klinika e Syve",
+    "note": "19-FEB-13 7:41:52AM"
+  }
+},
+{
+  "type": "node",
+  "id": 2162845634,
+  "lat": 42.6445371,
+  "lon": 21.1631697,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Klinika per Vesh,Fyt dhe Hunde",
+    "note": "19-FEB-13 7:40:56AM"
+  }
+},
+{
+  "type": "node",
+  "id": 2162845662,
+  "lat": 42.6445032,
+  "lon": 21.1642204,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Qendra Obstetrike dhe Gjinekologjike",
+    "note": "19-FEB-13 8:13:52AM"
+  }
+},
+{
+  "type": "node",
+  "id": 2162845811,
+  "lat": 42.6440010,
+  "lon": 21.1637001,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Fizioterapi",
+    "note": "19-FEB-13 7:50:34AM"
+  }
+},
+{
+  "type": "node",
+  "id": 2162845813,
+  "lat": 42.6441263,
+  "lon": 21.1636073,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Klinika e kirurgjise se femijeve",
+    "note": "19-FEB-13 7:49:02AM"
+  }
+},
+{
+  "type": "node",
+  "id": 2162845817,
+  "lat": 42.6485329,
+  "lon": 21.1626759,
+  "tags": {
+    "amenity": "doctors",
+    "description": "not the official tag",
+    "healthcare": "doctor",
+    "name": "Ordinanca Infektologjike"
+  }
+},
+{
+  "type": "node",
+  "id": 2162845819,
+  "lat": 42.6455841,
+  "lon": 21.1643810,
+  "tags": {
+    "amenity": "hospital",
+    "building": "hospital",
+    "healthcare": "hospital",
+    "name": "Pediatria",
+    "note": "19-FEB-13 7:45:57AM"
+  }
+},
+{
+  "type": "node",
+  "id": 2162845825,
+  "lat": 42.6458740,
+  "lon": 21.1650448,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "014",
+    "note": "19-FEB-13 7:43:20AM"
+  }
+},
+{
+  "type": "node",
+  "id": 2163841928,
+  "lat": 42.6672947,
+  "lon": 21.1728700,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Amadeus Kindergarten",
+    "name:en": "Shkolla e Muzikes Amadeus",
+    "note": "20-FEB-13 4:12:38AM"
+  }
+},
+{
+  "type": "node",
+  "id": 2235479191,
+  "lat": 42.6526214,
+  "lon": 21.1530374,
+  "tags": {
+    "addr:housename": "Klinika Veterinare 'SPANA'",
+    "addr:postcode": "10000",
+    "addr:street": "Dardania - Kurrizi SU 5/4",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Klinika Veterinare 'SPANA'",
+    "website": "www.kvspana.com"
+  }
+},
+{
+  "type": "node",
+  "id": 2332328149,
+  "lat": 42.6532505,
+  "lon": 21.1567818,
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2023-09-22",
+    "leisure": "sports_centre",
+    "name": "Voulis",
+    "payment:cash": "yes",
+    "self_service": "no",
+    "source": "survey",
+    "sport": "gymnastics",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2989330254,
+  "lat": 42.6664693,
+  "lon": 21.1770144,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "departures_board": "no",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "SH. F. L. \"Gjergj Fishta\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "route_ref": "4;5",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3224839479,
+  "lat": 42.6211475,
+  "lon": 21.1687769,
+  "tags": {
+    "amenity": "school",
+    "building": "school",
+    "name": "Shkolla Fillore \"Afrim Gashi\""
+  }
+},
+{
+  "type": "node",
+  "id": 3611634341,
+  "lat": 42.6619879,
+  "lon": 21.1501106,
+  "tags": {
+    "alt_name": "Arberi",
+    "alt_name_1": "Dragodan",
+    "alt_name_2": "Arbëria",
+    "alt_name_3": "Lagjja Arbëria",
+    "name": "Arbëri",
+    "name:sr": "Драгодан",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3611640986,
+  "lat": 42.6431631,
+  "lon": 21.1460150,
+  "tags": {
+    "alt_name": "Kalabria",
+    "image": "https://share.google/SxOEAqukRHCfg0xd0",
+    "name": "Kalabria",
+    "name:de": "Kalabria",
+    "name:en": "Kalabria",
+    "name:sq": "Kalabria",
+    "name:sr": "Емшир",
+    "old_name": "Emshir",
+    "place": "suburb",
+    "wikidata": "Q111650859"
+  }
+},
+{
+  "type": "node",
+  "id": 3611652743,
+  "lat": 42.6504048,
+  "lon": 21.1606768,
+  "tags": {
+    "alt_name": "Ulpiana",
+    "name": "Ulpianë",
+    "name:sr": "Улпијана",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3611652744,
+  "lat": 42.6518389,
+  "lon": 21.1536972,
+  "tags": {
+    "name": "Dardania",
+    "name:sr": "Дарданија",
+    "name_1": "Dardani",
+    "place": "suburb",
+    "wikidata": "Q111371154",
+    "wikimedia_commons": "Category:Dardania (Prishtina)",
+    "wikipedia": "sq:Dardania (Prishtinë)"
+  }
+},
+{
+  "type": "node",
+  "id": 3611652745,
+  "lat": 42.6499533,
+  "lon": 21.1687820,
+  "tags": {
+    "name": "Bregu i Diellit",
+    "name:sr": "Сунчани брег",
+    "place": "suburb",
+    "wikidata": "Q4960386",
+    "wikipedia": "en:Bregu i Diellit"
+  }
+},
+{
+  "type": "node",
+  "id": 3611652746,
+  "lat": 42.6576816,
+  "lon": 21.1574218,
+  "tags": {
+    "alt_name": "Pejton",
+    "name": "Qyteza Pejton",
+    "name:sr": "Градић Пејтон",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3611682139,
+  "lat": 42.6621196,
+  "lon": 21.1743523,
+  "tags": {
+    "alt_name": "Velania",
+    "name": "Velani",
+    "name:sr": "Веланија",
+    "place": "suburb",
+    "wikidata": "Q3555290",
+    "wikimedia_commons": "Category:Velania",
+    "wikipedia": "sq:Velania"
+  }
+},
+{
+  "type": "node",
+  "id": 3611682141,
+  "lat": 42.6682106,
+  "lon": 21.1606227,
+  "tags": {
+    "name": "Tophane",
+    "name:sr": "Топана",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3611682143,
+  "lat": 42.6603626,
+  "lon": 21.1606442,
+  "tags": {
+    "name": "Qendra",
+    "name:de": "Zentrum",
+    "name:en": "City Center",
+    "name:sq": "Qendra",
+    "name:sr": "Центар",
+    "name:sr-Latn": "Centar",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3842699092,
+  "lat": 42.6772282,
+  "lon": 21.1719961,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "MB Mahalla e Bazenit"
+  }
+},
+{
+  "type": "node",
+  "id": 3858584683,
+  "lat": 42.6512144,
+  "lon": 21.1694924,
+  "tags": {
+    "addr:city": "Prishtina",
+    "addr:postcode": "10000",
+    "addr:street": "Enver Maloku",
+    "amenity": "school",
+    "grades": "1-9",
+    "internet_access": "wlan",
+    "internet_access:ssid": "Ismail Qemali EXT/Ismail Qemali",
+    "min_age": "6",
+    "name": "Shkolla Fillore \"Ismail Qemali\"",
+    "name:en": "Elementary School \"Ismail Qemali\"",
+    "opening_hours": "Mo-Su 08:00-05:30",
+    "operator": "Municipality of Pristina",
+    "operator:type": "public",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4078740298,
+  "lat": 42.6238003,
+  "lon": 21.1612743,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Lagjja '038' (Hajvali)",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4187112792,
+  "lat": 42.6766769,
+  "lon": 21.1832032,
+  "tags": {
+    "addr:postcode": "10000",
+    "addr:street": "Ali Pashë Gucia",
+    "amenity": "doctors",
+    "name": "Qendra Laserike e Syve KUBATI",
+    "name:sq": "Qendra Laserike e Syve KUBATI",
+    "opening_hours": "Mo-Fr 08:00-20:00; Su 09:00-13:00",
+    "phone": "+38338255455",
+    "website": "https://www.kubati.net/"
+  }
+},
+{
+  "type": "node",
+  "id": 4190570689,
+  "lat": 42.6544659,
+  "lon": 21.1913188,
+  "tags": {
+    "addr:street": "Rruga Qëndresa",
+    "amenity": "school",
+    "name": "Shkolla Mileniumi i tretë"
+  }
+},
+{
+  "type": "node",
+  "id": 4303017112,
+  "lat": 42.6452982,
+  "lon": 21.1719327,
+  "tags": {
+    "addr:housenumber": "3/1",
+    "addr:postcode": "10000",
+    "addr:street": "Kerem Lëton",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Klinika Ime",
+    "opening_hours": "Mo-Fr 16:00-22:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4321932197,
+  "lat": 42.6472709,
+  "lon": 21.1645463,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "QKUK (Fakulteti Teknik)",
+    "network": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4321932198,
+  "lat": 42.6483336,
+  "lon": 21.1635117,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rrethi i Spitalit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4323025407,
+  "lat": 42.6515762,
+  "lon": 21.1738010,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Akademia e Fëmijëve \"Ora\""
+  }
+},
+{
+  "type": "node",
+  "id": 4342371169,
+  "lat": 42.6475680,
+  "lon": 21.1619518,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rrethi i Spitalit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4342516461,
+  "lat": 42.6485892,
+  "lon": 21.1727385,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Five Star Fitness",
+    "opening_hours": "24/7",
+    "sport": "fitness"
+  }
+},
+{
+  "type": "node",
+  "id": 4361688947,
+  "lat": 42.6541584,
+  "lon": 21.1571563,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Get Fit",
+    "sport": "fitness"
+  }
+},
+{
+  "type": "node",
+  "id": 4425626794,
+  "lat": 42.6681111,
+  "lon": 21.1640880,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Qendra e Mjeksisë Familjare I",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 4434318892,
+  "lat": 42.6624138,
+  "lon": 21.1651252,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rr. Agim Ramadani - Përballë Teatrit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "tactile_paving": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 4434319590,
+  "lat": 42.6626002,
+  "lon": 21.1648127,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rr. Agim Ramadani - Prapa Teatrit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "tactile_paving": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4434324490,
+  "lat": 42.6594836,
+  "lon": 21.1648267,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rr. Agim Ramadani - Ministria e Arsimit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "tactile_paving": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4434327690,
+  "lat": 42.6556380,
+  "lon": 21.1740565,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Xhambazët",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4434332789,
+  "lat": 42.6675945,
+  "lon": 21.1709458,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Furra \"Saranda\"",
+    "network": "4",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "route_ref": "4;5"
+  }
+},
+{
+  "type": "node",
+  "id": 4434334789,
+  "lat": 42.6587349,
+  "lon": 21.1643462,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rr. Agim Ramadani - Fakulteti Ekonomik",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "tactile_paving": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4434334790,
+  "lat": 42.6534091,
+  "lon": 21.1680842,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Furra Qerimi 1",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4434335089,
+  "lat": 42.6558298,
+  "lon": 21.1741249,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Xhambazët",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4436241093,
+  "lat": 42.6562291,
+  "lon": 21.1804802,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Banesat e Bardha",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4436241094,
+  "lat": 42.6560732,
+  "lon": 21.1806923,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Banesat e Standardit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4436241095,
+  "lat": 42.6701955,
+  "lon": 21.1627682,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Xhamia e Llapit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "route_ref": "3b;8"
+  }
+},
+{
+  "type": "node",
+  "id": 4436261491,
+  "lat": 42.6552628,
+  "lon": 21.1624682,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Fakulteti Filozofik",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4436274090,
+  "lat": 42.6528613,
+  "lon": 21.1590718,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Ulpianë - te Tregu",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "shelter_type": "public_transport",
+    "sign": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 4436286092,
+  "lat": 42.6605508,
+  "lon": 21.1587163,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Memoriali \"Heroinat\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4436323989,
+  "lat": 42.6550121,
+  "lon": 21.1625154,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Përballë Fakulteti Filzofik",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4436337190,
+  "lat": 42.6519168,
+  "lon": 21.1702127,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Sh.M.L. \"Ismail Qemaili\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4436375390,
+  "lat": 42.6705054,
+  "lon": 21.1622681,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Xhamia e Llapit (Tophane)",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4436381092,
+  "lat": 42.6547489,
+  "lon": 21.1541071,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Dardania",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "shelter": "yes",
+    "shelter_type": "public_transport",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4436381991,
+  "lat": 42.6816983,
+  "lon": 21.1645902,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Rexhep Terpeza",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4436391290,
+  "lat": 42.6537426,
+  "lon": 21.1513250,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Dardani - Perballe Lakrishtës",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "shelter": "yes",
+    "shelter_type": "public_transport"
+  }
+},
+{
+  "type": "node",
+  "id": 4436431590,
+  "lat": 42.6547242,
+  "lon": 21.1547159,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Dardania \"Ibër Lepenci\"",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "shelter": "yes",
+    "shelter_type": "public_transport",
+    "sign": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4447513493,
+  "lat": 42.6663435,
+  "lon": 21.1769653,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "departures_board": "no",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "SH. F. L \"Gjergj Fishta\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "route_ref": "4;5",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4458001792,
+  "lat": 42.6310900,
+  "lon": 21.1485153,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4469391589,
+  "lat": 42.6474201,
+  "lon": 21.1584570,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Sheshi \"Idriz Seferi\" - Rrethi i Flamurit",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "shelter": "yes",
+    "shelter_type": "public_transport",
+    "sign": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4469898391,
+  "lat": 42.6578887,
+  "lon": 21.1763686,
+  "tags": {
+    "addr:street": "Bedri Shala",
+    "amenity": "kindergarten",
+    "name": "Shpresa",
+    "name:en": "Shpresa",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4476736591,
+  "lat": 42.6667748,
+  "lon": 21.1703893,
+  "tags": {
+    "amenity": "kindergarten",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4490589406,
+  "lat": 42.6643219,
+  "lon": 21.1608312,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Shtëpia e Shëndetit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4491295397,
+  "lat": 42.6546835,
+  "lon": 21.1623207,
+  "tags": {
+    "amenity": "kindergarten",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4554331790,
+  "lat": 42.6268012,
+  "lon": 21.1516723,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Gastromed AFM",
+    "name:sq": "Gastromed AFM"
+  }
+},
+{
+  "type": "node",
+  "id": 4555641111,
+  "lat": 42.6622813,
+  "lon": 21.1640314,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "X Ray Dent"
+  }
+},
+{
+  "type": "node",
+  "id": 4610525400,
+  "lat": 42.6250035,
+  "lon": 21.1920346,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hajvali - KFOR-i",
+    "network": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4680500693,
+  "lat": 42.6509891,
+  "lon": 21.1560478,
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Uromedica",
+    "name:sq": "Uromedica"
+  }
+},
+{
+  "type": "node",
+  "id": 4708808391,
+  "lat": 42.6207507,
+  "lon": 21.1445445,
+  "tags": {
+    "amenity": "hospital",
+    "internet_access": "wlan",
+    "name": "Klinika Amerikane - Dr Behar Kusari",
+    "name:en": "American Clinic - Dr Behar Kusari",
+    "name:sq": "Klinika Amerikane - Dr Behar Kusari"
+  }
+},
+{
+  "type": "node",
+  "id": 4720862217,
+  "lat": 42.6559602,
+  "lon": 21.1517078,
+  "tags": {
+    "name": "Lakrishtë",
+    "name:sr": "Лакриште",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 4728920489,
+  "lat": 42.6447015,
+  "lon": 21.1710283,
+  "tags": {
+    "addr:postcode": "10000",
+    "addr:street": "Muharrem Fejza",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Poliklinika \"VITA\"",
+    "name:sq": "Poliklinika \"VITA\"",
+    "phone": "+38338512758"
+  }
+},
+{
+  "type": "node",
+  "id": 4733480421,
+  "lat": 42.6425731,
+  "lon": 21.1460967,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "INFUZIONI",
+    "name:sq": "INFUZIONI",
+    "name:sr": "044 111 456"
+  }
+},
+{
+  "type": "node",
+  "id": 4733488121,
+  "lat": 42.6427526,
+  "lon": 21.1541181,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "INFUZIONI",
+    "name:sq": "INFUZIONI",
+    "name:sr": "044 111 456"
+  }
+},
+{
+  "type": "node",
+  "id": 4743762722,
+  "lat": 42.6591125,
+  "lon": 21.1817158,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "BUS STOP 4",
+    "public_transport": "platform",
+    "route_ref": "4"
+  }
+},
+{
+  "type": "node",
+  "id": 4753066821,
+  "lat": 42.6575686,
+  "lon": 21.1568237,
+  "tags": {
+    "addr:street": "Perandori Justinian",
+    "amenity": "kindergarten",
+    "name": "Hello Kids",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4757732426,
+  "lat": 42.6514176,
+  "lon": 21.1502281,
+  "tags": {
+    "addr:street": "Ilaz Kodra",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "internet_access": "wlan",
+    "name": "Endokrinolog",
+    "name:en": "Endocrinologist",
+    "name:sq": "Endocrinologist",
+    "name:sr": "Endokrinolog"
+  }
+},
+{
+  "type": "node",
+  "id": 4757737722,
+  "lat": 42.6514411,
+  "lon": 21.1506145,
+  "tags": {
+    "addr:city": "Prishtinë: Kosovë",
+    "addr:housenumber": "26",
+    "addr:postcode": "10000",
+    "addr:street": "Xhavit Hoxha",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "cardiology",
+    "internet_access": "wlan",
+    "name": "Elita Plus",
+    "name:en": "Elita Plus",
+    "name:sq": "Elita plus +",
+    "name:sr": "Elita Plus",
+    "opening_hours": "Mo-Sa 07:00-19:30",
+    "phone": "+38335556562;+38344204240",
+    "website": "https://www.elite-plus.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4764726721,
+  "lat": 42.6680122,
+  "lon": 21.1634310,
+  "tags": {
+    "addr:housenumber": "33",
+    "addr:postcode": "10000",
+    "addr:street": "Meto Bajraktari",
+    "amenity": "kindergarten",
+    "email": "kopshtiala@gmail.com",
+    "name": "Kopshti i femijeve 'ALA'",
+    "name:sq": "Kopshti i femijeve 'ALA'",
+    "opening_hours": "Mo-Fr",
+    "phone": "+38345553444"
+  }
+},
+{
+  "type": "node",
+  "id": 4775789421,
+  "lat": 42.6636835,
+  "lon": 21.1540614,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Ekrem Rexha",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4840317571,
+  "lat": 42.6470546,
+  "lon": 21.1494202,
+  "tags": {
+    "amenity": "clinic",
+    "check_date": "2023-08-21",
+    "contact:email": "avicenapolyclinic@gmail.com",
+    "contact:phone": "250545",
+    "healthcare": "clinic",
+    "healthcare:speciality": "orthopaedics",
+    "level": "0",
+    "name": "Avicena",
+    "opening_hours": "16:00-20:00",
+    "operator:type": "private",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4847822921,
+  "lat": 42.6611162,
+  "lon": 21.1574056,
+  "tags": {
+    "amenity": "school",
+    "name": "The Cambridge School",
+    "name:en": "The Cambridge School",
+    "opening_hours": "Mo-Sa 08:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4987259828,
+  "lat": 42.6263928,
+  "lon": 21.1999393,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rrupi",
+    "name:sq": "Rrupi",
+    "public_transport": "platform",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 5008093121,
+  "lat": 42.6495748,
+  "lon": 21.1635757,
+  "tags": {
+    "addr:housenumber": "D9 H7/3",
+    "addr:postcode": "10000",
+    "addr:street": "Imzot Nikë Prela",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Fati-im Medical Institute",
+    "name:sq": "Fati-im Medical Institute",
+    "opening_hours": "Mo-Fr 07:30-20:00; Sa 07:30-16:00",
+    "phone": "+38338559917",
+    "website": "http://www.fati-im.com"
+  }
+},
+{
+  "type": "node",
+  "id": 5020400488,
+  "lat": 42.6454977,
+  "lon": 21.1568992,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "name": "Te K.F Ramiz Sadiku",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "no",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 5032771323,
+  "lat": 42.6253341,
+  "lon": 21.1746672,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rifat Gashi",
+    "name:sq": "Rifat Gashi",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5040362221,
+  "lat": 42.6634976,
+  "lon": 21.1763567,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Lepurushi",
+    "name:sq": "Lepurushi"
+  }
+},
+{
+  "type": "node",
+  "id": 5040412646,
+  "lat": 42.6701924,
+  "lon": 21.1908274,
+  "tags": {
+    "addr:street": "Sami Frashëri",
+    "amenity": "kindergarten",
+    "name": "Zogjt",
+    "name:sq": "Zogjët (Kopshti)",
+    "operator": "Mrapa Shkolles Gjin Gazulli (Normales)"
+  }
+},
+{
+  "type": "node",
+  "id": 5163287821,
+  "lat": 42.6489726,
+  "lon": 21.1565192,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Ambulanca Gjinekologjikr Kestrina",
+    "name:en": "Kestrina",
+    "opening_hours": "Mo-Fr 09:00-19:00"
+  }
+},
+{
+  "type": "node",
+  "id": 5228579288,
+  "lat": 42.6666550,
+  "lon": 21.1660437,
+  "tags": {
+    "alt_name": "Qyteti i Vjetër",
+    "name": "Qendra Historike",
+    "name:de": "Altstadt",
+    "name:en": "Old Town",
+    "name:sr": "Стари град",
+    "place": "suburb",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5320470421,
+  "lat": 42.6304096,
+  "lon": 21.1535171,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Veternik tek \"Viva Fresh",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5320470521,
+  "lat": 42.6310779,
+  "lon": 21.1516071,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Veternik tek \"Albi Mall\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5377640038,
+  "lat": 42.6427801,
+  "lon": 21.1914291,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Lagjja e Art Matiqan",
+    "network": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5377640040,
+  "lat": 42.6459981,
+  "lon": 21.1954819,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sh.F.L \"Mitrush Kuteli\"",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5515734021,
+  "lat": 42.6435674,
+  "lon": 21.1552789,
+  "tags": {
+    "addr:street": "Rruga Kalabria",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Klinika AURA"
+  }
+},
+{
+  "type": "node",
+  "id": 5552502541,
+  "lat": 42.6465878,
+  "lon": 21.1796654,
+  "tags": {
+    "name": "Mati 1",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5567447621,
+  "lat": 42.6490839,
+  "lon": 21.1564237,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Genesis",
+    "opening_hours": "Mo-Sa 09:00-20:00"
+  }
+},
+{
+  "type": "node",
+  "id": 5574732621,
+  "lat": 42.6425643,
+  "lon": 21.1579683,
+  "tags": {
+    "addr:city": "Prishtina",
+    "addr:postcode": "10000",
+    "addr:street": "Shkupi",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;gynaecology;otolaryngology",
+    "name": "Spitali Amerikan Prishtine"
+  }
+},
+{
+  "type": "node",
+  "id": 5641813271,
+  "lat": 42.6500304,
+  "lon": 21.1491840,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Stacioni i Autobusëve",
+    "public_transport": "platform",
+    "sign": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5766158311,
+  "lat": 42.6549614,
+  "lon": 21.1775913,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Ndërtesat E Bardha",
+    "network": "Trafiku Urban",
+    "official_name": "Ndërtesat e Bardha te Bregu i Diellit",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5766158325,
+  "lat": 42.6525807,
+  "lon": 21.1745912,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Termokosi (B. e Diellit)",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 5812422538,
+  "lat": 42.6164636,
+  "lon": 21.1837671,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5818192656,
+  "lat": 42.6512462,
+  "lon": 21.1728273,
+  "tags": {
+    "addr:street": "Hyzri Talla",
+    "amenity": "kindergarten",
+    "name": "Kopshti Hëna",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+  }
+},
+{
+  "type": "node",
+  "id": 5819844395,
+  "lat": 42.6294691,
+  "lon": 21.1489558,
+  "tags": {
+    "amenity": "hospital",
+    "contact:phone": "+383 44 930 330",
+    "healthcare": "hospital",
+    "name": "Spitali Aloka",
+    "opening_hours": "24/7",
+    "website": "https://www.spitalialoka.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5862362985,
+  "lat": 42.6634136,
+  "lon": 21.1525920,
+  "tags": {
+    "addr:postcode": "10000",
+    "amenity": "doctors",
+    "email": "mvkrasniqi@hotmail.com",
+    "healthcare": "doctor",
+    "internet_access": "wlan",
+    "name": "Ordinanca gjinekologjike obstetrike NEVUS",
+    "name:en": "Ordinanca Gjinekologjike Obstetrike NEVUS",
+    "opening_hours": "Mo-Fr 16:00-19:00",
+    "phone": "+38344145816"
+  }
+},
+{
+  "type": "node",
+  "id": 5911592515,
+  "lat": 42.6515600,
+  "lon": 21.1667248,
+  "tags": {
+    "addr:city": "Prishtina",
+    "addr:housenumber": "2",
+    "addr:postcode": "10000",
+    "addr:street": "Hyzri Talla",
+    "amenity": "doctors",
+    "emergency": "no",
+    "healthcare": "doctor",
+    "healthcare:speciality": "orthodontics",
+    "name": "Bioinvest"
+  }
+},
+{
+  "type": "node",
+  "id": 5974475150,
+  "lat": 42.6507475,
+  "lon": 21.1620620,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Poliklinika CT Scanner"
+  }
+},
+{
+  "type": "node",
+  "id": 6037808862,
+  "lat": 42.6531723,
+  "lon": 21.1685099,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Furra \"Qerimi 1\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6142833085,
+  "lat": 42.6482891,
+  "lon": 21.1729679,
+  "tags": {
+    "addr:street": "Rruga B",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Dr. Ramushi",
+    "name:sq": "echo scan"
+  }
+},
+{
+  "type": "node",
+  "id": 6207525485,
+  "lat": 42.6290464,
+  "lon": 21.1565998,
+  "tags": {
+    "addr:postcode": "10000",
+    "addr:street": "Mehmet Gjevori , Prishtinë 10000",
+    "amenity": "hospital",
+    "contact:phone": "+38344280787",
+    "contact:website": "http://www.spitalilindja.com",
+    "healthcare": "hospital",
+    "name": "Spitali Lindja"
+  }
+},
+{
+  "type": "node",
+  "id": 6266147146,
+  "lat": 42.6516555,
+  "lon": 21.1752486,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rrethi \"Maxi 24h\" (Rr.B)",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "sign": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6281396868,
+  "lat": 42.6561315,
+  "lon": 21.1564376,
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:housenumber": "28",
+    "addr:postcode": "10000",
+    "addr:street": "Nazmi Mustafa",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "American Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 6305196007,
+  "lat": 42.6447020,
+  "lon": 21.1611097,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Klinika Infektive",
+    "name:en": "Infectious Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 6305275259,
+  "lat": 42.6452032,
+  "lon": 21.1620699,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Klinika Emergjente",
+    "name:en": "Emergency Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 6316301985,
+  "lat": 42.6541084,
+  "lon": 21.1712451,
+  "tags": {
+    "addr:street": "Hilmi Rakovica",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Enti Poliklinik Ambulantor për Vesh, Fyt dhe Hundë",
+    "name:en": "Otokirurgjia",
+    "opening_hours": "Mo-Fr 09:00-18:00"
+  }
+},
+{
+  "type": "node",
+  "id": 6331347885,
+  "lat": 42.6574467,
+  "lon": 21.1456776,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Venomed Plus"
+  }
+},
+{
+  "type": "node",
+  "id": 6389648227,
+  "lat": 42.6429545,
+  "lon": 21.1667376,
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:street": "Holger Pedersen",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "healthcare:speciality": "Ohren",
+    "name": "Akustika",
+    "note": "Dr. i Veshve ",
+    "operator": "Specialist i Veshve",
+    "phone": "+38349616032"
+  }
+},
+{
+  "type": "node",
+  "id": 6393343385,
+  "lat": 42.6546114,
+  "lon": 21.1713588,
+  "tags": {
+    "addr:postcode": "10000",
+    "addr:street": "Hilmi Rakovica",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Pediatri"
+  }
+},
+{
+  "type": "node",
+  "id": 6394900185,
+  "lat": 42.6431731,
+  "lon": 21.1670449,
+  "tags": {
+    "addr:housenumber": "H5 nr9",
+    "addr:postcode": "10000",
+    "addr:street": "Holger Pedersen",
+    "amenity": "clinic",
+    "email": "visarsadiku.b.i@gmail.com",
+    "healthcare": "clinic",
+    "internet_access": "wlan",
+    "name": "Ambulanca psikologjisë klinike Visar A.Sadiku B.I",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "phone": "049457807"
+  }
+},
+{
+  "type": "node",
+  "id": 6514662985,
+  "lat": 42.6536289,
+  "lon": 21.1910924,
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:housenumber": "110",
+    "addr:postcode": "10000",
+    "addr:street": "Sokol Sopi",
+    "air_conditioning": "yes",
+    "amenity": "clinic",
+    "brand": "Kllokoqi Estetika",
+    "description": "Kllokoqi Estetika Hospital in Pristina is one of Kosovo’s leading private hospitals and its healthcare quality accredited by Healthy Ministry. At Kllokoqi Hospital, we have the breadth of care, services, expertise and facilities to ensure our patients sat",
+    "email": "info@kllokoqi.com",
+    "healthcare": "clinic",
+    "healthcare:speciality": "surgery;plastic_surgery;radiology;laboratory;clinic",
+    "internet_access": "wlan",
+    "name": "KLLOKOQI ESTETIKA",
+    "opening_hours": "24/7",
+    "operator": "https://www.facebook.com/ONPOINT2142",
+    "operator:type": "private",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:maestro": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "payment:visa_electron": "yes",
+    "phone": "+38344254400",
+    "website": "https://kllokoqiestetika.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6515281590,
+  "lat": 42.6454646,
+  "lon": 21.1710333,
+  "tags": {
+    "addr:housenumber": "lok 5",
+    "addr:postcode": "10000",
+    "addr:street": "Prekazi",
+    "amenity": "doctors",
+    "email": "dr.ismeti@hotmail.com",
+    "healthcare": "doctor",
+    "name": "PRORHEUMA PRISHTIN",
+    "name:sq": "PROREUMA Prishtinë",
+    "opening_hours": "Tu, Th 15:00-18:00",
+    "phone": "+38344259016"
+  }
+},
+{
+  "type": "node",
+  "id": 6632387985,
+  "lat": 42.6720023,
+  "lon": 21.1260863,
+  "tags": {
+    "amenity": "school",
+    "name": "Shkolla Shkabaj"
+  }
+},
+{
+  "type": "node",
+  "id": 6649231185,
+  "lat": 42.6672894,
+  "lon": 21.1952871,
+  "tags": {
+    "addr:street": "Sabit Mushica",
+    "amenity": "school",
+    "name": "Park School"
+  }
+},
+{
+  "type": "node",
+  "id": 6665826092,
+  "lat": 42.6549196,
+  "lon": 21.1707079,
+  "tags": {
+    "addr:housenumber": "18",
+    "addr:postcode": "10000",
+    "addr:street": "Ferhat Dragaj",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Ordinanca Mëma",
+    "operator": "Zylfi Azizi"
+  }
+},
+{
+  "type": "node",
+  "id": 6690543186,
+  "lat": 42.6566080,
+  "lon": 21.1813148,
+  "tags": {
+    "addr:housenumber": "15b",
+    "addr:postcode": "10000",
+    "addr:street": "Xheladin Hana",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "internet_access": "wlan",
+    "name": "Poliklinika Jona",
+    "name:en": "Jona Policlinic",
+    "opening_hours": "Mo-Fr 14:00-19:00; Sa 10:00-14:00",
+    "phone": "038222211",
+    "website": "https://m.facebook.com/pages/category/Dentist---Dental-Office/Poliklinika-Jona-181376348564701/"
+  }
+},
+{
+  "type": "node",
+  "id": 6729010985,
+  "lat": 42.6420616,
+  "lon": 21.1702609,
+  "tags": {
+    "addr:postcode": "10000",
+    "addr:street": "Malush Kosova",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "internet_access": "wlan",
+    "name": "Kiropraktika",
+    "phone": "0038344762842"
+  }
+},
+{
+  "type": "node",
+  "id": 6730588585,
+  "lat": 42.6454555,
+  "lon": 21.1703218,
+  "tags": {
+    "addr:street": "Muharrem Fejza",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name:en": "Laboratori Gama",
+    "opening_hours": "Mo-Sa 07:30-19:00"
+  }
+},
+{
+  "type": "node",
+  "id": 6760661785,
+  "lat": 42.6504756,
+  "lon": 21.1600915,
+  "tags": {
+    "addr:postcode": "10000",
+    "addr:street": "Filip Shiroka",
+    "amenity": "school",
+    "name": "Shkolla Digjitale",
+    "name:en": "Digital School"
+  }
+},
+{
+  "type": "node",
+  "id": 6770618369,
+  "lat": 42.6503404,
+  "lon": 21.1737692,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rruga B",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6854988643,
+  "lat": 42.6585094,
+  "lon": 21.1552474,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "loc_name": "Qeveria",
+    "name": "Hotel Prishtina (qeveri)",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6854988646,
+  "lat": 42.6513351,
+  "lon": 21.1418657,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "FSK - Shkolla Ekonomike",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6854988647,
+  "lat": 42.6507024,
+  "lon": 21.1406231,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Sh. M. L. Ekonomike",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "shelter": "yes",
+    "shelter_type": "public_transport"
+  }
+},
+{
+  "type": "node",
+  "id": 6855574193,
+  "lat": 42.6673010,
+  "lon": 21.1678898,
+  "tags": {
+    "addr:floor": "G",
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Gjimnazi \"Ahmet Gashi\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "route_ref": "4;5",
+    "shelter": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6855574194,
+  "lat": 42.6459601,
+  "lon": 21.1953347,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sh.F.L \"Mitrush Kuteli\"",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6855574196,
+  "lat": 42.6732795,
+  "lon": 21.1982346,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Parku i Gërmise",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "route_ref": "4;9"
+  }
+},
+{
+  "type": "node",
+  "id": 6855612873,
+  "lat": 42.6495682,
+  "lon": 21.1655966,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Fakulteti Teknik",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6855612874,
+  "lat": 42.6496246,
+  "lon": 21.1660426,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Fakulteti Teknik",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6925425785,
+  "lat": 42.6536110,
+  "lon": 21.1593505,
+  "tags": {
+    "addr:street": "Dëshmorët e Kombit",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Medica +",
+    "opening_hours": "Mo-Fr 09:00-20:00",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6933087991,
+  "lat": 42.6491156,
+  "lon": 21.1631740,
+  "tags": {
+    "addr:city": "Prishtina",
+    "addr:housenumber": "D8",
+    "addr:postcode": "10000",
+    "addr:street": "Mark Dizdari",
+    "amenity": "doctors",
+    "description": "Ambulanca pediatrike - orthopedike 'Ariana'",
+    "healthcare": "doctor",
+    "healthcare:speciality": "paediatrics;orthopedics",
+    "name": "Ariana",
+    "operator": "Gani Jashanica",
+    "phone": "+38344127692"
+  }
+},
+{
+  "type": "node",
+  "id": 6948589579,
+  "lat": 42.6171072,
+  "lon": 21.1417225,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Cambridge Kids"
+  }
+},
+{
+  "type": "node",
+  "id": 7006958185,
+  "lat": 42.6521806,
+  "lon": 21.1591148,
+  "tags": {
+    "addr:housenumber": "C2",
+    "addr:postcode": "10000",
+    "addr:street": "Dëshmorët e Kombit",
+    "amenity": "clinic",
+    "email": "info@miliona.net",
+    "healthcare": "clinic",
+    "name": "Miliona Aesthetic",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "operator": "Eddi",
+    "phone": "0038344911222",
+    "website": "https://www.miliona.net/"
+  }
+},
+{
+  "type": "node",
+  "id": 7086812685,
+  "lat": 42.6535471,
+  "lon": 21.1705369,
+  "tags": {
+    "addr:street": "Hilmi Rakovica",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Poliklinika Zatriqi",
+    "name:en": "Zatriqi",
+    "opening_hours": "Mo-Fr 08:00-18:00"
+  }
+},
+{
+  "type": "node",
+  "id": 7086812785,
+  "lat": 42.6536241,
+  "lon": 21.1703846,
+  "tags": {
+    "addr:street": "Hilmi Rakovica",
+    "amenity": "kindergarten",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+  }
+},
+{
+  "type": "node",
+  "id": 7125105185,
+  "lat": 42.6536707,
+  "lon": 21.1599241,
+  "tags": {
+    "addr:housenumber": "Ulpiana A7/4",
+    "addr:postcode": "10000",
+    "addr:street": "Selami Pulaha",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "internet_access": "wlan",
+    "name": "Brikena and Teuta Dent",
+    "name:sq": "Ordinanca Gjinekologjike & Stomatologjike Brikena and Teuta Dent",
+    "opening_hours": "Su-Th 16:00-20:00",
+    "phone": "+38344169600",
+    "website": "https://www.facebook.com/BrikenaTeutaDent/"
+  }
+},
+{
+  "type": "node",
+  "id": 7235331085,
+  "lat": 42.6450232,
+  "lon": 21.1564139,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Tek \"Exfis-i\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7342661559,
+  "lat": 42.6615847,
+  "lon": 21.1564286,
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Rinia",
+    "amenity": "hospital",
+    "healthcare": "clinic",
+    "name": "Qendra e Mjekesise Sportive"
+  }
+},
+{
+  "type": "node",
+  "id": 7393404785,
+  "lat": 42.6662138,
+  "lon": 21.1587621,
+  "tags": {
+    "addr:street": "Sefedin Ahmeti",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Ambulanca Echokirurgjike Loni",
+    "name:en": "Loni",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+  }
+},
+{
+  "type": "node",
+  "id": 7483316285,
+  "lat": 42.6618479,
+  "lon": 21.1752388,
+  "tags": {
+    "addr:street": "Ymer Jaka",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Pediatër Selim Thaqi",
+    "name:en": "Babydoc",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+  }
+},
+{
+  "type": "node",
+  "id": 7487316385,
+  "lat": 42.6482791,
+  "lon": 21.1729278,
+  "tags": {
+    "addr:city": "Prishtine",
+    "addr:street": "Bahri Fazliu",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Poliklinika Echo Scan",
+    "name:en": "Echo Scan",
+    "opening_hours": "Mo-Sa 09:00-17:00",
+    "phone": "044302111"
+  }
+},
+{
+  "type": "node",
+  "id": 7519747785,
+  "lat": 42.6464835,
+  "lon": 21.1435983,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Tahir Zajmi - \"Kosova-Tex\"",
+    "network": "Trafiku Urban",
+    "public_transport": "platform",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7548200576,
+  "lat": 42.6465743,
+  "lon": 21.1843632,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rrethi/Furra e Matit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7549198867,
+  "lat": 42.6528150,
+  "lon": 21.1742915,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Nënstacioni i Termokosit në Bregun e Diellit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560590,
+  "lat": 42.6454523,
+  "lon": 21.1918856,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Xhamia në Mat",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560591,
+  "lat": 42.6453142,
+  "lon": 21.1945222,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ambulanca (Shtëpia e Shëndetit)",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560592,
+  "lat": 42.6451643,
+  "lon": 21.1936773,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ambulanca (Shtëpia e Shëndetit)",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560593,
+  "lat": 42.6479046,
+  "lon": 21.1950050,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sh.F.L. \"Mileniumi i Tretë\"",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560594,
+  "lat": 42.6479776,
+  "lon": 21.1951069,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sh.F.L. \"Mileniumi i Tretë\"",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560595,
+  "lat": 42.6454672,
+  "lon": 21.1919830,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Xhamia në Mat",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560596,
+  "lat": 42.6499682,
+  "lon": 21.1941574,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Market \"Dreni\"",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560597,
+  "lat": 42.6499484,
+  "lon": 21.1940206,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Market \"Dreni\"",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560598,
+  "lat": 42.6541527,
+  "lon": 21.1907868,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sh.F.L. \"Mileniumi i Tretë\"",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560599,
+  "lat": 42.6546480,
+  "lon": 21.1900280,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sh.F.L. \"Mileniumi i Tretë\"",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560600,
+  "lat": 42.6549137,
+  "lon": 21.1896942,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Super Viva",
+    "operator": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560601,
+  "lat": 42.6545922,
+  "lon": 21.1902789,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Super Viva",
+    "operator": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560602,
+  "lat": 42.6565589,
+  "lon": 21.1875216,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Depo \"Përparimi\"",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560603,
+  "lat": 42.6566062,
+  "lon": 21.1876021,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Depo \"Përparimi\"",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560604,
+  "lat": 42.6590642,
+  "lon": 21.1817292,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "BUS STOP 4",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560607,
+  "lat": 42.6556713,
+  "lon": 21.1770694,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Banesat e Hinta",
+    "network": "4",
+    "public_transport": "platform",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560608,
+  "lat": 42.6529292,
+  "lon": 21.1707176,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. H. Rakovica",
+    "network": "4",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560609,
+  "lat": 42.6524992,
+  "lon": 21.1663754,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Konviktet (Rr. Xheladin Rekaliu)",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560610,
+  "lat": 42.6524598,
+  "lon": 21.1666582,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rr. \"Xheladin Rekaliu\" - te Çerdhja",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560620,
+  "lat": 42.6667247,
+  "lon": 21.1668217,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Xhamia e Madhe",
+    "network": "4",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7554560621,
+  "lat": 42.6675175,
+  "lon": 21.1716778,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kisha",
+    "network": "4",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7569632635,
+  "lat": 42.6736863,
+  "lon": 21.1661356,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hani i Dilit",
+    "network": "15",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7569632665,
+  "lat": 42.6897506,
+  "lon": 21.1787430,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Bunari i Hajratit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7569632666,
+  "lat": 42.6832836,
+  "lon": 21.1744005,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Bunari i Hajratit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7569632667,
+  "lat": 42.6760340,
+  "lon": 21.1698494,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sh.F. \"Nazim Gafurri\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7569632668,
+  "lat": 42.6763779,
+  "lon": 21.1701231,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sh.F. \"Nazim Gafurri\"",
+    "network": "15",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7569632669,
+  "lat": 42.6736309,
+  "lon": 21.1662849,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hani i Dilit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7569772680,
+  "lat": 42.6426998,
+  "lon": 21.1112614,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "\"Interex\"",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7569772681,
+  "lat": 42.6428936,
+  "lon": 21.1108689,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hotel \"Semitronix\"",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 7569772682,
+  "lat": 42.6450545,
+  "lon": 21.1196205,
+  "tags": {
+    "addr:floor": "G",
+    "bus": "yes",
+    "departures_board": "no",
+    "highway": "bus_stop",
+    "level": "0",
+    "name": "\"Lesna\"",
+    "network": "1",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7569772683,
+  "lat": 42.6450900,
+  "lon": 21.1186656,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Mobiliera \"EREZA\"",
+    "network": "1",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7569772684,
+  "lat": 42.6465618,
+  "lon": 21.1251069,
+  "tags": {
+    "addr:floor": "G",
+    "bench": "yes",
+    "bus": "yes",
+    "departures_board": "no",
+    "highway": "bus_stop",
+    "level": "0",
+    "name": "Deloitte",
+    "network": "1",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7569804685,
+  "lat": 42.6469653,
+  "lon": 21.1255482,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "ETC",
+    "network": "1",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7569804686,
+  "lat": 42.6475322,
+  "lon": 21.1286276,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Tregu me Shumicë",
+    "network": "1",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7569804687,
+  "lat": 42.6484706,
+  "lon": 21.1311567,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Amortizatorët",
+    "network": "1",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7569804688,
+  "lat": 42.6484262,
+  "lon": 21.1321397,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Amortizatorët",
+    "network": "1",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7570015112,
+  "lat": 42.6468395,
+  "lon": 21.1845788,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rrethi i Matit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7570015113,
+  "lat": 42.6498975,
+  "lon": 21.1797215,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Ndërtesat \"Tregtia\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7570015115,
+  "lat": 42.6521960,
+  "lon": 21.1762548,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rrethi \"Maxi 24h\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7570015117,
+  "lat": 42.6497714,
+  "lon": 21.1709726,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Shtëpia e Shëndetit",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7570015119,
+  "lat": 42.6518283,
+  "lon": 21.1667473,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Lapidari ose Qendra Tregtare",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7570238267,
+  "lat": 42.6864477,
+  "lon": 21.1589013,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ambulanca",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7570238268,
+  "lat": 42.6865792,
+  "lon": 21.1590080,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "\"Next Market\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7570238269,
+  "lat": 42.6818572,
+  "lon": 21.1595066,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Policia",
+    "network": "3;3C",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7570238270,
+  "lat": 42.6820370,
+  "lon": 21.1591722,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Policia",
+    "network": "3;3C",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7570238271,
+  "lat": 42.6778308,
+  "lon": 21.1614805,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. \"Vëllezërit Fazliu\" - Sharbanët",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7570238272,
+  "lat": 42.6777786,
+  "lon": 21.1619811,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Vëllezërit Fazliu\" - Sharbanët",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7570238273,
+  "lat": 42.6751965,
+  "lon": 21.1647043,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "SH.F.L. \"Asim Vokshi\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7570238274,
+  "lat": 42.6749944,
+  "lon": 21.1645299,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "SH.F.L. \"Asim Vokshi\"",
+    "network": "3;3C",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7570255821,
+  "lat": 42.6464263,
+  "lon": 21.1840352,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kompleksi  \"Princesha\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7570255822,
+  "lat": 42.6456281,
+  "lon": 21.1758310,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "SH.F.M.U  \"Pavarësia\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7570255823,
+  "lat": 42.6456821,
+  "lon": 21.1760884,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Muharrem Fejza - SH.F.MU \"Pavarësia\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7570255824,
+  "lat": 42.6457092,
+  "lon": 21.1706138,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Muharrem Fejza",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7570255825,
+  "lat": 42.6456329,
+  "lon": 21.1706679,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rr. Muharrem Fejza - Stacioni i parë",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7570255826,
+  "lat": 42.6466808,
+  "lon": 21.1654159,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "QKUK",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7575147374,
+  "lat": 42.6319517,
+  "lon": 21.1573381,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Riçard Hollbruk",
+    "public_transport": "platform",
+    "sign": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7575147451,
+  "lat": 42.6319004,
+  "lon": 21.1575163,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Richard Holbrooke",
+    "public_transport": "platform",
+    "sign": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7575632728,
+  "lat": 42.6413198,
+  "lon": 21.1533594,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kalabri",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7575632729,
+  "lat": 42.6425786,
+  "lon": 21.1535311,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Banesat e Arabeve",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7575632730,
+  "lat": 42.6436874,
+  "lon": 21.1538087,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Banesat e Arabëve (Furra Saranda)",
+    "network": "7C",
+    "operator": "Trafuku Urban",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7575632731,
+  "lat": 42.6446700,
+  "lon": 21.1540823,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rrethi (në hyrje)",
+    "network": "7C",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7575632732,
+  "lat": 42.6461970,
+  "lon": 21.1547046,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rrethi (në dalje)",
+    "network": "7C",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7575632738,
+  "lat": 42.6434945,
+  "lon": 21.1432632,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rrethi i KRU (Ujësjellesit)",
+    "network": "7C",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7575632739,
+  "lat": 42.6446880,
+  "lon": 21.1462865,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Kompleksi \"Prishtina Star\"",
+    "network": "7C",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7575632740,
+  "lat": 42.6468107,
+  "lon": 21.1488732,
+  "tags": {
+    "bin": "yes",
+    "bus": "yes",
+    "departures_board": "no",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Përballë Kopshitit \"Cicërimat\"",
+    "network": "7C",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "sign": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7575632742,
+  "lat": 42.6487906,
+  "lon": 21.1526327,
+  "tags": {
+    "addr:floor": "G",
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "level": "0",
+    "lit": "no",
+    "name": "Kompleksi \"Dardha\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "no",
+    "tactile_paving": "no",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7575805992,
+  "lat": 42.6502131,
+  "lon": 21.1740711,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Kompleksi \"P. Dërvisholli\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7640683885,
+  "lat": 42.6473670,
+  "lon": 21.1705953,
+  "tags": {
+    "addr:street": "Zekeria Cana",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "internet_access": "wlan",
+    "name": "Ortopedia Dr. Ceni",
+    "name:en": "Dr. Ceni",
+    "opening_hours": "Mo-Fr 15:30-20:00"
+  }
+},
+{
+  "type": "node",
+  "id": 7671613133,
+  "lat": 42.6784204,
+  "lon": 21.1712974,
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:housenumber": "37",
+    "addr:postcode": "10000",
+    "addr:street": "Bajram Bahtiri",
+    "amenity": "clinic",
+    "email": "poliklinikadafina@gmail.com",
+    "healthcare": "clinic",
+    "healthcare:speciality": "gynaecology;stomatology;family_medicine",
+    "name": "Poliklinika Dafina",
+    "opening_hours": "Mo-Fr 16:00-20:00, Sa 09:00-12:00",
+    "operator": "Selman Demolli",
+    "operator:type": "private",
+    "phone": "+38344112731",
+    "website": "https://www.facebook.com/PoliklinikaDafina"
+  }
+},
+{
+  "type": "node",
+  "id": 7694095394,
+  "lat": 42.6432306,
+  "lon": 21.1669264,
+  "tags": {
+    "addr:street": "Malush Kosova",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name:en": "Laboratori Norma"
+  }
+},
+{
+  "type": "node",
+  "id": 7736673085,
+  "lat": 42.6575568,
+  "lon": 21.1506727,
+  "tags": {
+    "addr:housenumber": "12",
+    "addr:postcode": "10000",
+    "addr:street": "Tirana",
+    "amenity": "clinic",
+    "email": "info.physiofix@gmail.com",
+    "healthcare": "clinic",
+    "internet_access": "wlan",
+    "name:en": "Physiofix",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-12:00",
+    "phone": "049334390"
+  }
+},
+{
+  "type": "node",
+  "id": 7927911887,
+  "lat": 42.6750874,
+  "lon": 21.2048366,
+  "tags": {
+    "leisure": "park",
+    "name": "Parku i Gërmisë",
+    "name:de": "Gërmia-Park",
+    "name:en": "Park of Gërmia",
+    "name:fr": "Parc du Gërmia",
+    "name:sq": "Parku i Gërmisë",
+    "name:sr": "Парк природе Грмија",
+    "start_date": "1987",
+    "wikidata": "Q12757016",
+    "wikimedia_commons": "Category:Gërmia Park",
+    "wikipedia": "sq:Parku i Gërmisë"
+  }
+},
+{
+  "type": "node",
+  "id": 8019066885,
+  "lat": 42.6545206,
+  "lon": 21.1694215,
+  "tags": {
+    "addr:street": "Ferhat Dragaj",
+    "amenity": "kindergarten",
+    "name:en": "Bardha 4",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+  }
+},
+{
+  "type": "node",
+  "id": 8022943168,
+  "lat": 42.6442037,
+  "lon": 21.1508605,
+  "tags": {
+    "addr:city": "Prishtina",
+    "addr:postcode": "10000",
+    "addr:street": "Rexhep Krasniqi",
+    "amenity": "kindergarten",
+    "description": "Kopshti UNIK do të ofrojë program edukativ UNIK me fokus në Zhvillimin Social, Psikologjik dhe Fizik, përmes ambienteve të përshtatshme sociale, shërbimeve psikologjike dhe aktiviteteve të ndryshme sportive e artistike.",
+    "email": "kopshtiunik@gmail.com",
+    "name": "Kopshti UNIK",
+    "opening_hours": "Mo-Fr 07:00-18:00",
+    "payment:cash": "yes",
+    "payment:mastercard": "yes",
+    "phone": "+383 49 619 966",
+    "preschool": "yes",
+    "website": "https://www.facebook.com/KopshtiUNIK",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8048698785,
+  "lat": 42.6662862,
+  "lon": 21.1558951,
+  "tags": {
+    "addr:street": "Zagrebi",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Ordinanca Fizioterapeutike Igallo",
+    "name:en": "Igallo",
+    "opening_hours": "Mo-Sa 09:00-18:00"
+  }
+},
+{
+  "type": "node",
+  "id": 8059589885,
+  "lat": 42.6511782,
+  "lon": 21.1686570,
+  "tags": {
+    "addr:street": "Elez Geci",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name:en": "Bioteknik",
+    "opening_hours": "Mo-Sa 08:00-18:00"
+  }
+},
+{
+  "type": "node",
+  "id": 8059596085,
+  "lat": 42.6510253,
+  "lon": 21.1685287,
+  "tags": {
+    "addr:street": "Elez Geci",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name:en": "Bioticus",
+    "opening_hours": "Mo-Sa 08:00-18:00"
+  }
+},
+{
+  "type": "node",
+  "id": 8117906718,
+  "lat": 42.6624315,
+  "lon": 21.1676348,
+  "tags": {
+    "addr:street": "Afrim Vitija",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Derma D",
+    "name:sq": "Derma D (Klinika e Lëkurës)"
+  }
+},
+{
+  "type": "node",
+  "id": 8130214417,
+  "lat": 42.6519921,
+  "lon": 21.1771529,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "KLINIKA METROPOLIS"
+  }
+},
+{
+  "type": "node",
+  "id": 8177385992,
+  "lat": 42.6515858,
+  "lon": 21.1620505,
+  "tags": {
+    "leisure": "park",
+    "name": "Zone e Gjelbert"
+  }
+},
+{
+  "type": "node",
+  "id": 8278383917,
+  "lat": 42.6117869,
+  "lon": 21.1419050,
+  "tags": {
+    "addr:city": "Çagllavicë",
+    "addr:postcode": "10000",
+    "addr:street": "Mirjane Dragović",
+    "amenity": "hospital",
+    "contact:facebook": "https://www.facebook.com/SpitaliFatiIm",
+    "email": "poliklinika_fati_im@hotmail.com",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "internet_access": "yes",
+    "name": "Spitali FATI IM",
+    "opening_hours": "24/7",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+38345322250",
+    "website": "https://fatiim.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8529491068,
+  "lat": 42.6445538,
+  "lon": 21.1610674,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Klinika për Covid-19 (1)"
+  }
+},
+{
+  "type": "node",
+  "id": 8574227189,
+  "lat": 42.6444645,
+  "lon": 21.1558003,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Prishtina Medical Center"
+  }
+},
+{
+  "type": "node",
+  "id": 8631324317,
+  "lat": 42.6504059,
+  "lon": 21.1589977,
+  "tags": {
+    "addr:street": "Zija Shemsiu",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name:en": "MLS Laboratory",
+    "opening_hours": "Mo-Sa 09:00-20:00"
+  }
+},
+{
+  "type": "node",
+  "id": 8809701421,
+  "lat": 42.6777896,
+  "lon": 21.1661569,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. 27 Nëntori - Market \"Svirca\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 8984173217,
+  "lat": 42.6414715,
+  "lon": 21.1348993,
+  "tags": {
+    "addr:street": "Dëshmorët e Ponoshecit",
+    "amenity": "clinic",
+    "internet_access": "wlan",
+    "name": "Medical Center"
+  }
+},
+{
+  "type": "node",
+  "id": 9113456106,
+  "lat": 42.6451950,
+  "lon": 21.1556687,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Olive Medical & Laboratory"
+  }
+},
+{
+  "type": "node",
+  "id": 9286911767,
+  "lat": 42.6510671,
+  "lon": 21.1674482,
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Hyzri Talla",
+    "amenity": "doctors",
+    "description": "Dr. Berat Krasniqi ofron sherbime te Obstetrician-gynaecologist.",
+    "email": "veramed565@gmail.com",
+    "healthcare": "doctor",
+    "healthcare:speciality": "gynaecology",
+    "image": "https://www.facebook.com/112888023524447/photos/a.112888113524438/112891486857434",
+    "name": "Dr. Berat Krasniqi - Gjinekolog",
+    "opening_hours": "Mo-Sa 16:00-20:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+38345 661 481",
+    "website": "https://www.facebook.com/Dr-Berat-Krasniqi-Gjinekolog-112888023524447/"
+  }
+},
+{
+  "type": "node",
+  "id": 9674387917,
+  "lat": 42.6460553,
+  "lon": 21.1524249,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "OSP Arbora"
+  }
+},
+{
+  "type": "node",
+  "id": 9757283127,
+  "lat": 42.6495761,
+  "lon": 21.1636366,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "gynaecology",
+    "name": "Dr. Memli"
+  }
+},
+{
+  "type": "node",
+  "id": 9900551418,
+  "lat": 42.6573905,
+  "lon": 21.1479075,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "HOGA Clinic",
+    "opening_hours": "Su-Th 09:00-18:00; Fr 09:00-16:00"
+  }
+},
+{
+  "type": "node",
+  "id": 9909155105,
+  "lat": 42.6543800,
+  "lon": 21.1653401,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "AMF - Qendra e Studentëve"
+  }
+},
+{
+  "type": "node",
+  "id": 9966055717,
+  "lat": 42.6231212,
+  "lon": 21.1644664,
+  "tags": {
+    "addr:street": "Rumiu",
+    "amenity": "clinic",
+    "name": "Ars Medica"
+  }
+},
+{
+  "type": "node",
+  "id": 9979254400,
+  "lat": 42.6175832,
+  "lon": 21.1469556,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Bolnica"
+  }
+},
+{
+  "type": "node",
+  "id": 10003933735,
+  "lat": 42.6315001,
+  "lon": 21.1483692,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Anaderm Aesthetic Surgery Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 10008253972,
+  "lat": 42.6466493,
+  "lon": 21.1316164,
+  "tags": {
+    "access": "private",
+    "indoor": "yes",
+    "leisure": "playground",
+    "name": "Vitaland"
+  }
+},
+{
+  "type": "node",
+  "id": 10034277117,
+  "lat": 42.6604079,
+  "lon": 21.1422096,
+  "tags": {
+    "addr:postcode": "10000",
+    "addr:street": "Ferid Curri",
+    "amenity": "clinic",
+    "email": "Joramed.info@gmail.com",
+    "internet_access": "wlan",
+    "name": "Jora med",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "phone": "0038346908080"
+  }
+},
+{
+  "type": "node",
+  "id": 10095604417,
+  "lat": 42.6552447,
+  "lon": 21.1703964,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Kopshti Lana",
+    "opening_hours": "Mo-Fr 08:00-18:00; Su,Sa 09:00-18:00"
+  }
+},
+{
+  "type": "node",
+  "id": 10119306017,
+  "lat": 42.6231029,
+  "lon": 21.1644431,
+  "tags": {
+    "amenity": "clinic",
+    "name": "ARS MEDICA"
+  }
+},
+{
+  "type": "node",
+  "id": 10303003505,
+  "lat": 42.6522673,
+  "lon": 21.1773440,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "healthcare:speciality": "gynaecology",
+    "name": "Fetal Medicine"
+  }
+},
+{
+  "type": "node",
+  "id": 10602410605,
+  "lat": 42.6428810,
+  "lon": 21.1670512,
+  "tags": {
+    "addr:housenumber": "10000",
+    "addr:postcode": "10000",
+    "addr:street": "Malush Kosova",
+    "amenity": "clinic",
+    "email": "agaj-medical@hotmail.com",
+    "healthcare": "clinic",
+    "internet_access": "wlan",
+    "name": "Agaj-Medical - Shërbime Shëndetësore",
+    "name:en": "English",
+    "opening_hours": "24/7",
+    "phone": "+38349803350",
+    "website": "http://www.facebook.com/agaj.medical"
+  }
+},
+{
+  "type": "node",
+  "id": 10755394976,
+  "lat": 42.6453590,
+  "lon": 21.1744644,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Poliklinika Endomedica"
+  }
+},
+{
+  "type": "node",
+  "id": 10861061505,
+  "lat": 42.6439100,
+  "lon": 21.1503403,
+  "tags": {
+    "addr:housenumber": "B 10 hyrja A2",
+    "addr:postcode": "10000",
+    "addr:street": "Rexhep Krasniqi",
+    "amenity": "clinic",
+    "email": "htanaj@hotmail.com",
+    "healthcare": "clinic",
+    "internet_access": "wlan",
+    "name": "Ambulanca Specialistike Kirurgjike ‘’ KIRURGJIA’’ Dr Halil Tanaj mr sc PhDc Kirurg i përgjithshëm endoskopist",
+    "opening_hours": "Su,Tu-Sa 09:00-18:00; Mo 16:00-19:30",
+    "phone": "+38344136771"
+  }
+},
+{
+  "type": "node",
+  "id": 10979277856,
+  "lat": 42.6615757,
+  "lon": 21.1586198,
+  "tags": {
+    "addr:floor": "0",
+    "amenity": "kindergarten",
+    "check_date": "2023-06-13",
+    "name": "Xixëllonjat",
+    "opening_hours": "Mo-Fr 06:30-17:00",
+    "preschool": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11023545681,
+  "lat": 42.6459006,
+  "lon": 21.1787927,
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Nezir Mujaj",
+    "amenity": "kindergarten",
+    "name": "Akademia e Fëmijëve \"Lapsi 1\"",
+    "phone": "045 608 616",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11038640026,
+  "lat": 42.6548450,
+  "lon": 21.1516078,
+  "tags": {
+    "amenity": "school",
+    "name": "PBC Academy"
+  }
+},
+{
+  "type": "node",
+  "id": 11115693909,
+  "lat": 42.6763512,
+  "lon": 21.1574381,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Qerdhe",
+    "name:en": "Kindergarten"
+  }
+},
+{
+  "type": "node",
+  "id": 11134772246,
+  "lat": 42.6467319,
+  "lon": 21.1505656,
+  "tags": {
+    "amenity": "clinic",
+    "check_date": "2023-08-21",
+    "contact:phone": "+383 44 709 347",
+    "email": "logopedihope@gmail.com",
+    "healthcare": "clinic",
+    "healthcare:speciality": "logo",
+    "name": "Ordinanca Logopedike Hope",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11134772264,
+  "lat": 42.6467622,
+  "lon": 21.1492918,
+  "tags": {
+    "amenity": "clinic",
+    "check_date": "2023-08-21",
+    "contact:phone": "+383 44 562 724",
+    "healthcare": "clinic",
+    "healthcare:speciality": "orl",
+    "name": "Avicena ORL Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 11134772270,
+  "lat": 42.6470456,
+  "lon": 21.1494136,
+  "tags": {
+    "amenity": "doctors",
+    "check_date": "2023-08-21",
+    "contact:phone": "+383 44 244 740",
+    "email": "primalux2019@gmail.com",
+    "healthcare": "doctor",
+    "healthcare:speciality": "plastic_surgery",
+    "name": "PrimaLux",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11141150106,
+  "lat": 42.6376570,
+  "lon": 21.1526469,
+  "tags": {
+    "addr:housenumber": "305",
+    "addr:postcode": "10000",
+    "addr:street": "Kadri Zeka",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "gastroenterology",
+    "internet_access": "wlan",
+    "name": "GASTRO CLINIC CENTER",
+    "opening_hours": "Mo-Fr 15:00-18:00",
+    "operator": "Zaim Gashi",
+    "operator:type": "private",
+    "phone": "+38344222626"
+  }
+},
+{
+  "type": "node",
+  "id": 11141432006,
+  "lat": 42.6388888,
+  "lon": 21.1504939,
+  "tags": {
+    "addr:postcode": "10000",
+    "addr:street": "Sicilia",
+    "amenity": "school",
+    "name": "Vivienne Academy"
+  }
+},
+{
+  "type": "node",
+  "id": 11143096295,
+  "lat": 42.6593444,
+  "lon": 21.1608128,
+  "tags": {
+    "amenity": "clinic",
+    "check_date": "2023-08-25",
+    "contact:phone": "+383 44 433 989",
+    "healthcare": "clinic",
+    "healthcare:speciality": "hair",
+    "level": "1",
+    "name": "Laserway",
+    "operator:type": "private",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11143096302,
+  "lat": 42.6595923,
+  "lon": 21.1610333,
+  "tags": {
+    "amenity": "clinic",
+    "check_date": "2023-08-25",
+    "healthcare": "clinic",
+    "level": "2",
+    "name": "Truelife Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 11368649603,
+  "lat": 42.6450947,
+  "lon": 21.1623041,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Mjekësia Nukleare",
+    "name:en": "Nuclear medicine"
+  }
+},
+{
+  "type": "node",
+  "id": 11510710448,
+  "lat": 42.6555008,
+  "lon": 21.1469331,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Avicena KS"
+  }
+},
+{
+  "type": "node",
+  "id": 11666876850,
+  "lat": 42.6533323,
+  "lon": 21.1825014,
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:street": "Ndue Përlleshi",
+    "amenity": "kindergarten",
+    "name": "Bardha Akademi",
+    "phone": "+38349185112",
+    "preschool": "yes",
+    "website": "https://bardhaakademi.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11688916453,
+  "lat": 42.6427785,
+  "lon": 21.1578909,
+  "tags": {
+    "addr:city": "Prishtine",
+    "addr:housenumber": "25",
+    "addr:postcode": "10000",
+    "addr:street": "Shkupi",
+    "amenity": "hospital",
+    "contact:facebook": "https://www.facebook.com/kardiokirurg.kardiolog",
+    "description": "bajpasi Koronar (CABG)\nkirurgjia aortës  (aneurismat, çarje/diseksionet e aortës)\nzevendësimi i valvulës Mitrale \nzevendësimi i valvulës Aortale\nriparimi i valvulës Trikuspidale \nmbyllja e vrimave ne zemër (ASD)\nlargimi i tumorëve në zemër (Myxoma)",
+    "ele": "759",
+    "healthcare": "hospital",
+    "healthcare:speciality": "cardiothoracic_surgery;cardiology;intensive",
+    "mobile": "+38348587588",
+    "name": "Dr. Kushtrim Shala - Kardiokirurg",
+    "note": "Dr. Kushtrim Shala MD, PhDc Specialist Kardiokirurg\n\n• Herzzentrum Duisburg\n• Universitätsklinikum Bonn\n• Ankara Türkiye Yüksek İhtisas Eğitim Ve Araştırma Hastanesi\n• Ankara Şehir Hastanesi\n• American Hospital Kosova",
+    "operator": "Kushtrim Shala",
+    "operator:type": "private",
+    "website": "https://www.kardiokirurg.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11781975569,
+  "lat": 42.6790491,
+  "lon": 21.1735009,
+  "tags": {
+    "addr:postcode": "10000",
+    "addr:street": "Remzi Salihu",
+    "amenity": "school",
+    "email": "shml.eqrem.cabej@rks-gov.net",
+    "name": "Gjimnazi Filologjik \"Eqrem Çabej\"",
+    "name:en": "Philological Gymnasium \"Eqrem Çabej\"",
+    "opening_hours": "Mo-Fr 08:00-02:00"
+  }
+},
+{
+  "type": "node",
+  "id": 11992388170,
+  "lat": 42.6201711,
+  "lon": 21.1649086,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Te autolarja \"Bonita\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11992397169,
+  "lat": 42.6300719,
+  "lon": 21.1568627,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "HIB Petrol",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11992398769,
+  "lat": 42.6342942,
+  "lon": 21.1517995,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Valoni Petrol (Albi Mall)",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11992398770,
+  "lat": 42.6557930,
+  "lon": 21.1582398,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "departures_board": "no",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Katedralja",
+    "name:en": "Cathedral",
+    "name:sq": "Katedralja",
+    "name:sr": "Катедрала",
+    "name:sr-Latn": "Katedrala",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "shelter": "yes",
+    "shelter_type": "public_transport"
+  }
+},
+{
+  "type": "node",
+  "id": 11992400869,
+  "lat": 42.6345997,
+  "lon": 21.1516691,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Valoni Petrol (Kalabri)",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11992401569,
+  "lat": 42.6490493,
+  "lon": 21.1580626,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Ulpianë tek \"Baci\" - Posta",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "shelter": "yes",
+    "shelter_type": "public_transport",
+    "sign": "yes",
+    "was:highway": "bus_stop",
+    "was:public_transport": "platform",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 11992404569,
+  "lat": 42.6568872,
+  "lon": 21.1548289,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "no",
+    "highway": "bus_stop",
+    "name": "Pejton përballë ish - Ramiz Sadikut",
+    "name:en": "Pejton ex - Ramiz Sadiku",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11992410469,
+  "lat": 42.6568150,
+  "lon": 21.1546546,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Pejton - Tek \"Ramiz Sadiku\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12020013391,
+  "lat": 42.6546684,
+  "lon": 21.1776940,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "name": "Royal Mall",
+    "network": "Trafiku Urban",
+    "official_name": "Ndërtesat e Bardha në Bregun e Diellit",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12020013406,
+  "lat": 42.6511524,
+  "lon": 21.1776228,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Nura Group",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12117603001,
+  "lat": 42.6583976,
+  "lon": 21.1255244,
+  "tags": {
+    "addr:postcode": "10000",
+    "addr:street": "Xhavit Spahiu",
+    "amenity": "clinic",
+    "contact:facebook": "poliklinikanatal",
+    "contact:instagram": "poliklinikanatal",
+    "internet_access": "wlan",
+    "name": "Poliklinika NATAL",
+    "name:en": "Polyclinic NATAL",
+    "name:hr": "Poliklinika NATAL",
+    "name:sq": "Poliklinika NATAL",
+    "name:sr": "Поликлиника НАТАЛ",
+    "opening_hours": "Mo-Sa 07:30-21:00; Su 13:00-21:00",
+    "website": "https://natalmedia.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12163254057,
+  "lat": 42.6489992,
+  "lon": 21.1517043,
+  "tags": {
+    "addr:floor": "G",
+    "amenity": "clinic",
+    "check_date": "2024-09-08",
+    "healthcare": "clinic",
+    "level": "0",
+    "name": "Olive",
+    "opening_hours": "07:00-22:00",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12271003483,
+  "lat": 42.6521409,
+  "lon": 21.1765942,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Kubati"
+  }
+},
+{
+  "type": "node",
+  "id": 12539089260,
+  "lat": 42.6552988,
+  "lon": 21.1568001,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Tek Nënkalimi",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "official_name": "Nënkalimi",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "shelter": "yes",
+    "shelter_type": "public_transport",
+    "sign": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12539179286,
+  "lat": 42.6483046,
+  "lon": 21.1708859,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Lagja e Profesorëve",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12541782315,
+  "lat": 42.6484464,
+  "lon": 21.1703902,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "L. e Profesorëve (Rr. Besa)",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12543528922,
+  "lat": 42.6486412,
+  "lon": 21.1814738,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Përballë Tregtisë",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12543564788,
+  "lat": 42.6519730,
+  "lon": 21.1761170,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rrethi i Maxi 24H (Rr. C)",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12543564877,
+  "lat": 42.6502198,
+  "lon": 21.1785202,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Përballë Nura Grup",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12544363539,
+  "lat": 42.6458377,
+  "lon": 21.1556037,
+  "tags": {
+    "advertising": "poster_box",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Tek Spitali \"Olive\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "no",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12544374036,
+  "lat": 42.6391659,
+  "lon": 21.1540491,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "M2 (Kalabri)",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12546313788,
+  "lat": 42.6202026,
+  "lon": 21.1651625,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Autolarja \"Bonita\"",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12546347760,
+  "lat": 42.6134828,
+  "lon": 21.1722411,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hajvali (Hyrja)",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12546353942,
+  "lat": 42.6132101,
+  "lon": 21.1724482,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Dëshmorët e Gollakut - Hajvali",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12546584342,
+  "lat": 42.6584245,
+  "lon": 21.1554020,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Hotel Prishtina",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12547372834,
+  "lat": 42.6387144,
+  "lon": 21.1543228,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "M2 (Lord Rezidence)",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12559423220,
+  "lat": 42.6486555,
+  "lon": 21.1820043,
+  "tags": {
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Lagjja Tregtia - HIG",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12569576901,
+  "lat": 42.6733451,
+  "lon": 21.1981238,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Parku i Germise (Kolovice)",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12576559227,
+  "lat": 42.6534980,
+  "lon": 21.1495400,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Lakrishtë",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "shelter_type": "public_transport"
+  }
+},
+{
+  "type": "node",
+  "id": 12587625817,
+  "lat": 42.6299332,
+  "lon": 21.1568096,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "HIB Petrol (Gorenje)",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12627315003,
+  "lat": 42.6437537,
+  "lon": 21.1558944,
+  "tags": {
+    "addr:city": "Prishtina",
+    "addr:street": "Ymer Aliu",
+    "amenity": "clinic",
+    "contact:facebook": "https://www.facebook.com/share/1A8DiLtTnW/",
+    "description": "Klinike per transplant te flokeve dhe sherbime tjera estetike",
+    "email": "info@sapphiremedclinic.com",
+    "healthcare": "clinic",
+    "healthcare:speciality": "dermatology;transplant;trichology",
+    "mobile": "+38348 403 022",
+    "name": "Sapphire Med Kosova",
+    "opening_hours": "Mo-Sa 08:00-17:00"
+  }
+},
+{
+  "type": "node",
+  "id": 12663037270,
+  "lat": 42.6657245,
+  "lon": 21.1635499,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Përballë Europe House",
+    "public_transport": "platform",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12766072198,
+  "lat": 42.6494491,
+  "lon": 21.1706181,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Përballë Shtëpisë së Shëndetit Nr. VI",
+    "network": "Trafiku Urban",
+    "operator": "N/A",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12766091470,
+  "lat": 42.6510490,
+  "lon": 21.1669689,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Përballë Qendrës Tregtare",
+    "network": "Trafiku Urban",
+    "operator": "N/A",
+    "public_transport": "platform",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12768671027,
+  "lat": 42.6458110,
+  "lon": 21.1677986,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Arkivi i Kosovës - EULEX",
+    "network": "Trafiku Urban",
+    "operator": "N/A",
+    "public_transport": "platform",
+    "tactile_paving": "no",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12768671028,
+  "lat": 42.6459298,
+  "lon": 21.1680734,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Arkivi i Kosovës",
+    "network": "Trafiku Urban",
+    "operator": "N/A",
+    "public_transport": "platform",
+    "tactile_paving": "no",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12768671032,
+  "lat": 42.6610734,
+  "lon": 21.1503478,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. \"Ahmet Krasniqi\" - Zyra Austriake",
+    "network": "Trafiku Urban",
+    "operator": "N/A",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12768671033,
+  "lat": 42.6610623,
+  "lon": 21.1505784,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. \"Ahmet Krasniqi\" - te Zyra Austriake",
+    "network": "Trafiku Urban",
+    "operator": "N/A",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12768671034,
+  "lat": 42.6296566,
+  "lon": 21.1665393,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Nekibe Kelmendi - te Fshati Ndërkombëtar",
+    "network": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12768671035,
+  "lat": 42.6297839,
+  "lon": 21.1665023,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Nekibe Kelmendi - Fshati Ndërkombëtar",
+    "network": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12768907615,
+  "lat": 42.6339311,
+  "lon": 21.1727807,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Nekibe Kelmendi - te Gjykata",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12768907616,
+  "lat": 42.6339336,
+  "lon": 21.1726215,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Nekibe Kelmendi - Gjykata",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12768907623,
+  "lat": 42.6464428,
+  "lon": 21.1433958,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Tahir Zajmi - \"Kosova-Tex\"",
+    "network": "Trafiku Urban",
+    "public_transport": "platform",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12768907624,
+  "lat": 42.6131979,
+  "lon": 21.1727229,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hajvali - udhëkrzqi me magjistrale",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12768907625,
+  "lat": 42.6148382,
+  "lon": 21.1760660,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hajvali - Pacollët",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12768907626,
+  "lat": 42.6147949,
+  "lon": 21.1761631,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hajvali - te Pacollët",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12768907627,
+  "lat": 42.6159434,
+  "lon": 21.1784004,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Xhamia e Hajvalisë",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12768907628,
+  "lat": 42.6159223,
+  "lon": 21.1785134,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Xhamia në Hajvali",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12768907629,
+  "lat": 42.6204607,
+  "lon": 21.1811828,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hajvali - Trafo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12768907630,
+  "lat": 42.6204495,
+  "lon": 21.1813128,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hajvali - te Trafo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12768907631,
+  "lat": 42.6240585,
+  "lon": 21.1886074,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hajvali - \"Shkëndija\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12768907632,
+  "lat": 42.6239812,
+  "lon": 21.1886463,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hajvali - shkolla \"Shkëndija\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12783940123,
+  "lat": 42.6777730,
+  "lon": 21.1662493,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Market \"Svirca\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12783940124,
+  "lat": 42.6786808,
+  "lon": 21.1668132,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "SH.F.L \"Zenel Hajdini\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12783940125,
+  "lat": 42.6793875,
+  "lon": 21.1664095,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Market Prapashtica",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12783940126,
+  "lat": 42.6794588,
+  "lon": 21.1662742,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Market \"Prapashtica",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12785767352,
+  "lat": 42.6817746,
+  "lon": 21.1646636,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Përballë Rr. Rexhep Terpeza",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12785767353,
+  "lat": 42.6836647,
+  "lon": 21.1640265,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. 27 Nëntori - Te \"Korabi\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12785767354,
+  "lat": 42.6837201,
+  "lon": 21.1641218,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Te \"Korabi\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12785767355,
+  "lat": 42.6852456,
+  "lon": 21.1643210,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Shefki Desivojca",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12785767356,
+  "lat": 42.6862606,
+  "lon": 21.1645721,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. 27 Nëntori - Te \"Burimi\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12785767357,
+  "lat": 42.6862058,
+  "lon": 21.1646231,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. 27 Nëntori - Stacioni i parafundit",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12785767358,
+  "lat": 42.6888561,
+  "lon": 21.1657574,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. 27 Nëntori - Stacioni 2",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12785767359,
+  "lat": 42.6888712,
+  "lon": 21.1658361,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12786094896,
+  "lat": 42.6439945,
+  "lon": 21.1889288,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Fundi i rr. Muharrem Fejza",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12786094897,
+  "lat": 42.6439571,
+  "lon": 21.1892642,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Fillimi i rr. Muharrem Fejza",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12786094899,
+  "lat": 42.6424337,
+  "lon": 21.1886050,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Te Çeshmja",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12786094900,
+  "lat": 42.6424836,
+  "lon": 21.1887216,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Çeshmja",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12787819503,
+  "lat": 42.6471487,
+  "lon": 21.1710517,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "name": "Rruga B Segmenti 3",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12791332136,
+  "lat": 42.6760263,
+  "lon": 21.1819285,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Vreshtat - te \"Lesna\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12791332137,
+  "lat": 42.6782504,
+  "lon": 21.1790958,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Vreshtat - Hotel \"Gjeni\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12791332138,
+  "lat": 42.6783237,
+  "lon": 21.1792374,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Vreshtat - te Hotel \"Gjeni\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12791332139,
+  "lat": 42.6699742,
+  "lon": 21.1705701,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Haxhi Zeka - Rr. Llapi",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12791332140,
+  "lat": 42.6699995,
+  "lon": 21.1706561,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Haxhi Zeka - kryqi me rrugën \"Llapi\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12791332141,
+  "lat": 42.6742850,
+  "lon": 21.1733413,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Haxhi Zeka - market Gëzimi",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12791332142,
+  "lat": 42.6743759,
+  "lon": 21.1734774,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Shitorja Gëzimi",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12791332143,
+  "lat": 42.6783905,
+  "lon": 21.1754270,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Haxhi Zeka te Trafo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12791332144,
+  "lat": 42.6783991,
+  "lon": 21.1755036,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Haxhi Zeka - te Trafo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12791332145,
+  "lat": 42.6800340,
+  "lon": 21.1766096,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Udhëkryqi me lagjën \"Vreshtat\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12791332146,
+  "lat": 42.6800333,
+  "lon": 21.1766936,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Udhëkryqi me lagjën Vreshtat",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12791332147,
+  "lat": 42.6815797,
+  "lon": 21.1783114,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Hasan Remniku",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12791332148,
+  "lat": 42.6815582,
+  "lon": 21.1783976,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rruga \"Hasan Remniku\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12791332149,
+  "lat": 42.6835688,
+  "lon": 21.1844217,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Tek Përroi i Popit",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12791332150,
+  "lat": 42.6834865,
+  "lon": 21.1844992,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Përroi i Popit",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12791332151,
+  "lat": 42.6848931,
+  "lon": 21.1928390,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Lagjja Kolovicë",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12798272806,
+  "lat": 42.6624288,
+  "lon": 21.1424698,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "KFOR \"Film City\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12798272807,
+  "lat": 42.6635740,
+  "lon": 21.1370372,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Lagjja Fidanishtja",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12803890441,
+  "lat": 42.6713096,
+  "lon": 21.1537312,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Vushtrria",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12803890442,
+  "lat": 42.6737168,
+  "lon": 21.1493384,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Xhamia në Arbëri",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12803890443,
+  "lat": 42.6736556,
+  "lon": 21.1494842,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Plava",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12803890446,
+  "lat": 42.6727446,
+  "lon": 21.1404818,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. \"Qemal Stafa\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12803890447,
+  "lat": 42.6728369,
+  "lon": 21.1401972,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Qemal Stafa",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12803890448,
+  "lat": 42.6750390,
+  "lon": 21.1258222,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Alush Hoti",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12803890449,
+  "lat": 42.6750937,
+  "lon": 21.1258801,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. \"Alush Hoti\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12803890450,
+  "lat": 42.6723440,
+  "lon": 21.1266428,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "SH.F.M.U \"Dituria\"",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12993109711,
+  "lat": 42.6453235,
+  "lon": 21.1703354,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "dermoaesthetics",
+    "name": "Alora Health and Beauty Center",
+    "operator": "Alora",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "node",
+  "id": 12999738359,
+  "lat": 42.6662223,
+  "lon": 21.1844957,
+  "tags": {
+    "addr:floor": "G",
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "departures_board": "no",
+    "highway": "bus_stop",
+    "level": "0",
+    "lit": "no",
+    "name": "Parku i Taukbashçes",
+    "network": "Trafiku Urban",
+    "operator": "Trafiku Urban",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13030322721,
+  "lat": 42.6507180,
+  "lon": 21.1226140,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Zona Industriale - Tek \"Auto Kaçandolli\"",
+    "network": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13030322722,
+  "lat": 42.6508548,
+  "lon": 21.1227479,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Zona Industriale - Auto Kaçandolli",
+    "network": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13030322723,
+  "lat": 42.6485731,
+  "lon": 21.1219554,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Zona Industriale - Te QNR",
+    "network": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13030322724,
+  "lat": 42.6483780,
+  "lon": 21.1218954,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Zona Industriale - Tek \"QNR\"",
+    "network": "Trafiku Urban",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13088626864,
+  "lat": 42.6554503,
+  "lon": 21.1809551,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "stomatology;orthopedics",
+    "name": "Smile"
+  }
+},
+{
+  "type": "node",
+  "id": 13095738743,
+  "lat": 42.6441664,
+  "lon": 21.1179797,
+  "tags": {
+    "indoor": "yes",
+    "leisure": "playground",
+    "name": "ARRBI"
+  }
+},
+{
+  "type": "node",
+  "id": 13104509616,
+  "lat": 42.6449143,
+  "lon": 21.2161614,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "no",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13125175075,
+  "lat": 42.6654111,
+  "lon": 21.1771987,
+  "tags": {
+    "highway": "bus_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 13125175076,
+  "lat": 42.6654500,
+  "lon": 21.1771182,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13205138270,
+  "lat": 42.6450462,
+  "lon": 21.1691300,
+  "tags": {
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rruga B - përballë Barnatoreve",
+    "public_transport": "platform",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13235207515,
+  "lat": 42.6450874,
+  "lon": 21.1694680,
+  "tags": {
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rruga B - te Barnatoret",
+    "public_transport": "platform",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13285789778,
+  "lat": 42.6616523,
+  "lon": 21.1750675,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Emrush Miftari Velania",
+    "public_transport": "platform",
+    "sign": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13285789779,
+  "lat": 42.6592125,
+  "lon": 21.1793226,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "SHFMU Iliria",
+    "public_transport": "platform",
+    "sign": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13285789780,
+  "lat": 42.6592974,
+  "lon": 21.1792677,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "SHF Iliria",
+    "public_transport": "platform",
+    "sign": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13285789781,
+  "lat": 42.6608189,
+  "lon": 21.1771441,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Xhemajl Berisha Velania",
+    "public_transport": "platform",
+    "sign": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13285837219,
+  "lat": 42.6418379,
+  "lon": 21.1561447,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Shkupit",
+    "public_transport": "platform",
+    "sign": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13285837220,
+  "lat": 42.6373740,
+  "lon": 21.1595295,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Dokleatet",
+    "public_transport": "platform",
+    "sign": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13285837221,
+  "lat": 42.6388325,
+  "lon": 21.1597404,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Behar Begollit",
+    "public_transport": "platform",
+    "sign": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13285837222,
+  "lat": 42.6373874,
+  "lon": 21.1594645,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Dokleatët",
+    "public_transport": "platform",
+    "sign": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13285837223,
+  "lat": 42.6389649,
+  "lon": 21.1598189,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Behar Begolli",
+    "public_transport": "platform",
+    "sign": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13285837224,
+  "lat": 42.6418290,
+  "lon": 21.1560555,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Shkupi",
+    "public_transport": "platform",
+    "sign": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13287221133,
+  "lat": 42.6628542,
+  "lon": 21.1807273,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Varrezat Hebraike",
+    "public_transport": "platform",
+    "sign": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13287221134,
+  "lat": 42.6628420,
+  "lon": 21.1806456,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Varret Hebraike",
+    "public_transport": "platform",
+    "sign": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13287221135,
+  "lat": 42.6599722,
+  "lon": 21.1829619,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rruga Mensur Zyberaj",
+    "public_transport": "platform",
+    "sign": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13287221136,
+  "lat": 42.6600452,
+  "lon": 21.1827992,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Mensur Zyberaj",
+    "public_transport": "platform",
+    "sign": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13288003147,
+  "lat": 42.6664827,
+  "lon": 21.1979252,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sofali",
+    "public_transport": "platform",
+    "sign": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13288003148,
+  "lat": 42.6665743,
+  "lon": 21.1979341,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sofalia",
+    "public_transport": "platform",
+    "sign": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13288003149,
+  "lat": 42.6674687,
+  "lon": 21.1999401,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sofali, tek Kroi",
+    "public_transport": "platform",
+    "sign": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13355234139,
+  "lat": 42.6742273,
+  "lon": 21.1275762,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rr. Alush Hoti",
+    "operator": "6A",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13547292307,
+  "lat": 42.6654495,
+  "lon": 21.1595419,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Te Qafa - Numero Uno",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "sign": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13764072732,
+  "lat": 42.6838913,
+  "lon": 21.1177831,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13950705425,
+  "lat": 42.6407443,
+  "lon": 21.1628268,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rruga A",
+    "public_transport": "platform",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13955529052,
+  "lat": 42.6548192,
+  "lon": 21.1896222,
+  "tags": {
+    "amenity": "school",
+    "name": "École française internationale de Pristina",
+    "name:fr": "École française internationale de Pristina",
+    "operator:type": "private",
+    "short_name": "EFIP"
+  }
+},
+{
+  "type": "node",
+  "id": 14046859794,
+  "lat": 42.6658035,
+  "lon": 21.1631762,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Tek Europe House",
+    "public_transport": "platform",
+    "sign": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14068432514,
+  "lat": 42.6500894,
+  "lon": 21.1812024,
+  "tags": {
+    "amenity": "kindergarten",
+    "isced:level": "0",
+    "level": "0",
+    "max_age": "5",
+    "min_age": "2",
+    "name": "Kopshti Bota e Lojërave",
+    "operator:type": "private",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14068842686,
+  "lat": 42.6502548,
+  "lon": 21.1792800,
+  "tags": {
+    "amenity": "clinic",
+    "baby_feeding": "no",
+    "healthcare": "clinic",
+    "healthcare:speciality": "cardiology",
+    "kids_area": "no",
+    "kids_area:fee": "no",
+    "kids_area:indoor": "no",
+    "kids_area:outdoor": "no",
+    "kids_area:supervised": "no",
+    "laboratory": "yes",
+    "level": "0",
+    "name": "CARDIOplus & Partners"
+  }
+},
+{
+  "type": "node",
+  "id": 14068863492,
+  "lat": 42.6501724,
+  "lon": 21.1794329,
+  "tags": {
+    "amenity": "clinic",
+    "baby_feeding": "no",
+    "healthcare": "clinic",
+    "healthcare:speciality": "ophthalmology",
+    "level": "0",
+    "name": "Ordinanca Specialistike e Syrit \"Oftalmo Group\""
+  }
+},
+{
+  "type": "node",
+  "id": 14073666841,
+  "lat": 42.6582371,
+  "lon": 21.1654197,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "ophthalmology",
+    "level": "0",
+    "name": "Dida Roka Eye Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 14076621786,
+  "lat": 42.6411746,
+  "lon": 21.1567389,
+  "tags": {
+    "amenity": "clinic",
+    "beauty": "hair_removal",
+    "healthcare": "clinic",
+    "healthcare:speciality": "dermatology",
+    "level": "0",
+    "name": "Bella Laser Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 14076621791,
+  "lat": 42.6401760,
+  "lon": 21.1602521,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "polyclinic",
+    "level": "0",
+    "name": "Poliklinika Orth"
+  }
+},
+{
+  "type": "node",
+  "id": 14100890845,
+  "lat": 42.6571438,
+  "lon": 21.1645936,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "ophthalmology",
+    "name": "Optika Moda"
+  }
+},
+{
+  "type": "node",
+  "id": 14155585344,
+  "lat": 42.6597364,
+  "lon": 21.1744163,
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Isa Kastrati",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "email": "bloomkidsa@gmail.con",
+    "name": "Bloom Kids Academy",
+    "operator": "https://www.facebook.com/ONPOINT2142",
+    "phone": "+38344559386",
+    "website": "https://www.facebook.com/profile.php?id=61591615256592",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14206585123,
+  "lat": 42.6646775,
+  "lon": 21.1674020,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Ultramedical clinic",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 14315493172,
+  "lat": 42.6416673,
+  "lon": 21.1675908,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kompleksi ANNA",
+    "public_transport": "platform",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14315493198,
+  "lat": 42.6409270,
+  "lon": 21.1627933,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Xhim Xhema",
+    "public_transport": "platform",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14406818458,
+  "lat": 42.6508146,
+  "lon": 21.1466846,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Stacioni i Autobusëve në Prishtinë",
+    "network": "Trafiku Urban",
+    "network:wikidata": "Q60743920",
+    "operator": "Trafiku Urban",
+    "operator:wikidata": "Q60743920",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 14432688383,
+  "lat": 42.6628529,
+  "lon": 21.1570827,
+  "tags": {
+    "access": "customers",
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Rinia",
+    "leisure": "pitch",
+    "lit": "yes",
+    "name": "Stadiumi Fadil Vokrri",
+    "name:aln": "Stadiumi i qytetit të Prishtinës",
+    "name:en": "Fadil Vokrri Stadium",
+    "name:tr": "Fadil Vokrri Stadyumu",
+    "sport": "soccer;running;athletics",
+    "surface": "grass",
+    "website": "https://www.ffk-kosova.com/",
+    "wikidata": "Q1550984",
+    "wikimedia_commons": "Category:Fadil Vokrri Stadium",
+    "wikipedia": "en:Fadil Vokrri Stadium"
+  }
+},
+{
+  "type": "way",
+  "id": 5884709,
+  "center": {
+    "lat": 42.6584165,
+    "lon": 21.1755872
+  },
+  "tags": {
+    "barrier": "fence",
+    "leisure": "park",
+    "name": "Varrezat e Dëshmorëve",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 49516466,
+  "center": {
+    "lat": 42.6474473,
+    "lon": 21.1574914
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Rrethi i Flamurit",
+    "leisure": "park",
+    "name": "Sheshi \"Idriz Seferi\""
+  }
+},
+{
+  "type": "way",
+  "id": 87454859,
+  "center": {
+    "lat": 42.6699420,
+    "lon": 21.1914140
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Hapësirë Shkollore",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 87456135,
+  "center": {
+    "lat": 42.6755807,
+    "lon": 21.1637073
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Asim Vokshi"
+  }
+},
+{
+  "type": "way",
+  "id": 87761136,
+  "center": {
+    "lat": 42.6494931,
+    "lon": 21.1403883
+  },
+  "tags": {
+    "amenity": "school",
+    "building": "yes",
+    "check_date": "2025-06-23"
+  }
+},
+{
+  "type": "way",
+  "id": 105216457,
+  "center": {
+    "lat": 42.6509520,
+    "lon": 21.1592711
+  },
+  "tags": {
+    "amenity": "school",
+    "building": "yes",
+    "name": "English School \"Britanica-ELT\""
+  }
+},
+{
+  "type": "way",
+  "id": 105216525,
+  "center": {
+    "lat": 42.6518803,
+    "lon": 21.1620141
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Fushë Sporti"
+  }
+},
+{
+  "type": "way",
+  "id": 105324603,
+  "center": {
+    "lat": 42.6482496,
+    "lon": 21.1590003
+  },
+  "tags": {
+    "amenity": "kindergarten",
+    "barrier": "fence",
+    "name": "Qerdhja për fëmijë \"Gezimi Yne\"",
+    "toilets:wheelchair": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 105324637,
+  "center": {
+    "lat": 42.6491766,
+    "lon": 21.1605565
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "contact:website": "http://www.shfhasanprishtina.com",
+    "fence_type": "bars",
+    "material": "metal",
+    "name": "Shkolla Fillore \"Hasan Prishtina\"",
+    "name:en": "Elementary School \"Hasan Prishtina\""
+  }
+},
+{
+  "type": "way",
+  "id": 105375223,
+  "center": {
+    "lat": 42.6594156,
+    "lon": 21.1667281
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "wall",
+    "min_age": "6",
+    "name": "Shkolla Fillore \"Naim Frashëri\"",
+    "name:en": "Elementary School \"Naim Frashëri\"",
+    "operator:type": "public",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 105487480,
+  "center": {
+    "lat": 42.6539776,
+    "lon": 21.1662794
+  },
+  "tags": {
+    "building": "yes",
+    "check_date": "2024-09-16",
+    "leisure": "sports_centre",
+    "name": "Salla \"1 Tetori\"",
+    "name:en": "Sports Hall \"1 Tetori\"",
+    "name:sq": "Salla Sportive \"1 Tetori\"",
+    "operator:type": "public",
+    "sport": "basketball;volleyball;futsal;handball"
+  }
+},
+{
+  "type": "way",
+  "id": 105505557,
+  "center": {
+    "lat": 42.6494971,
+    "lon": 21.1560514
+  },
+  "tags": {
+    "addr:postcode": "10000",
+    "amenity": "kindergarten",
+    "building": "apartments",
+    "building:levels": "1",
+    "name": "Lulevera",
+    "name:en": "Lulevera",
+    "name:sq": "Lulevera"
+  }
+},
+{
+  "type": "way",
+  "id": 105551609,
+  "center": {
+    "lat": 42.6481011,
+    "lon": 21.1568912
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Termokos Park"
+  }
+},
+{
+  "type": "way",
+  "id": 105686229,
+  "center": {
+    "lat": 42.6499429,
+    "lon": 21.1538517
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Ilaz Kodra",
+    "amenity": "school",
+    "building": "educational",
+    "grades": "1-9",
+    "name": "Shkolla Fillore e Mesme e Ulët \"Dardania\"",
+    "name:aln": "SHFMU Dardania Prishtinë",
+    "name:en": "\"Dardania\" Elementary and Middle School",
+    "website": "https://www.facebook.com/shfmu.dardania/"
+  }
+},
+{
+  "type": "way",
+  "id": 105765700,
+  "center": {
+    "lat": 42.6529461,
+    "lon": 21.1545320
+  },
+  "tags": {
+    "amenity": "school",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 105765731,
+  "center": {
+    "lat": 42.6524763,
+    "lon": 21.1514477
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Dardani Kurriz",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 105774819,
+  "center": {
+    "lat": 42.6530250,
+    "lon": 21.1545306
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "name": "Sh. F. Xhemajl Mustafa",
+    "name:en": "Elementary School Xhemajl Mustafa"
+  }
+},
+{
+  "type": "way",
+  "id": 106282075,
+  "center": {
+    "lat": 42.6453306,
+    "lon": 21.1580112
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Fusha e Futbollit \"Ramiz Sadiku\"",
+    "sport": "soccer",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 124953486,
+  "center": {
+    "lat": 42.6563118,
+    "lon": 21.1572121
+  },
+  "tags": {
+    "addr:postcode": "10000",
+    "addr:street": "Mbreti Zogu I",
+    "amenity": "hospital",
+    "building": "yes",
+    "building:levels": "4",
+    "healthcare": "hospital",
+    "name": "Medicus",
+    "name:en": "Rezonanca",
+    "name:sq": "Rezonanca",
+    "name:sr": "Rezonanca",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "phone": "+38338243801"
+  }
+},
+{
+  "type": "way",
+  "id": 125494622,
+  "center": {
+    "lat": 42.6610930,
+    "lon": 21.1567232
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Luan Haradinaj",
+    "alt_name": "Boro-Ramiz",
+    "building": "yes",
+    "layer": "1",
+    "leisure": "sports_centre",
+    "name": "Pallati i Rinisë dhe Sporteve",
+    "name:en": "Youth and Sports Center",
+    "name:mk": "СЦ Боро и Рамиз",
+    "name:sq": "Pallati i Rinisë dhe Sporteve",
+    "name:sr": "спортски центар",
+    "note": "2nd Floor",
+    "sport": "basketball;volleyball"
+  }
+},
+{
+  "type": "way",
+  "id": 125540908,
+  "center": {
+    "lat": 42.6641370,
+    "lon": 21.1614103
+  },
+  "tags": {
+    "addr:housenumber": "32",
+    "addr:postcode": "10000",
+    "addr:street": "Fehmi Agani",
+    "amenity": "clinic",
+    "building": "hospital",
+    "healthcare": "clinic",
+    "name": "Qendra Kryesore e Mjekësisë Familjare",
+    "name:en": "Main Family Health Center",
+    "opening_hours": "07:00-20:00",
+    "operator": "Komuna e Prishtinës",
+    "website": "http://www.qkmf-pr.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 136057319,
+  "center": {
+    "lat": 42.6513205,
+    "lon": 21.1695306
+  },
+  "tags": {
+    "amenity": "school",
+    "min_age": "6",
+    "name": "Shkolla Fillore \"Ismail Qemali\"",
+    "name:en": "Elementary School \"Ismail Qemali\"",
+    "opening_hours": "Mo-Su 08:00-05:30",
+    "operator": "Municipality of Pristina",
+    "operator:type": "public",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 136058308,
+  "center": {
+    "lat": 42.6525910,
+    "lon": 21.1672161
+  },
+  "tags": {
+    "amenity": "kindergarten",
+    "building": "yes",
+    "designation": "Cerdhja Ardhmëria",
+    "level": "0",
+    "name": "Instutucioni Parashkollor Ardhmëria",
+    "operator:type": "private",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 136060270,
+  "center": {
+    "lat": 42.6480983,
+    "lon": 21.1409358
+  },
+  "tags": {
+    "amenity": "school",
+    "building": "yes",
+    "check_date": "2025-06-23"
+  }
+},
+{
+  "type": "way",
+  "id": 136060271,
+  "center": {
+    "lat": 42.6475728,
+    "lon": 21.1407668
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Volleyball field",
+    "sport": "volleyball"
+  }
+},
+{
+  "type": "way",
+  "id": 136060272,
+  "center": {
+    "lat": 42.6469714,
+    "lon": 21.1414311
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Football field",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 136088262,
+  "center": {
+    "lat": 42.6451926,
+    "lon": 21.1621016
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Tahir Uka",
+    "amenity": "hospital",
+    "building": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Qendra Kombëtare e Transfuzionit të Gjakut"
+  }
+},
+{
+  "type": "way",
+  "id": 136332889,
+  "center": {
+    "lat": 42.6478794,
+    "lon": 21.1643945
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parku i Fakulteti Teknik"
+  }
+},
+{
+  "type": "way",
+  "id": 180825618,
+  "center": {
+    "lat": 42.6410973,
+    "lon": 21.1130631
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Fusha e Futbollit Herta",
+    "source": "knowledge",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 206457190,
+  "center": {
+    "lat": 42.6618283,
+    "lon": 21.1702810
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parku i Qytetit",
+    "name:sq": "Parku i Qytetit",
+    "name:sr": "Градски парк",
+    "wikidata": "Q108700690",
+    "wikimedia_commons": "Category:Pristina City Park"
+  }
+},
+{
+  "type": "way",
+  "id": 226551688,
+  "center": {
+    "lat": 42.6502965,
+    "lon": 21.1713978
+  },
+  "tags": {
+    "addr:postcode": "10000",
+    "addr:street": "Hyzri Talla",
+    "amenity": "clinic",
+    "building": "yes",
+    "building:levels": "4",
+    "healthcare": "clinic",
+    "name": "Qendra e Mjkesise Familjare (QKMF) IV - Kodra e Diellit"
+  }
+},
+{
+  "type": "way",
+  "id": 230364794,
+  "center": {
+    "lat": 42.6682464,
+    "lon": 21.1688081
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Gjimnazi Ahmet Gashi",
+    "wikidata": "Q15621359",
+    "wikimedia_commons": "Category:Gjimnazi Sami Frashëri, Pristina",
+    "wikipedia": "sq:Gjimnazi \"Sami Frashëri\" (Prishtinë)"
+  }
+},
+{
+  "type": "way",
+  "id": 244604462,
+  "center": {
+    "lat": 42.6782484,
+    "lon": 21.1677785
+  },
+  "tags": {
+    "addr:city": "Prishtina",
+    "addr:postcode": "10000",
+    "amenity": "school",
+    "building:levels": "2",
+    "name": "Shkolla Fillore Zenel Hajdini"
+  }
+},
+{
+  "type": "way",
+  "id": 252291184,
+  "center": {
+    "lat": 42.6516355,
+    "lon": 21.1700378
+  },
+  "tags": {
+    "access": "yes",
+    "leisure": "pitch",
+    "lit": "yes",
+    "name": "Ish-fusha e tenisit",
+    "sport": "soccer;multi",
+    "surface": "unpaved"
+  }
+},
+{
+  "type": "way",
+  "id": 255720464,
+  "center": {
+    "lat": 42.6648314,
+    "lon": 21.1782272
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Fusha e Futbollit",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 281464437,
+  "center": {
+    "lat": 42.6451215,
+    "lon": 21.1658740
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parku i Spitalit"
+  }
+},
+{
+  "type": "way",
+  "id": 281597843,
+  "center": {
+    "lat": 42.6440036,
+    "lon": 21.1615025
+  },
+  "tags": {
+    "addr:street": "Behar Begolli",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Qendra Klinike Universitare e Kosovës (QKUK)",
+    "name:de": "Universitätsklinikum der Republik Kosovo",
+    "name:en": "University Clinic of the Republic of Kosovo",
+    "name:sq": "Qendra Klinike Universitare e Kosovës (QKUK)",
+    "name:sr": "Universitetski Klinički Centar za Republika Kosovo (UKCK)",
+    "short_name": "QKUK",
+    "source": "survey",
+    "wikidata": "Q30254040",
+    "wikimedia_commons": "Category:University Clinical Center of Kosovo",
+    "wikipedia": "en:University Clinical Center of Kosovo"
+  }
+},
+{
+  "type": "way",
+  "id": 288032791,
+  "center": {
+    "lat": 42.6639613,
+    "lon": 21.1767534
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Basketball Court",
+    "sport": "basketball"
+  }
+},
+{
+  "type": "way",
+  "id": 331375785,
+  "center": {
+    "lat": 42.6684456,
+    "lon": 21.1508661
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parku Arbëria",
+    "name:en": "Arbëria Park"
+  }
+},
+{
+  "type": "way",
+  "id": 380979177,
+  "center": {
+    "lat": 42.6752425,
+    "lon": 21.1697827
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Ambulance"
+  }
+},
+{
+  "type": "way",
+  "id": 380979799,
+  "center": {
+    "lat": 42.6758057,
+    "lon": 21.1706377
+  },
+  "tags": {
+    "addr:street": "Gjerasim Qiriazi",
+    "amenity": "school",
+    "building:levels": "2",
+    "name": "Shkolla Fillore Nazim Gafurri"
+  }
+},
+{
+  "type": "way",
+  "id": 408713634,
+  "center": {
+    "lat": 42.6660388,
+    "lon": 21.1536102
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Eye Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 435213405,
+  "center": {
+    "lat": 42.6668776,
+    "lon": 21.1681096
+  },
+  "tags": {
+    "amenity": "school",
+    "grades": "10-12",
+    "name": "Gjimnazi Sami Frasheri",
+    "religion": "none",
+    "wikidata": "Q15621359",
+    "wikimedia_commons": "Category:Gjimnazi Sami Frashëri, Pristina",
+    "wikipedia": "en:Sami Frashëri High School"
+  }
+},
+{
+  "type": "way",
+  "id": 437974315,
+  "center": {
+    "lat": 42.6594183,
+    "lon": 21.1678520
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Mjeksia Familjare"
+  }
+},
+{
+  "type": "way",
+  "id": 441701915,
+  "center": {
+    "lat": 42.6441404,
+    "lon": 21.1765536
+  },
+  "tags": {
+    "amenity": "school",
+    "min_age": "6",
+    "name": "Shkolla Fillore \"Pavarësia\"",
+    "operator:type": "public",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 442394297,
+  "center": {
+    "lat": 42.6668371,
+    "lon": 21.1509041
+  },
+  "tags": {
+    "addr:housenumber": "1",
+    "addr:postcode": "10000",
+    "addr:street": "Toni Bleri",
+    "internet_access": "wlan",
+    "leisure": "pitch",
+    "name": "FC 2 Korriku",
+    "name:en": "FC 2 Korriku",
+    "name:sq": "FC 2 Korriku",
+    "name:sr": "FC 2 Korriku",
+    "opening_hours": "24/7",
+    "phone": "+38344153771",
+    "sport": "soccer",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 461671284,
+  "center": {
+    "lat": 42.6418394,
+    "lon": 21.1433751
+  },
+  "tags": {
+    "addr:city": "Prishtina",
+    "addr:postcode": "10000",
+    "addr:street": "Agim Çela",
+    "amenity": "clinic",
+    "building": "hospital",
+    "building:levels": "2",
+    "healthcare": "clinic",
+    "healthcare:speciality": "general",
+    "name": "Qendra e Mjekësisë Familjare nr. 7 (Emshir)",
+    "name:en": "Family Health Center no. 7",
+    "name:sq": "Qendra e Mjekësisë Familjare nr. 7 (Emshir)",
+    "opening_hours": "Mo-Fr 07:00-09:30,10:00-15:30,16:00-20:00; Sa 07:00-09:30,10:00-15:30,16:00-19:00; Su 07:00-09:30,10:00-13:00",
+    "operator": "Komuna e Prishtinës",
+    "operator:type": "public",
+    "payment:cash": "yes",
+    "phone": "+383 38 600 378;080038007",
+    "website": "http://www.qkmf-pr.org",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 464513994,
+  "center": {
+    "lat": 42.6649381,
+    "lon": 21.1828052
+  },
+  "tags": {
+    "alt": "Taukbashqe",
+    "leisure": "park",
+    "name": "Taukbahçe"
+  }
+},
+{
+  "type": "way",
+  "id": 482558224,
+  "center": {
+    "lat": 42.6619695,
+    "lon": 21.1772899
+  },
+  "tags": {
+    "amenity": "kindergarten",
+    "contact:website": "http://www.soskopshti.org/",
+    "name": "SOS Fshati i fëmijëve"
+  }
+},
+{
+  "type": "way",
+  "id": 482558344,
+  "center": {
+    "lat": 42.6542546,
+    "lon": 21.1917161
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 487915646,
+  "center": {
+    "lat": 42.6714601,
+    "lon": 21.1256750
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Qendra e Mjekesise Familjare-Shkabaj"
+  }
+},
+{
+  "type": "way",
+  "id": 488843721,
+  "center": {
+    "lat": 42.6408098,
+    "lon": 21.1427161
+  },
+  "tags": {
+    "addr:city": "Prishtina",
+    "addr:postcode": "10000",
+    "addr:street": "Agim Çela",
+    "amenity": "school",
+    "name": "Shkolla 7 Marsi"
+  }
+},
+{
+  "type": "way",
+  "id": 490604642,
+  "center": {
+    "lat": 42.6658712,
+    "lon": 21.1656584
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "leisure": "park",
+    "name": "Parku Arkeologjik i Kosovës",
+    "name:de": "Archäologischer Park des Kosovo",
+    "name:en": "Archaeological Park of Kosovo"
+  }
+},
+{
+  "type": "way",
+  "id": 494768062,
+  "center": {
+    "lat": 42.6640237,
+    "lon": 21.1647933
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parku i Pavarësisë",
+    "name:de": "Unabhängigkeitspark",
+    "name:en": "Independence Park",
+    "name:sq": "Parku i Pavarësisë",
+    "name:sr-Latn": "Nezavisnost Park"
+  }
+},
+{
+  "type": "way",
+  "id": 494853903,
+  "center": {
+    "lat": 42.6598394,
+    "lon": 21.1568681
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Ismail Qemali",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 495271278,
+  "center": {
+    "lat": 42.6603172,
+    "lon": 21.1588293
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parku \"Heroinat\"",
+    "name:de": "Heldinnen-Park"
+  }
+},
+{
+  "type": "way",
+  "id": 495688688,
+  "center": {
+    "lat": 42.6466183,
+    "lon": 21.1566340
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Sheshi \"Adem Demaçi\""
+  }
+},
+{
+  "type": "way",
+  "id": 499309944,
+  "center": {
+    "lat": 42.6532786,
+    "lon": 21.1647309
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Fusha e volejbollit",
+    "operator": "Qendra e studenteve",
+    "sport": "volleyball",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 499309945,
+  "center": {
+    "lat": 42.6520785,
+    "lon": 21.1646175
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Fusha e basketbollit",
+    "sport": "basketball",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 501166614,
+  "center": {
+    "lat": 42.6486066,
+    "lon": 21.1619611
+  },
+  "tags": {
+    "access": "yes",
+    "covered": "no",
+    "fee": "no",
+    "hoops": "2",
+    "leisure": "pitch",
+    "lit": "yes",
+    "name": "Fushë Sportive.",
+    "sport": "basketball"
+  }
+},
+{
+  "type": "way",
+  "id": 506201691,
+  "center": {
+    "lat": 42.6657133,
+    "lon": 21.1680325
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "amenity": "school",
+    "name": "Shkolla Fillore e Mesme e Ulët \"Elena Gjika\"",
+    "name:en": "Elementary and Middle School \"Elena Gjika\"",
+    "wikimedia_commons": "Category:Elena Gjika school, Pristina"
+  }
+},
+{
+  "type": "way",
+  "id": 506203102,
+  "center": {
+    "lat": 42.6710111,
+    "lon": 21.1638297
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "amenity": "school",
+    "name": "Shkolla Fillore \"Emin Duraku\""
+  }
+},
+{
+  "type": "way",
+  "id": 506205382,
+  "center": {
+    "lat": 42.6702073,
+    "lon": 21.1684900
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Shkolla Fillore \"Pjetër Bogdani\""
+  }
+},
+{
+  "type": "way",
+  "id": 513374154,
+  "center": {
+    "lat": 42.6539949,
+    "lon": 21.1670238
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parku Rekreativo Sportiv 1 Tetori"
+  }
+},
+{
+  "type": "way",
+  "id": 543061734,
+  "center": {
+    "lat": 42.6634965,
+    "lon": 21.1646314
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parku i Pavarësisë",
+    "name:de": "Unabhängigkeitspark",
+    "name:en": "Independence Park",
+    "name:sq": "Parku i Pavarësisë",
+    "name:sr-Latn": "Nezavisnost Park"
+  }
+},
+{
+  "type": "way",
+  "id": 570196399,
+  "center": {
+    "lat": 42.6615203,
+    "lon": 21.1875408
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Qendra Sportive Prishtina"
+  }
+},
+{
+  "type": "way",
+  "id": 598372244,
+  "center": {
+    "lat": 42.6732625,
+    "lon": 21.1495235
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Stadiumi ARENA"
+  }
+},
+{
+  "type": "way",
+  "id": 627639634,
+  "center": {
+    "lat": 42.6753717,
+    "lon": 21.1698578
+  },
+  "tags": {
+    "addr:city": "Prishtine",
+    "addr:street": "Gjerasim Qiriazi",
+    "amenity": "clinic",
+    "building": "hospital",
+    "healthcare": "clinic",
+    "name": "QMF IV Rr.Xhemajl"
+  }
+},
+{
+  "type": "way",
+  "id": 630632259,
+  "center": {
+    "lat": 42.6474716,
+    "lon": 21.1443734
+  },
+  "tags": {
+    "amenity": "school",
+    "check_date": "2025-06-23",
+    "grades": "9-12",
+    "name": "Gjimnazi i Specializuar Matematikor",
+    "operator": "DKA",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 630632262,
+  "center": {
+    "lat": 42.6484080,
+    "lon": 21.1396936
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 633880214,
+  "center": {
+    "lat": 42.6618510,
+    "lon": 21.1276882
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 650692702,
+  "center": {
+    "lat": 42.6737986,
+    "lon": 21.1687048
+  },
+  "tags": {
+    "addr:housenumber": "29",
+    "addr:street": "Mustafë Veselaj",
+    "amenity": "school",
+    "name": "Medreseja \"Alaudini\"",
+    "wikimedia_commons": "Category:Alauddin Madrasa"
+  }
+},
+{
+  "type": "way",
+  "id": 673317569,
+  "center": {
+    "lat": 42.6636003,
+    "lon": 21.1770963
+  },
+  "tags": {
+    "addr:city": "Prishtina",
+    "addr:postcode": "10000",
+    "addr:street": "1 Tetori",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "healthcare:speciality": "general",
+    "name": "Qendra e Mjeksise Familjare X",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "operator": "QKMF"
+  }
+},
+{
+  "type": "way",
+  "id": 676109884,
+  "center": {
+    "lat": 42.6730580,
+    "lon": 21.1553371
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parku në Arbëri"
+  }
+},
+{
+  "type": "way",
+  "id": 678418058,
+  "center": {
+    "lat": 42.6682877,
+    "lon": 21.1702752
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Qendra e Mjeksisë Familjare (QMF) - 3"
+  }
+},
+{
+  "type": "way",
+  "id": 688101930,
+  "center": {
+    "lat": 42.6664728,
+    "lon": 21.1596015
+  },
+  "tags": {
+    "addr:street": "Josip Rela",
+    "amenity": "school",
+    "check_date": "2026-07-08",
+    "name": "Shkolla Fillore e Mesme e Ulët Meto Bajraktari",
+    "name:en": "Elementary School Meto Bajraktari"
+  }
+},
+{
+  "type": "way",
+  "id": 706945764,
+  "center": {
+    "lat": 42.6545223,
+    "lon": 21.1471834
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Xhevdet Doda",
+    "amenity": "school",
+    "grades": "10-12",
+    "min_age": "15",
+    "name": "Shkolla e Mesme \"Xhevdet Doda\"",
+    "operator:type": "public",
+    "wheelchair": "yes",
+    "wikidata": "Q13039398",
+    "wikipedia": "sq:Gjimnazi \"Xhevdet Doda\", Prishtinë"
+  }
+},
+{
+  "type": "way",
+  "id": 784292771,
+  "center": {
+    "lat": 42.6714839,
+    "lon": 21.1606575
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Sami Plakolli",
+    "alt_name": "Shkolla Parafillore dhe Fillore \"Qamil Batalli\"",
+    "amenity": "school",
+    "name": "Shkolla Model \"Qamil Batalli\""
+  }
+},
+{
+  "type": "way",
+  "id": 785387130,
+  "center": {
+    "lat": 42.6455249,
+    "lon": 21.1944310
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "healthcare:speciality": "general",
+    "name": "QMF-Mat Matiqan"
+  }
+},
+{
+  "type": "way",
+  "id": 785536836,
+  "center": {
+    "lat": 42.6790337,
+    "lon": 21.1789586
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:street": "Ibrahim Jakova",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "healthcare:speciality": "general",
+    "name": "QMF-IX-Vneshta 9"
+  }
+},
+{
+  "type": "way",
+  "id": 785544367,
+  "center": {
+    "lat": 42.6151149,
+    "lon": 21.1798605
+  },
+  "tags": {
+    "addr:city": "Prishtina",
+    "addr:postcode": "10000",
+    "addr:street": "Brigada 153",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "healthcare:speciality": "doctor",
+    "name": "QMF Hajvalia"
+  }
+},
+{
+  "type": "way",
+  "id": 785547129,
+  "center": {
+    "lat": 42.6862933,
+    "lon": 21.1584722
+  },
+  "tags": {
+    "addr:city": "Prishtine",
+    "addr:street": "Fahri Fazliu",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "healthcare:speciality": "dialysis",
+    "name": "QMF II, Kodra e Trimave"
+  }
+},
+{
+  "type": "way",
+  "id": 785549342,
+  "center": {
+    "lat": 42.6706065,
+    "lon": 21.1302189
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:street": "Kalosh Dani",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "healthcare:speciality": "general",
+    "name": "AMF Shkabaj"
+  }
+},
+{
+  "type": "way",
+  "id": 785563339,
+  "center": {
+    "lat": 42.6429720,
+    "lon": 21.1776277
+  },
+  "tags": {
+    "addr:city": "Prishtina",
+    "addr:postcode": "10000",
+    "addr:street": "Nezir Mujaj",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "healthcare:speciality": "general",
+    "name": "QMF Mati 1"
+  }
+},
+{
+  "type": "way",
+  "id": 802008611,
+  "center": {
+    "lat": 42.6722431,
+    "lon": 21.1349877
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Stadiumi ARENA 2",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 802008951,
+  "center": {
+    "lat": 42.6663246,
+    "lon": 21.1402371
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Fusha Prince",
+    "sport": "multi"
+  }
+},
+{
+  "type": "way",
+  "id": 802693742,
+  "center": {
+    "lat": 42.6526822,
+    "lon": 21.1672910
+  },
+  "tags": {
+    "amenity": "kindergarten",
+    "level": "0",
+    "name": "Institucioni Parashkollor \"Ardhmëria\"",
+    "operator:type": "private",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 802702812,
+  "center": {
+    "lat": 42.6574830,
+    "lon": 21.1589022
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "SHFMU \"Faik Konica\""
+  }
+},
+{
+  "type": "way",
+  "id": 802702813,
+  "center": {
+    "lat": 42.6654223,
+    "lon": 21.1759865
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Shkolla Fillore \"Gjergj Fishta\""
+  }
+},
+{
+  "type": "way",
+  "id": 803379250,
+  "center": {
+    "lat": 42.6771030,
+    "lon": 21.1800956
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 807192806,
+  "center": {
+    "lat": 42.6586379,
+    "lon": 21.1798589
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "SH.F.M.U \"Iliria\"",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 807489780,
+  "center": {
+    "lat": 42.6460541,
+    "lon": 21.1962225
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "SHFMU \"Mitrush Kuteli\""
+  }
+},
+{
+  "type": "way",
+  "id": 807860470,
+  "center": {
+    "lat": 42.6465757,
+    "lon": 21.1580751
+  },
+  "tags": {
+    "amenity": "school",
+    "min_age": "15",
+    "name": "Shkolla e Mesme \"Ali Sokoli\"",
+    "operator:type": "public",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 808018183,
+  "center": {
+    "lat": 42.6675142,
+    "lon": 21.1674293
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Qendra e Mjekësisë Familjare"
+  }
+},
+{
+  "type": "way",
+  "id": 810548761,
+  "center": {
+    "lat": 42.6870570,
+    "lon": 21.1564439
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Shkolla Fillore \"Hilmi Rakovica\""
+  }
+},
+{
+  "type": "way",
+  "id": 832541178,
+  "center": {
+    "lat": 42.6479381,
+    "lon": 21.1474262
+  },
+  "tags": {
+    "amenity": "kindergarten",
+    "level": "1",
+    "name": "Cicërimat",
+    "operator:type": "public",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 835063935,
+  "center": {
+    "lat": 42.6482278,
+    "lon": 21.1848080
+  },
+  "tags": {
+    "amenity": "school",
+    "building": "yes",
+    "name": "P2 - Shkolla Fillore- Kodrina (ne ndertim)",
+    "website": "https://twitter.com/IFC_ECA/status/1658701377500061696"
+  }
+},
+{
+  "type": "way",
+  "id": 835063954,
+  "center": {
+    "lat": 42.6484031,
+    "lon": 21.1844491
+  },
+  "tags": {
+    "amenity": "school",
+    "building": "yes",
+    "name": "P2 - Shkolla Fillore- Kodrina (ne ndertim)",
+    "website": "https://twitter.com/IFC_ECA/status/1658701377500061696"
+  }
+},
+{
+  "type": "way",
+  "id": 893958832,
+  "center": {
+    "lat": 42.6519723,
+    "lon": 21.1746043
+  },
+  "tags": {
+    "access": "yes",
+    "addr:city": "Prishtina",
+    "addr:postcode": "10000",
+    "addr:street": "Rruga B",
+    "dog": "yes",
+    "leisure": "park",
+    "name": "Park Rruga B",
+    "opening_hours": "24/7",
+    "operator": "Municipality of Prishtina",
+    "operator:type": "government",
+    "smoking": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 964969655,
+  "center": {
+    "lat": 42.6290801,
+    "lon": 21.1642576
+  },
+  "tags": {
+    "amenity": "clinic",
+    "baby_feeding": "yes",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Qendra e Mjekësisë Familjare Veternik",
+    "operator": "QKMF Prishtinë"
+  }
+},
+{
+  "type": "way",
+  "id": 973192294,
+  "center": {
+    "lat": 42.6515655,
+    "lon": 21.1794907
+  },
+  "tags": {
+    "addr:city": "Prishtina",
+    "addr:postcode": "10000",
+    "addr:street": "Ndue Përlleshi",
+    "leisure": "park",
+    "name": "Parku Banesat e Albvizionit",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 1071371955,
+  "center": {
+    "lat": 42.6457664,
+    "lon": 21.1702266
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Muharrem Fejza",
+    "leisure": "park",
+    "name": "Muharrem Fejza Park"
+  }
+},
+{
+  "type": "way",
+  "id": 1089033322,
+  "center": {
+    "lat": 42.6443739,
+    "lon": 21.2002471
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Prishtina High School",
+    "name:en": "Prishtina High School",
+    "wikidata": "Q16967755",
+    "wikipedia": "en:Prishtina High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1091238648,
+  "center": {
+    "lat": 42.6198348,
+    "lon": 21.1907776
+  },
+  "tags": {
+    "amenity": "hospital",
+    "barrier": "wall"
+  }
+},
+{
+  "type": "way",
+  "id": 1091240634,
+  "center": {
+    "lat": 42.6233425,
+    "lon": 21.1892702
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Shkolla Fillore \"Shkëdija\""
+  }
+},
+{
+  "type": "way",
+  "id": 1094571223,
+  "center": {
+    "lat": 42.6516485,
+    "lon": 21.1696012
+  },
+  "tags": {
+    "access": "yes",
+    "leisure": "pitch",
+    "lit": "yes",
+    "name": "Fusha e futbollit të shkollës",
+    "sport": "soccer;multi",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1097589928,
+  "center": {
+    "lat": 42.6578592,
+    "lon": 21.1627754
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Park memorial \"të pagjeturit\"",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 1105152803,
+  "center": {
+    "lat": 42.6469891,
+    "lon": 21.1642924
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parku Linear"
+  }
+},
+{
+  "type": "way",
+  "id": 1115239774,
+  "center": {
+    "lat": 42.6462118,
+    "lon": 21.1693881
+  },
+  "tags": {
+    "access": "yes",
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Rruga B",
+    "dog": "yes",
+    "leisure": "park",
+    "name": "Park Mharrem Fejza",
+    "opening_hours": "24/7",
+    "operator": "Municipality of Prishtina",
+    "operator:type": "government",
+    "smoking": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1116645470,
+  "center": {
+    "lat": 42.6613337,
+    "lon": 21.1523593
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parku Shinzo Abe",
+    "operator": "Komuna e Prishtinës"
+  }
+},
+{
+  "type": "way",
+  "id": 1125031878,
+  "center": {
+    "lat": 42.6563513,
+    "lon": 21.1579761
+  },
+  "tags": {
+    "amenity": "kindergarten",
+    "check_date": "2025-03-13",
+    "name": "Xixëllonjat",
+    "operator:type": "public",
+    "preschool": "yes",
+    "source": "local knowledge"
+  }
+},
+{
+  "type": "way",
+  "id": 1125034238,
+  "center": {
+    "lat": 42.6543322,
+    "lon": 21.1804994
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parku Mati 1"
+  }
+},
+{
+  "type": "way",
+  "id": 1125646047,
+  "center": {
+    "lat": 42.6559714,
+    "lon": 21.1450120
+  },
+  "tags": {
+    "amenity": "kindergarten"
+  }
+},
+{
+  "type": "way",
+  "id": 1166126695,
+  "center": {
+    "lat": 42.6498456,
+    "lon": 21.1391695
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Shkolla Profesionale e Turizmit dhe Hotelerisë \"7 Shtatori\"",
+    "operator:type": "public",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1168539116,
+  "center": {
+    "lat": 42.6198839,
+    "lon": 21.1650583
+  },
+  "tags": {
+    "building": "yes",
+    "fee": "yes",
+    "leisure": "sports_centre",
+    "name": "STEP Sport Center",
+    "opening_hours": "Mo-Sa 07:00-23:00; Su 07:00-17:00",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 1263353480,
+  "center": {
+    "lat": 42.6249571,
+    "lon": 21.2070402
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "STEP Sport Center"
+  }
+},
+{
+  "type": "way",
+  "id": 1296948104,
+  "center": {
+    "lat": 42.6602721,
+    "lon": 21.1576936
+  },
+  "tags": {
+    "addr:city": "Prishtina",
+    "addr:postcode": "10000",
+    "addr:street": "Luan Haradinaj",
+    "leisure": "park",
+    "name": "Parku i Ri"
+  }
+},
+{
+  "type": "way",
+  "id": 1308137953,
+  "center": {
+    "lat": 42.6583824,
+    "lon": 21.1254711
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Xhavit Spahiu",
+    "amenity": "clinic",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/poliklinikanatal",
+    "healthcare": "clinic",
+    "layer": "-1",
+    "mobile": "+38348370370",
+    "name": "Poliklinika NATAL",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "operator": "Poliklinika NATAL",
+    "operator:type": "business"
+  }
+},
+{
+  "type": "way",
+  "id": 1354713848,
+  "center": {
+    "lat": 42.6544258,
+    "lon": 21.1662659
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Eqrem Çabej",
+    "leisure": "park",
+    "name": "Prapa \"1 Tetorit\"",
+    "opening_hours": "24/7",
+    "operator": "Komuna e Prishtinës",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 1366068374,
+  "center": {
+    "lat": 42.6551597,
+    "lon": 21.1502044
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Shkolla e Mesme \"Shtjefën Gjeçovi\""
+  }
+},
+{
+  "type": "way",
+  "id": 1378155163,
+  "center": {
+    "lat": 42.6509000,
+    "lon": 21.1683696
+  },
+  "tags": {
+    "addr:city": "Prishtina",
+    "addr:postcode": "10000",
+    "addr:street": "Arianit Berisha",
+    "leisure": "park",
+    "name": "Parku \"Bregu i Diellit\"",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 1420620785,
+  "center": {
+    "lat": 42.6498908,
+    "lon": 21.1541543
+  },
+  "tags": {
+    "amenity": "school",
+    "min_age": "6",
+    "name": "SHFMU \"Dardania\"",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1420620786,
+  "center": {
+    "lat": 42.6514947,
+    "lon": 21.1696698
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Enver Maloku",
+    "amenity": "school",
+    "education": "school",
+    "email": "info@shfmu-iq.edu/admin@shfmu-iq.edu",
+    "grades": "1-9",
+    "internet_access": "wlan",
+    "internet_access:ssid": "Ismail Qemali EXT/Ismail Qemali",
+    "min_age": "6",
+    "mobile": "+383 38 552 788",
+    "name": "Shkolla Fillore e Mesme e Ulët \"Ismail Qemali\"",
+    "opening_hours": "Mo-Fr 07:30-17:30, Sa 08:00-12:00",
+    "start_date": "1981",
+    "website": "https://www.facebook.com/p/SHFMU-Ismail-Qemali-Prishtin%C3%AB-100057364273092/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1442830612,
+  "center": {
+    "lat": 42.6171887,
+    "lon": 21.1466851
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "OSNŠ. \"Miladin Mitic\"",
+    "name:sq": "SH.F.M.U. \"Miladin Mitic\"",
+    "name:sr-Latn": "OSNŠ. \"Miladin Mitic\""
+  }
+},
+{
+  "type": "way",
+  "id": 1454872299,
+  "center": {
+    "lat": 42.6399311,
+    "lon": 21.1099410
+  },
+  "tags": {
+    "addr:city": "Fushë Kosovë",
+    "amenity": "school",
+    "education": "school",
+    "name": "The British School of Kosova"
+  }
+},
+{
+  "type": "relation",
+  "id": 8890302,
+  "center": {
+    "lat": 42.6513205,
+    "lon": 21.1695306
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Enver Maloku",
+    "amenity": "school",
+    "building": "educational",
+    "building:colour": "Red and White",
+    "building:levels": "3",
+    "building:levels:underground": "1",
+    "email": "info@shfmu-iq.edu",
+    "grades": "1-9",
+    "internet_access": "wlan",
+    "internet_access:ssid": "Ismail Qemali EXT/Ismail Qemali",
+    "mobile": "+383 38 552 788",
+    "name": "Shkolla Fillore e Mesme e Ulët \"Ismail Qemali\"",
+    "opening_hours": "Mo-Fr 07:30-17:30, Sa 08:00-12:00",
+    "roof:colour": "#566358",
+    "smoking": "isolated",
+    "type": "multipolygon",
+    "website": "https://www.facebook.com/p/SHFMU-Ismail-Qemali-Prishtin%C3%AB-100057364273092/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 14509791,
+  "center": {
+    "lat": 42.6788870,
+    "lon": 21.1734982
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Gjimnazi i Filologjisë",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 14509792,
+  "center": {
+    "lat": 42.6777292,
+    "lon": 21.1734663
+  },
+  "tags": {
+    "amenity": "school",
+    "contact:website": "https://greenschoolprishtine.weebly.com/",
+    "name": "Shkolla e Gjelbër",
+    "name:en": "Green School",
+    "start_date": "2011",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 18991391,
+  "center": {
+    "lat": 42.6497928,
+    "lon": 21.1811126
+  },
+  "tags": {
+    "addr:city": "Prishtinë",
+    "addr:postcode": "10000",
+    "addr:street": "Stokholmi",
+    "dog": "yes",
+    "leisure": "park",
+    "name": "Parku i Tregtisë",
+    "opening_hours": "24/7",
+    "operator": "Tregtia",
+    "operator:type": "public",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 19016902,
+  "center": {
+    "lat": 42.6467552,
+    "lon": 21.1661921
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parku i Fakulteti Teknik",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}
