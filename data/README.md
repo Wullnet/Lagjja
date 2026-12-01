@@ -17,3 +17,10 @@ Licenca ODbL: © OpenStreetMap contributors. Kodra e Diellit: pozicion i përaf�
 
 # data/ask_popullsia_prishtine.json
 Popullsia e vendbanimit Prishtinë (ASK): 2011 = 198,897; 2024 = 227,466 (58,710 familje). ASK nuk publikon popullsi sipas lagjeve.
+
+# data/hoods.json
+24 lagje me emrin, koordinatat OSM dhe regex-in për njohjen në titujt e tenderëve/projekteve. Burim i përbashkët për
+`tools/build_map.py`, `tools/build_projects.py`, `tools/extract_capital.py` dhe backend-in.
+
+# www/data/roads.json
+Rrugët e Prishtinës nga OSM (ODbL), të thjeshtuara me `tools/build_roads.py`, për hartën reale të lagjes.

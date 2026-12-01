@@ -106,7 +106,7 @@
   "buxheti": 200000,
   "paguar_2026": 0,
   "realizimi_financiar": 0.0,
-  "lagjja": null,
+  "lagjja": "kodratrimave",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor korrik–shtator 2026"
  },
  {
@@ -226,7 +226,7 @@
   "buxheti": 837892.1,
   "paguar_2026": 804495.17,
   "realizimi_financiar": 0.9601,
-  "lagjja": "arberia",
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor korrik–shtator 2026"
  },
  {
@@ -286,7 +286,7 @@
   "buxheti": 200000,
   "paguar_2026": 0,
   "realizimi_financiar": 0.0,
-  "lagjja": null,
+  "lagjja": "taslixhe",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor korrik–shtator 2026"
  },
  {
@@ -326,7 +326,7 @@
   "buxheti": 250000,
   "paguar_2026": 144276.82,
   "realizimi_financiar": 0.5771,
-  "lagjja": "velania",
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor korrik–shtator 2026"
  },
  {
@@ -336,7 +336,7 @@
   "buxheti": 250000,
   "paguar_2026": 212474.18,
   "realizimi_financiar": 0.8499,
-  "lagjja": "arberia",
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor korrik–shtator 2026"
  },
  {
@@ -346,7 +346,7 @@
   "buxheti": 250000,
   "paguar_2026": 250000,
   "realizimi_financiar": 1.0,
-  "lagjja": "kalabria",
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor korrik–shtator 2026"
  },
  {
@@ -366,7 +366,7 @@
   "buxheti": 600000,
   "paguar_2026": 340112.28,
   "realizimi_financiar": 0.5669,
-  "lagjja": null,
+  "lagjja": "kodratrimave",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor korrik–shtator 2026"
  },
  {
@@ -446,7 +446,7 @@
   "buxheti": 398506,
   "paguar_2026": 200000,
   "realizimi_financiar": 0.5019,
-  "lagjja": null,
+  "lagjja": "vreshta",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor korrik–shtator 2026"
  },
  {
@@ -586,7 +586,7 @@
   "buxheti": 123297.18,
   "paguar_2026": 121224.12,
   "realizimi_financiar": 0.9832,
-  "lagjja": "arberia",
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor korrik–shtator 2026"
  },
  {
@@ -616,7 +616,7 @@
   "buxheti": 500000,
   "paguar_2026": 0,
   "realizimi_financiar": 0.0,
-  "lagjja": null,
+  "lagjja": "aktash",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor korrik–shtator 2026"
  },
  {
@@ -656,7 +656,7 @@
   "buxheti": 500000,
   "paguar_2026": 0,
   "realizimi_financiar": 0.0,
-  "lagjja": null,
+  "lagjja": "prishtinaere",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor korrik–shtator 2026"
  },
  {
@@ -936,7 +936,7 @@
   "buxheti": 518000,
   "paguar_2026": 0,
   "realizimi_financiar": 0.0,
-  "lagjja": null,
+  "lagjja": "kodratrimave",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor korrik–shtator 2026"
  },
  {
@@ -1016,7 +1016,7 @@
   "buxheti": 100000,
   "paguar_2026": 0,
   "realizimi_financiar": 0.0,
-  "lagjja": null,
+  "lagjja": "kodratrimave",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor korrik–shtator 2026"
  },
  {

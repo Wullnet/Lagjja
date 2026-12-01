@@ -1,7 +1,7 @@
 """Ndërton PROJECTS në www/index.html nga data/krpp_prishtina.json (vetëm projekte me lagje të përmendur qartë në titull)."""
 import json,re,unicodedata
 n=lambda s:unicodedata.normalize('NFKD',s.lower()).encode('ascii','ignore').decode()
-H={'dardania':r'dardani','ulpiana':r'ulpian','pejton':r'pejton','arberia':r'arberi|bill clinton','kalabria':r'kalabri|sofali','tophane':r'tophan','mati1':r'\bmati\s*1\b','velania':r'velani','lakrishte':r'lakrisht','kodra':r'kodra e diell','bregu':r'bregu i diell'}
+H={k:v['regex'] for k,v in json.load(open('data/hoods.json',encoding='utf-8')).items() if v['regex']}
 C=[('arsim',r'shkoll|cerdh|gjimnaz'),('shendet',r'shendet|ambulanc|qmf|spital'),('uje',r'kanaliz|uje|gyp'),('ndricim',r'ndri[cç]im'),('sport',r'sport|palestr|tribun|fush'),('gjelber',r'park|gjelb|lojra|lojer'),('rruge',r'.')]
 def cat(t):
     for k,p in C:
@@ -21,6 +21,15 @@ for x in r:
     seen.add((p['t'],p['y']));out.append(p)
 js='const PROJECTS='+json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('},{','},\n{')+';'
 s=open('www/index.html',encoding='utf-8').read()
-s=re.sub(r'const PROJECTS=\[.*?\n ?\];',lambda m:js,s,count=1,flags=re.S)
-open('www/index.html','w',encoding='utf-8').write(s);print(len(out),'projekte reale')
+s=re.sub(r'const PROJECTS=\[.*?\];\n',lambda m:js+'\n',s,count=1,flags=re.S)
+city=[];seen2=set()
+for x in r:
+    if x['kategoria']!='works' and not x['infrastrukture']:continue
+    if any(re.search(p,n(x['titulli'])) for p in H.values()):continue
+    v=x['vlera_tenderit'] or x['vlera_dhenies'] or 0;t=re.sub(r'\s+',' ',x['titulli']).strip(' "“”')[:100]
+    if not v or (t,x['data'][:4]) in seen2:continue
+    seen2.add((t,x['data'][:4]));city.append({'t':t,'y':int(x['data'][:4]),'v':round(v),'k':1 if x['vlera_dhenies'] else 0})
+city.sort(key=lambda c:-c['v'])
+s=re.sub(r'const CITY=\[.*?\];',lambda m:'const CITY='+json.dumps(city,ensure_ascii=False,separators=(',',':'))+';',s,count=1,flags=re.S)
+open('www/index.html','w',encoding='utf-8').write(s);print(len(out),'projekte reale |',len(city),'në nivel qyteti')
 import collections;print(collections.Counter(p['h'] for p in out))

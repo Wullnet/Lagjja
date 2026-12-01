@@ -7,7 +7,7 @@ from pydantic import BaseModel,Field
 ROOT=Path(__file__).resolve().parent.parent
 DB=os.environ.get('LAGJJA_DB',str(ROOT/'backend'/'lagjja.db'))
 ADMIN=os.environ.get('LAGJJA_ADMIN_TOKEN')  # pa token, shkrimi i ndërprerjeve është i çaktivizuar
-HOODS={'dardania':r'dardani','ulpiana':r'ulpian','pejton':r'pejton','arberia':r'arberi|bill clinton','kalabria':r'kalabri|sofali','tophane':r'tophan','mati1':r'\bmati\s*1\b','velania':r'velani','lakrishte':r'lakrisht','kodra':r'kodra e diell','bregu':r'bregu i diell'}
+HOODS={k:v['regex'] for k,v in json.load(open(Path(__file__).resolve().parent.parent/'data'/'hoods.json',encoding='utf-8')).items() if v['regex']}
 ASCII=lambda s:unicodedata.normalize('NFKD',s.lower()).encode('ascii','ignore').decode()
 def db():
     c=sqlite3.connect(DB);c.row_factory=sqlite3.Row;return c

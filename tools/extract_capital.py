@@ -2,7 +2,7 @@
 Burimi: prishtina.rks-gov.net/raportet-financiare. Shënim: 'progresi' këtu është realizim FINANCIAR (shpenzuar/buxhet), jo fizik."""
 import openpyxl,json,re,sys,unicodedata
 n=lambda s:unicodedata.normalize('NFKD',s.lower()).encode('ascii','ignore').decode()
-H={'dardania':r'dardani','ulpiana':r'ulpian','pejton':r'pejton','arberia':r'arberi|dragodan','kalabria':r'kalabri|sofali','tophane':r'tophan','mati1':r'\bmati\b','velania':r'velani','lakrishte':r'lakrisht','kodra':r'kodra e diell','bregu':r'bregu i diell'}
+H={k:v['regex'] for k,v in json.load(open('data/hoods.json',encoding='utf-8')).items() if v['regex']}
 def num(v):return v if isinstance(v,(int,float)) else None
 def run(f,out):
     ws=openpyxl.load_workbook(f,read_only=True,data_only=True)['Shpenzimet kapitale'];res=[];cur=None;dr=''
