@@ -90,3 +90,9 @@ Sipas Doracakut të KRPP për menaxhimin e kontratave (2024, data/doracaku_menax
 realizuar plotësisht vetëm me Certifikatën e Pranimit Përfundimtar (lëshohet brenda 30 ditëve pas skadimit të periudhës së garancisë);
 kjo certifikatë nuk publikohet në e-Prokurim. Kontratat e nënshkruara publikohen me njoftimin B52. Dëmet e likuiduara: maks. 10%.
 Kontratat pa konfirmim pagese shfaqen "Pa konfirmim"; tenderët pa vendim mbi 12 muaj, gjithashtu.
+
+# data/buxheti_2027.xlsx, data/plan_2027.json
+Propozim-buxheti i Komunës për 2027 (shtator 2026, prishtina.rks-gov.net). `tools/extract_budget_2027.py` nxjerr 133 projekte
+kapitale (€56.6 mln); 25 përmendin lagje (projektet për disa lagje shfaqen te secila; projektet në fshatra mbeten në nivel qyteti).
+# data/degjime/
+Listat e debateve publike 2024–2026 (Prishtina Online) dhe datat e diskutimeve për buxhetin 2027 (20–24.07.2026).

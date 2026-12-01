@@ -103,7 +103,7 @@
  },
  "bregu": {
   "name": "Bregu i Diellit",
-  "regex": "bregu i diell|bregut te diell",
+  "regex": "bregu i diell|bregut te diell|breg\\w* e diell",
   "zonat": [
    19
   ],
