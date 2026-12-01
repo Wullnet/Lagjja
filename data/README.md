@@ -41,3 +41,9 @@ Totalet zyrtare të pagesave kapitale 2020–2025, nga raportet financiare buxhe
 prishtinaonline.com) dhe raporti TM-4 2021. Çdo raport përsërit 3 vitet e mëparshme me të njëjtat shifra.
 Listat e projekteve (`tools/extract_capital_annual.py`): 2023, 2024 dhe 2025 përputhen me totalin zyrtar (kur buxheti mungon në
 nxjerrje, rikthehet me formulën e raportit: Buxheti = Shpenzimet + Mbetja). Për 2020–2022 tabelat e PDF-ve nuk mund të pajtohen me totalet, ndaj ruhen vetëm totalet.
+
+# data/b52_kontratat.json
+Për projektet në aplikacion: data e nënshkrimit të kontratës dhe kohëzgjatja, nga njoftimet publike B52 në e-Prokurim
+(`tools/fetch_b52.py`, 1 kërkesë/sek). Afati i planifikuar = nënshkrimi + kohëzgjatja. Afati i garancionit nuk publikohet.
+`tools/link_payments.py` lidh tenderët me pagesat e raporteve financiare (titull i ngjashëm, i njëjti lloj projekti, deri 2 vjet pas afatit).
+"Përfunduar" = pagesë ≥98% e buxhetit në raportin e fundit; nuk do të thotë domosdoshmërisht përfundim fizik.
