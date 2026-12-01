@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-title" content="Lagjja">
 <meta name="format-detection" content="telephone=no">
 <meta name="description" content="Lagjja: investimet publike, harta, raportimet dhe komuniteti i lagjes tënde në Prishtinë.">
-<title>Lagjja v1.034 · Prishtina</title>
+<title>Lagjja v1.052 · Prishtina</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%232448D8'/%3E%3Cg stroke-linejoin='round' stroke-width='3'%3E%3Cpath d='M14 17 33 12 35 30 16 36Z' fill='%23fff' stroke='%23fff'/%3E%3Cpath d='M39 13 52 21 50 36 40 31Z' fill='%23A6B6F2' stroke='%23A6B6F2'/%3E%3Cpath d='M19 41 37 35 50 41 45 52 22 52Z' fill='%23F2B33D' stroke='%23F2B33D'/%3E%3C/g%3E%3C/svg%3E">
 <style>
 /* ============ Tokens ============ */
@@ -472,6 +472,160 @@ body.reporting .fab .ic{transform:rotate(45deg)}
 .p-hero p{position:relative;color:var(--ink-2)}
 .p-hero .mosaic{position:absolute;right:-60px;top:-50px;width:240px}
 .p-hero .mosaic .cell{fill:var(--c);fill-opacity:.16;stroke:var(--cs);stroke-width:16}
+.vote{margin:0 16px;padding:14px 16px;display:grid;gap:12px}
+.vote h3{margin:0;font-size:15px}.vote small{color:var(--ink-3);font-size:12px;line-height:1.45}
+.vrow{display:flex;gap:8px;flex-wrap:wrap}
+.vbtn{flex:1 1 0;min-width:0;display:inline-flex;justify-content:center;align-items:center;gap:6px;font:600 14px var(--font);padding:11px 12px;border-radius:999px;border:0;background:var(--surface-2);color:var(--ink);cursor:pointer;transition:background .2s,color .2s,transform .25s var(--spring)}
+.vbtn:active{transform:scale(.95)}.vbtn.on{background:var(--c,var(--blue));color:#fff}
+.vbtn.sm{flex:1 1 30%;font-size:13px;padding:10px 8px}
+.ptest{display:grid;gap:10px}.ptest .cmp{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ptest figure{margin:0;display:grid;gap:4px}.ptest img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;background:var(--surface-2)}
+.ptest figcaption{font-size:12px;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.ptest label{justify-self:start}
+.plist:empty::before{content:"Asnjë projekt me emrin e lagjes për këtë zgjedhje.";display:block;padding:18px 4px;color:var(--ink-3);font-size:14px}
+.sos{margin:12px 16px 0;padding:14px 14px 12px;border-radius:22px;background:var(--coral-soft)}
+.sos.in{animation:alertIn .7s var(--spring) both .15s}
+.sos-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 2px 10px;color:var(--coral-ink);font-size:13.5px;font-weight:700}
+.sos-h button{color:var(--coral-ink);font-weight:650;font-size:13.5px;display:inline-flex;align-items:center;gap:2px;text-align:right}
+.sos-g{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.sos-g a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px 9px;border-radius:16px;background:var(--surface);color:var(--ink);text-decoration:none;transition:transform .18s var(--spring)}
+.sos-g a:active{transform:scale(.92)}
+.sos-g b{font-family:var(--display);font-size:24px;font-weight:800;letter-spacing:-.02em;color:var(--coral-ink);font-variant-numeric:tabular-nums}
+.sos-g span{font-size:11.5px;font-weight:600;color:var(--ink-2);text-align:center;line-height:1.2}
+.city-search{display:block;margin:0 20px 10px;position:relative}
+.city-search .ic{position:absolute;left:14px;top:50%;margin-top:-10px;color:var(--ink-3)}
+.city-search input{padding-left:42px}
+.csec{padding:0 16px;scroll-margin-top:70px}
+.csec>h2{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:700;letter-spacing:-.012em;margin:26px 4px 10px}
+.csec>h2 .cat-ic{width:32px;height:32px;border-radius:11px}
+.citems{display:grid;gap:10px}
+.citem{padding:14px 16px}
+.citem h3{font-size:16.5px;font-weight:700;line-height:1.3}
+.citem>p{color:var(--ink-2);font-size:14.5px;margin:3px 0 0;max-width:62ch}
+.citem .big{font-size:32px;margin:6px 0 14px}
+.ci-rows{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.ci-row{display:flex;gap:9px;align-items:flex-start;font-size:14.5px;color:var(--ink-2)}
+.ci-row .ic{color:var(--ink-3);margin-top:1px;flex:none}
+.ci-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tel,.lnk{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:0 13px;border-radius:12px;font-size:14.5px;font-weight:650;text-decoration:none;transition:transform .15s var(--ease)}
+.tel{background:var(--green-soft);color:var(--green-ink)}
+.tel small{font-weight:500;opacity:.85}
+.lnk{background:var(--blue-soft);color:var(--blue-ink)}
+.tel:active,.lnk:active{transform:scale(.95)}
+.srcline{display:block;margin-top:11px;font-size:12px;color:var(--ink-3)}
+.srcline a{color:var(--ink-2)}
+.kv{display:grid;grid-template-columns:1fr auto;gap:8px 12px;font-size:14.5px;margin-top:10px}
+.kv span{color:var(--ink-2)}
+.kv b{text-align:right;font-variant-numeric:tabular-nums}
+.ctile-g{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.ctile{display:flex;align-items:center;gap:12px;padding:14px;border-radius:20px;background:var(--surface);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:transform .18s var(--spring)}
+.ctile:active{transform:scale(.95)}
+.ctile b{display:block;font-family:var(--display);font-size:28px;font-weight:800;color:var(--coral-ink);line-height:1;font-variant-numeric:tabular-nums}
+.ctile span{font-size:13px;color:var(--ink-2);font-weight:600}
+.nores{padding:30px 20px;text-align:center;color:var(--ink-2)}
+.urgent{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:12px 14px;border-radius:16px;background:var(--sky-soft);margin-bottom:14px;font-size:14px}
+.urgent>div{flex:1;min-width:150px}
+.urgent b{display:block;font-size:14.5px}
+.urgent .tel{flex:none;background:var(--surface);margin-left:auto}
+.photo-meta{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--green-ink);font-weight:600;margin:-6px 0 14px}
+.rules{margin:4px 0 16px;padding:0;list-style:none;display:grid;gap:8px}
+.rules li{display:flex;gap:10px;padding:12px 14px;border-radius:15px;background:var(--surface-2);font-size:14.5px}
+.rules li .ic{color:var(--green);margin-top:1px;flex:none}
+.sos-btn{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:12px;background:var(--coral);color:#fff;font-weight:800;font-size:14px;letter-spacing:.04em;box-shadow:0 8px 18px -10px var(--coral);transition:transform .15s var(--ease)}
+.sos-btn:active{transform:scale(.93)}
+.sos-sq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sos-sq a{aspect-ratio:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border-radius:12px;background:var(--coral-soft);color:var(--coral-ink);text-decoration:none;transition:transform .18s var(--spring);animation:ctIn .45s var(--ease) both;animation-delay:calc(var(--i)*70ms)}
+.sos-sq a:active{transform:scale(.95)}
+.sos-sq b{font-family:var(--display);font-size:44px;font-weight:800;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.sos-sq span{font-size:14px;font-weight:650;color:var(--ink-2)}
+@media (prefers-reduced-motion:reduce){.sos-sq a{animation:none}}
+.news-card,.svc-card{padding:16px 16px 12px}
+.nrow2{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;padding:11px 0;color:var(--ink);text-decoration:none;animation:ctIn .45s var(--ease) both;animation-delay:calc(var(--i,0)*60ms)}
+.nrow2+.nrow2{border-top:1px solid var(--line)}
+.nrow2 time{grid-column:1/-1;font-size:12px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.nrow2 span{font-size:14.5px;font-weight:600;line-height:1.35}
+.nrow2 .ic{color:var(--ink-3)}
+.news-card .nrow2:first-of-type{margin-top:6px}
+.svc-card{display:grid;gap:4px;padding:8px 12px}
+.svc{display:flex;align-items:center;gap:12px;width:100%;padding:8px 2px;color:var(--ink);text-decoration:none;text-align:left}
+.svc+.svc{border-top:1px solid var(--line)}
+.svc>span:nth-child(2){flex:1;min-width:0}.svc b{display:block;font-size:15px}.svc small{color:var(--ink-3);font-size:12.5px}
+.svc>.ic{color:var(--ink-3)}
+@media (prefers-reduced-motion:reduce){.nrow2{animation:none}}
+.more{font-size:13px;font-weight:600;color:var(--ink-3);display:inline-flex;align-items:center;gap:2px;white-space:nowrap}
+/* Nga mediat: rreshta që rrëshqasin nga e majta, me etiketën e medias */
+.media-card{padding:16px 16px 12px;background:linear-gradient(160deg,var(--rose-soft),var(--surface) 46%)}
+.mrow{display:grid;gap:4px;padding:12px 0 12px 12px;margin-top:8px;border-left:3px solid hsl(var(--h) 65% 55%);color:var(--ink);text-decoration:none;border-radius:0 12px 12px 0;transition:background .2s}
+.mrow:active{background:var(--surface-2)}
+.msrc{justify-self:start;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:6px;background:hsl(var(--h) 65% 55% / .16);color:hsl(var(--h) 55% 45%)}
+:root[data-theme=dark] .msrc{color:hsl(var(--h) 75% 72%)}
+.mt{font-size:15px;font-weight:650;line-height:1.35}.mrow time{font-size:12px;color:var(--ink-3)}
+.animate .mrow{animation:slideL .5s var(--ease) both;animation-delay:calc(var(--i)*90ms + 150ms)}
+@keyframes slideL{from{opacity:0;transform:translateX(-18px)}}
+/* Nga Komuna: datë si fletë kalendari, hyrje me "pop" */
+.kom-card{padding:16px 16px 10px}
+.kom-list{display:grid;gap:8px;margin-top:10px}
+.krow{display:flex;align-items:center;gap:12px;padding:10px;border-radius:14px;background:var(--surface-2);color:var(--ink);text-decoration:none}
+.kdate{flex:none;width:46px;border-radius:10px;overflow:hidden;text-align:center;background:var(--surface);box-shadow:0 1px 0 var(--line)}
+.kdate b{display:block;font-family:var(--display);font-size:19px;line-height:1.2;padding-top:3px}
+.kdate small{display:block;font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--blue);color:#fff;padding:2px 0}
+.kt{flex:1;min-width:0;font-size:14px;font-weight:600;line-height:1.35}.krow>.ic{color:var(--ink-3)}
+.animate .krow{animation:popIn .5s var(--spring) both;animation-delay:calc(var(--i)*80ms + 200ms)}
+@keyframes popIn{from{opacity:0;transform:scale(.92)}}
+/* Shërbimet: pllaka me ngjyra, ngrihen me radhë */
+.svc-tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.svt{display:flex;flex-direction:column;gap:8px;padding:14px;border-radius:18px;background:var(--cs);color:var(--ci);text-decoration:none;text-align:left;transition:transform .18s var(--spring)}
+.svt:active{transform:scale(.96)}
+.svt b{font-size:14.5px;line-height:1.25;color:var(--ink)}.svt small{display:inline-flex;align-items:center;gap:4px;font-size:12px;color:var(--ink-3)}
+.svt.wide{grid-column:1/-1;flex-direction:row;align-items:center;gap:12px}.svt.wide>span{flex:1}.svt.wide b{display:block}
+.animate .svt{animation:riseIn .55s var(--ease) both;animation-delay:calc(var(--i)*100ms + 200ms)}
+@keyframes riseIn{from{opacity:0;transform:translateY(16px)}}
+@media (prefers-reduced-motion:reduce){.animate .mrow,.animate .krow,.animate .svt{animation:none}}
+.sec-sub{margin:-6px 4px 10px;font-size:13px;color:var(--ink-3)}
+.proj-card{padding:16px 16px 14px}
+.pc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.pc-head b{display:block;font-size:17px;font-weight:750;line-height:1.25}.pc-head small{display:block;color:var(--ink-3);font-size:12.5px;margin-top:2px}
+.pc-counts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%;margin-top:14px;padding:12px;border-radius:14px;background:var(--surface-2);text-align:left}
+.pc-counts div{display:flex;flex-direction:column;gap:2px}.pc-counts b{font-size:24px;font-variant-numeric:tabular-nums}.pc-counts small{color:var(--ink-3);font-size:12px;line-height:1.25}
+.pc-sub{display:flex;align-items:center;gap:6px;margin:16px 0 10px;font-size:13px;font-weight:700;color:var(--ink-2)}
+.pc-scroll{margin:0 -16px;padding:2px 16px 4px}
+.proj-card .pcard{background:var(--surface-2);border-color:transparent;width:230px}
+.pc-none{margin:0;font-size:14px;color:var(--ink-3)}
+.kh{display:block;margin-top:3px;font-size:11.5px;font-weight:500;color:var(--ink-3)}
+.animate .pc-counts div{animation:popIn .5s var(--spring) both}.animate .pc-counts div:nth-child(2){animation-delay:.08s}.animate .pc-counts div:nth-child(3){animation-delay:.16s}
+@media (prefers-reduced-motion:reduce){.animate .pc-counts div{animation:none}}
+.bus-list{display:grid;gap:8px}
+.bus-row{display:flex;align-items:center;gap:12px;width:100%;padding:12px;border-radius:14px;background:var(--surface);border:1px solid var(--line);text-align:left;animation:slideL .45s var(--ease) both;animation-delay:calc(var(--i)*50ms)}
+.bus-row>span:nth-child(2){flex:1;min-width:0}.bus-row b{display:block;font-size:15px;line-height:1.3}.bus-row small{color:var(--ink-3);font-size:12.5px}.bus-row>.ic{color:var(--ink-3)}
+.bus-n{flex:none;min-width:46px;height:40px;padding:0 8px;border-radius:12px;display:grid;place-items:center;background:var(--blue);color:#fff;font-family:var(--display);font-weight:800;font-size:17px}
+.bus-top{display:flex;align-items:center;gap:12px;margin:0 4px 12px}.bus-top b{display:block;font-size:17px}.bus-top small{color:var(--ink-3);font-size:13px}
+.bus-img{overflow-x:auto;border-radius:14px;background:#fff;border:1px solid var(--line);-webkit-overflow-scrolling:touch}
+.bus-img img{display:block;width:1500px;max-width:none;height:auto}
+.bus-bad{display:none;margin:0;padding:18px;color:#444;font-size:14px}.bus-img.bad img{display:none}.bus-img.bad .bus-bad{display:block}
+@media (prefers-reduced-motion:reduce){.bus-row{animation:none}}
+.gap-link{display:flex!important;align-items:center;gap:12px;padding:14px 16px;margin:6px 0 12px}.gap-link>span{flex:1}.gap-link b{display:block;font-size:15px}.gap-link small{color:var(--ink-3);font-size:12.5px}.gap-link>.ic:first-child{color:var(--gold)}
+.gap-card{padding:16px}.gap-card small{color:var(--ink-3);font-size:13px}
+.gap-bar{display:flex;height:14px;border-radius:7px;overflow:hidden;gap:3px;margin:14px 0 10px}.gap-bar i{flex:var(--w) 1 0;background:var(--c);border-radius:5px;transform-origin:left;animation:growX .9s var(--ease) both}
+.gap-leg{display:grid;gap:6px;font-size:13.5px;color:var(--ink-2)}.gap-leg span{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.gap-leg i{width:10px;height:10px;border-radius:3px;flex:none}.gap-leg b{color:var(--ink)}
+.bx{padding:0 16px 28px}.bx-h{font-size:19px;font-weight:750;margin:22px 4px 10px}
+.bx-tab{display:grid;grid-template-columns:1fr auto auto;gap:8px 18px;margin-top:10px;font-size:14px;align-items:baseline}.bx-tab b{font-variant-numeric:tabular-nums;text-align:right}.bx-tab span.me{font-weight:800;color:var(--blue-ink)}
+.gq{margin:0 0 10px;padding:14px 16px;border-radius:16px;background:var(--surface-2);border-left:4px solid var(--gold);font-size:15px;line-height:1.5;font-weight:600}.gq cite{display:block;margin-top:6px;font-size:12px;font-weight:500;font-style:normal;color:var(--ink-3)}
+.inv-hood{display:flex;align-items:center;gap:12px;width:calc(100% - 32px);margin:0 16px 12px;min-height:56px;padding:8px 16px;border-radius:16px;background:var(--surface);border:1px solid var(--line);text-align:left}
+.inv-hood>.ic:first-child{color:var(--blue)}.inv-hood>span{flex:1}.inv-hood small{display:block;font-size:12px;color:var(--ink-3)}.inv-hood b{font-size:18px}
+.inv-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 16px 14px}
+.inv-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:72px;padding:10px 6px;border-radius:16px;background:var(--surface);border:1px solid var(--line);font-size:13.5px;font-weight:650;text-align:center;line-height:1.2;transition:transform .18s var(--spring),background .2s}
+.inv-tile:active{transform:scale(.94)}.inv-tile>span{color:var(--blue);display:grid;place-items:center}
+.animate .inv-tile,.animate .inv-hood{animation:riseIn .5s var(--ease) both;animation-delay:calc(var(--i,0)*60ms + 80ms)}
+.cc-t{font-size:17px;font-weight:750;margin:0 0 6px}.cc-n{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.cc-n .big{margin:0;font-size:38px}.cc-n>span:last-child{font-size:15px;font-weight:600;color:var(--ink-2)}
+.cc-top small{display:block;margin-top:6px;line-height:1.4}
+.bars{margin-top:26px}.bar{min-width:0}.bar:focus-visible{outline-offset:1px}
+.bar .val{position:absolute;left:0;right:0;text-align:center;bottom:calc(var(--h)*100% + 4px);font-size:13px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--ink)}
+.animate .bar .val{animation:fadeUp .5s var(--ease) both;animation-delay:calc(var(--i)*50ms + 500ms)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(6px)}}
+.bar.plan i{background:var(--violet)}.bar.on i{background:var(--gold);opacity:1}
+.bars-x span{font-size:11px}
+.chip{min-height:40px}
+@media (prefers-reduced-motion:reduce){.animate .inv-tile,.animate .inv-hood,.animate .bar .val{animation:none}}
 .tl{list-style:none;margin:0;padding:16px 16px 4px;position:relative}
 .tl::before{content:"";position:absolute;left:29px;top:30px;bottom:30px;width:2px;background:var(--line);border-radius:2px}
 .tl-fill{position:absolute;left:29px;top:30px;width:2px;height:0;background:var(--blue);border-radius:2px;transition:height .45s var(--ease)}
@@ -1416,6 +1570,7 @@ button{border-radius:14px}
 .stg-dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
 details.stg summary{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:16px;cursor:pointer;list-style:none;padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
 details.stg summary::-webkit-details-marker{display:none}details.stg summary small{width:100%;color:var(--ink-3);font-weight:500;font-size:13px}details.stg[open]{display:grid;gap:12px}
+.sc-h{grid-column:1/-1;display:flex;flex-direction:column;gap:2px;margin-bottom:6px}.sc-h b{font-size:16px!important;font-weight:700}.sc-h small{font-size:12.5px}.sc-f{grid-column:1/-1;display:inline-flex;align-items:center;gap:2px;margin-top:6px;font-size:13px;font-weight:600;color:var(--blue-ink)}
 .card.stage-card{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:14px;text-align:left;width:100%}.stage-card div{display:flex;flex-direction:column;gap:2px}.stage-card b{font-size:22px;font-variant-numeric:tabular-nums}.stage-card small{color:var(--ink-3);font-size:12px;line-height:1.25}
 .card.crow{display:flex;align-items:flex-start;gap:12px;padding:14px 16px}.crow-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}.crow-t small{color:var(--ink-3)}
 .crow-src{flex:none;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:var(--surface-2);color:var(--ink-2)}
@@ -1431,7 +1586,7 @@ details.obj summary{display:flex;align-items:center;justify-content:space-betwee
 .card.y27{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:16px 18px;text-align:left;width:100%}.y27-n{font-size:18px}
 .y27-i{display:flex;justify-content:space-between;gap:10px;width:100%;font-size:14px;color:var(--ink-2)}.y27-i em{font-style:normal;font-weight:700;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
 .animate .y27-i,.animate .stage-card div{animation:ctIn .55s var(--ease) both;animation-delay:calc(var(--i,0)*90ms + 250ms)}
-.animate .stage-card div:nth-child(2){--i:1}.animate .stage-card div:nth-child(3){--i:2}
+.animate .stage-card div:nth-child(3){--i:1}.animate .stage-card div:nth-child(4){--i:2}
 .animate .card{animation:ctIn .5s var(--ease) both}
 @media (prefers-reduced-motion:reduce){.animate .y27-i,.animate .stage-card div,.animate .card{animation:none}}
 .p27pin{background:var(--violet);color:#fff;font-weight:800;font-size:11px;border-radius:999px;padding:4px 8px;border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.3);text-align:center}
@@ -1474,6 +1629,7 @@ const tone=c=>`--c:var(--${c});--cs:var(--${c}-soft);--ci:var(--${c}-ink)`;
 
 /* ================= Icons ================= */
 const ICONS={
+shield:"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z",phone:"M21.5 16.4v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.6 3.7 2 2 0 0 1 3.6 1.5h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.5 9.4a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z",ext:"M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5",
 home:"M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z",
 map:"M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14",
 plus:"M12 5v14M5 12h14",minus:"M5 12h14",
@@ -1631,7 +1787,7 @@ const CAPOFF=[[2020, null, 16421119.14], [2021, 53344168.83, 17340427.99], [2022
 const CAP_COURT=13884491;
 const CAPITAL_SRC="Komuna e Prishtinës, Raporti financiar buxhetor korrik–shtator 2026";
 const DATA_YEAR=2025;
-HOODS.forEach(h=>{const ps=PROJECTS.filter(p=>p.h===h.id&&!p.fail);h.inv10=ps.reduce((a,p)=>a+p.plan,0);h.inv26=ps.filter(p=>p.y===DATA_YEAR).reduce((a,p)=>a+p.plan,0);h.active=ps.filter(p=>p.y===DATA_YEAR).length;h.done=null;});
+HOODS.forEach(h=>{const ps=PROJECTS.filter(p=>p.h===h.id&&!p.fail);h.inv10=ps.length;h.inv26=ps.filter(p=>p.y===DATA_YEAR).length;h.active=ps.filter(p=>p.y===DATA_YEAR).length;h.done=null;});
 const RCATS={rruge:{l:"Rrugë & gropa",i:"road",c:"blue"},ndricim:{l:"Ndriçim",i:"bulb",c:"gold"},mbeturina:{l:"Mbeturina",i:"trash",c:"green"},kanalizim:{l:"Ujë & kanalizim",i:"drop",c:"sky"},gjelber:{l:"Gjelbërim",i:"tree",c:"green"},tjeter:{l:"Tjetër",i:"alert",c:"coral"}};
 const RST=["Raportuar","Verifikuar","Përcjellë te institucioni","Në trajtim","Zgjidhur"];
 const RST_D=["Nga një banor i lagjes","Moderatorët e konfirmuan problemin","Dërguar te shërbimi komunal përgjegjës","Ekipi është në terren","Problemi u mbyll me foto"];
@@ -1640,17 +1796,18 @@ const freq=()=>{const r=allReports(),c={};r.forEach(x=>c[x.c]=(c[x.c]||0)+1);ret
 const PCAT={njoftim:{l:"Njoftim",c:"blue"},humbur:{l:"Sende të humbura",c:"gold"},kafshe:{l:"Kafshë të humbura",c:"coral"},vullnet:{l:"Vullnetarizëm",c:"green"},ndihme:{l:"Ndihmë",c:"violet"},ngjarje:{l:"Ngjarje",c:"sky"},infra:{l:"Infrastrukturë",c:"grey"}};
 const POSTS=[];
 const PROPS=[];
+const LAJME=[{"t":"Për lagje më të gjelbra – të vendosim dhe të kujdesemi së bashku!","d":"2026-12-04","h":"14:49","u":"https://prishtina.rks-gov.net/news/per-lagje-me-te-gjelbra-te-vendosim-dhe-te-kujdesemi-se-bashku/","s":"Komuna e Prishtinës","z":1},{"t":"Ftesë për aplikim për anëtarë të Komisionit Vlerësues për shqyrtimin dhe vlerësimin e kërkesave individuale për ndarjen e subvencioneve në fushën e shërbimeve sociale dhe familjare, për individët, familjet dhe grupet e cenueshme dhe në nevojë, në Kryeqytetin e Kosovës – Prishtinë","d":"2026-12-03","h":"20:46","u":"https://prishtina.rks-gov.net/news/ftese-per-aplikim-per-anetare-te-komisionit-vleresues-per-shqyrtimin-dhe-vleresimin-e-kerkesave-individuale-per-ndarjen-e-subvencioneve-ne-fushen-e-sherbimeve-sociale-dhe-familjare-per-individet-fam-2/","s":"Komuna e Prishtinës","z":1},{"t":"Dyshohet për djegien e një dhome të një konvikti në QS të Prishtinës","d":"2026-12-03","h":"11:44","u":"https://klankosova.tv/dyshohet-per-djegien-e-nje-dhome-te-nje-konvikti-ne-qs-te-prishtines","s":"Klan Kosova","z":0},{"t":"U ndal linja e vetme hekurudhore në vend, por planifikohet një e re nga Prishtina drejt Aeroportit","d":"2026-12-03","h":"10:24","u":"https://klankosova.tv/u-ndal-linja-e-vetme-hekurudhore-ne-vend-por-planifikohet-nje-e-re-nga-prishtina-drejt-aeroportit","s":"Klan Kosova","z":0},{"t":"KOSOVA E 2026-SË Bojkotohet mësimi në një shkollë në Prishtinë, shkak mungesa e ngrohjes","d":"2026-12-03","h":"09:43","u":"https://voxkosova.com/sq/2026/12/kosova-2026-bojkotohet-mesimi-shkolle-prishtine-shkak-mungesa-ngrohjes/","s":"Vox Kosova","z":0},{"t":"Mungesa e ngrohjes çon në bojkotim të mësimit në shkollën “Pavarësia” në Prishtinë","d":"2026-12-03","h":"08:41","u":"https://klankosova.tv/mungesa-e-ngrohjes-con-ne-bojkotim-te-mesimit-ne-shkollen-pavaresia-ne-prishtine","s":"Klan Kosova","z":0},{"t":"Njoftim për publikun – Mbledhja e jashtëzakonshme e Kuvendit të Kryeqytetit","d":"2026-12-03","h":"08:37","u":"https://prishtina.rks-gov.net/news/njoftim-per-publikun-mbledhja-e-jashtezakonshme-e-kuvendit-te-kryeqytetit-24/","s":"Komuna e Prishtinës","z":1},{"t":"Bojkotohet mësimi në shkollën “Pavarësia” në Prishtinë, shkak mungesa e ngrohjes","d":"2026-12-02","h":"23:48","u":"https://klankosova.tv/bojkotohet-mesimi-ne-shkollen-pavaresia-ne-prishtine-shkak-mungesa-e-ngrohjes","s":"Klan Kosova","z":0},{"t":"Salihu: Qeveria ka disponim për të penguar udhëheqjen e Komunës së Prishtinës (VIDEO)","d":"2026-12-01","h":"22:22","u":"https://klankosova.tv/salihu-qeveria-ka-disponim-per-te-penguar-udheheqjen-e-komunes-se-prishtines-video","s":"Klan Kosova","z":0},{"t":"50 filma nga e gjithë bota në edicionin e shtatë të “Art Without Limit” në Prishtinë","d":"2026-12-01","h":"15:03","u":"https://klankosova.tv/50-filma-nga-e-gjithe-bota-ne-edicionin-e-shtate-te-art-without-limit-ne-prishtine","s":"Klan Kosova","z":0},{"t":"Thirrje publike për nominime – Çmimi vjetor “Miku/Mikesha e shkollës 2026”","d":"2026-12-01","h":"13:55","u":"https://prishtina.rks-gov.net/news/thirrje-publike-per-nominime-cmimi-vjetor-miku-mikesha-e-shkolles-2026/","s":"Komuna e Prishtinës","z":1},{"t":"Prishtina ende nën borë e akull, “Gjelbër” intervenon edhe në lagje (VIDEO)","d":"2026-12-01","h":"13:19","u":"https://klankosova.tv/prishtina-ende-nen-bore-e-akull-gjelber-intervenon-edhe-ne-lagje-video","s":"Klan Kosova","z":0},{"t":"Njoftim për publikun – Mbledhja e tetë e Kuvendit të Kryeqytetit","d":"2026-11-26","h":"08:32","u":"https://prishtina.rks-gov.net/news/njoftim-per-publikun-mbledhja-e-tete-e-kuvendit-te-kryeqytetit-3/","s":"Komuna e Prishtinës","z":1},{"t":"Njoftim për publikun – Mbledhja e jashtëzakonshme e Kuvendit të Kryeqytetit","d":"2026-11-19","h":"13:22","u":"https://prishtina.rks-gov.net/news/njoftim-per-publikun-mbledhja-e-jashtezakonshme-e-kuvendit-te-kryeqytetit-23/","s":"Komuna e Prishtinës","z":1},{"t":"Njoftim për publikun – Mbledhja e tetë e Kuvendit të Kryeqytetit","d":"2026-11-17","h":"11:16","u":"https://prishtina.rks-gov.net/news/njoftim-per-publikun-mbledhja-e-tete-e-kuvendit-te-kryeqytetit-2/","s":"Komuna e Prishtinës","z":1},{"t":"NJOFTIM PËR NDRYSHIMIN E PËRKOHSHËM TË ITINERAREVE TË TRANSPORTIT PUBLIK","d":"2026-11-06","h":"15:25","u":"https://prishtina.rks-gov.net/news/njoftim-per-ndryshimin-e-perkohshem-te-itinerareve-te-transportit-publik/","s":"Komuna e Prishtinës","z":1},{"t":"Konkurs për regjistrimin e vijuesve të rritur në arsimin e mesëm të lartë të arsimit profesional klasa e dhjetë (X-të)","d":"2026-11-06","h":"15:16","u":"https://prishtina.rks-gov.net/news/konkurs-per-regjistrimin-e-vijuesve-te-rritur-ne-arsimin-e-mesem-te-larte-te-arsimit-profesional-klasa-e-dhjete-x-te-4/","s":"Komuna e Prishtinës","z":1},{"t":"Njoftim për publikun – Mbledhja e jashtëzakonshme e Kuvendit të Kryeqytetit","d":"2026-11-03","h":"10:17","u":"https://prishtina.rks-gov.net/news/njoftim-per-publikun-mbledhja-e-jashtezakonshme-e-kuvendit-te-kryeqytetit-22/","s":"Komuna e Prishtinës","z":1},{"t":"Rishpallje e Ftesës për aplikim për anëtarë të jashtëm të komisionit vlerësues për vlerësimin e projekteve të thirrjes publike për mbështetjen dhe realizimin e aktiviteteve në kuadër të programit të mësimit tërëditor","d":"2026-11-02","h":"14:17","u":"https://prishtina.rks-gov.net/news/rishpallje-e-fteses-per-aplikim-per-anetare-te-jashtem-te-komisionit-vleresues-per-vleresimin-e-projekteve-te-thirrjes-publike-per-mbeshtetjen-dhe-realizimin-e-aktiviteteve-ne-kuader-te-programit-te-m/","s":"Komuna e Prishtinës","z":1},{"t":"Thirrje për pajisjen me leje për shfrytëzimin e hapësirave publike para lokaleve (vendosja e objekteve të përkohshme)","d":"2026-10-28","h":"08:58","u":"https://prishtina.rks-gov.net/news/thirrje-per-pajisjen-me-leje-per-shfrytezimin-e-hapesirave-publike-para-lokaleve-vendosja-e-objekteve-te-perkohshme-2/","s":"Komuna e Prishtinës","z":1}];const LAJME_AT="2026-12-04";
 const NOTIFS=[];
 const NK={uje:{i:"drop",c:"sky"},rryme:{i:"bolt",c:"gold"},punime:{i:"cone",c:"coral"},ngjarje:{i:"calendar",c:"green"},projekt:{i:"check",c:"blue"}};
 const LAYERS=[{id:"investime",l:"Investimet",i:"invest",c:"gold"},{id:"probleme",l:"Problemet",i:"alert",c:"coral"},{id:"arsim",l:"Arsimi",i:"book",c:"violet"},{id:"shendet",l:"Shëndetësia",i:"cross",c:"rose"},{id:"gjelber",l:"Gjelbërimi",i:"tree",c:"green"},{id:"sport",l:"Sporti",i:"ball",c:"blue"}];
 const METRICS={
- inv:{l:"Investime sipas tenderëve",f:h=>h.inv10,fmt:v=>"€"+compact(v),hint:"Vlera e tenderëve të Komunës së Prishtinës 2018–2025 me lagje të identifikuar në titull (KRPP). Popullsia sipas lagjeve nuk publikohet nga ASK, ndaj nuk ka krahasim për banor."},
+ inv:{l:"Projekte nga 2020",f:h=>h.inv10,fmt:v=>String(v),hint:"Numri i projekteve të Komunës së Prishtinës nga 2020 me lagje të identifikuar në titull ose rrugë (KRPP)."},
 };
 const AIQ=["Çka vjen në lagjen time vitin e ardhshëm?","Çka po punohet tani në lagjen time?","Çka ka përfunduar nga viti 2020?","Çfarë investimesh janë bërë në shkollat e lagjes sime?"];
 
 /* ================= State ================= */
 const KEY="lagjja.v1";
-const DEF={onboarded:false,name:"",hood:"dardania",theme:"auto",push:false,liked:{},votes:{},confirms:{},follows:{},read:{},myReports:[],posts:[],props:[],comments:{}};
+const DEF={onboarded:false,name:"",hood:"dardania",theme:"auto",push:false,liked:{},votes:{},confirms:{},follows:{},read:{},myReports:[],posts:[],props:[],comments:{},pv:{},field:{}};
 const S=Object.assign({},DEF,(()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}})());
 {const M={cameria:"taslixhe",spitali:"prishtinaere",qafa:"qendra",veternik:"prishtinaere"};if(!HOODS.some(h=>h.id===S.hood))S.hood=M[S.hood]||"dardania"}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
@@ -1663,7 +1820,7 @@ const allPosts=()=>[...S.posts,...POSTS];
 const allProps=()=>[...S.props,...PROPS];
 const author=p=>p.a==="@council"?"Këshilli i Lagjes "+hoodName(p.h):p.a;
 const SER={};
-function series(h){return SER[h.id]||(SER[h.id]=Array.from({length:7},(_,i)=>PROJECTS.filter(p=>p.h===h.id&&!p.fail&&p.y===2020+i).reduce((a,p)=>a+p.plan,0)))}
+function series(h){return SER[h.id]||(SER[h.id]=Array.from({length:8},(_,i)=>i===7?plan27(h.id).length:PROJECTS.filter(p=>p.h===h.id&&!p.fail&&p.y===2020+i).length))}
 
 /* ================= Geometry: neighbourhood mosaic (Voronoi) ================= */
 const OUTLINE=[[130,300],[250,150],[470,85],[700,115],[865,245],[915,470],[855,705],[705,870],[470,920],[255,865],[115,690],[80,480]];
@@ -1747,15 +1904,14 @@ function burst(el,color="var(--coral)"){if(RM)return;const r=el.getBoundingClien
 function confetti(x,y){if(RM)return;const cols=["#2448D8","#F2B33D","#1E9E6A","#EF5B36","#2BA3E8","#7357F6"];for(let i=0;i<30;i++){const d=document.createElement("i");d.className="conf";d.style.cssText=`left:${x}px;top:${y}px;background:${cols[i%6]}`;document.body.appendChild(d);const a=Math.random()*Math.PI*2,v=80+Math.random()*150,dx=Math.cos(a)*v,dy=Math.sin(a)*v-90;d.animate([{transform:"translate(-50%,-50%) rotate(0)",opacity:1},{transform:`translate(calc(-50% + ${dx}px),calc(-50% + ${dy+180}px)) rotate(${Math.random()*720}deg)`,opacity:0}],{duration:1100+Math.random()*600,easing:"cubic-bezier(.2,.7,.4,1)"}).onfinish=()=>d.remove()}}
 
 /* ================= Home ================= */
-function projCard(p,showHood){const c=CATS[p.c];return `<button class="card pcard" data-act="project:${p.id}"><div class="pcard-top"><span class="cat-ic" style="${tone(c.c)}">${ic(c.i,19)}</span>${stagePill(p)}</div><h3>${p.t}</h3>${showHood?`<span class="where">${hoodName(p.h)}</span>`:""}<div class="prog" aria-label="Pagesa"><i style="--p:${p.pay?Math.min(1,p.paid/Math.max(1,p.pay[p.pay.length-1][1]||p.plan)).toFixed(3):0}"></i></div><div class="pcard-f"><span>${p.fail?p.fail:p.done?"Paguar plotësisht ("+p.done+")":p.likely?"Përfunduar sipas afatit":p.mix?"Pagesa: e paqartë":p.pay?"Paguar "+eur(p.paid):"Pa të dhëna pagese"}</span><b>€${compact(p.con||p.plan)}</b></div></button>`}
+function projCard(p,showHood){const c=CATS[p.c];return `<button class="card pcard" data-act="project:${p.id}"><div class="pcard-top"><span class="cat-ic" style="${tone(c.c)}">${ic(c.i,19)}</span>${stagePill(p)}</div><h3>${p.t}</h3>${showHood?`<span class="where">${hoodName(p.h)}</span>`:""}<div class="pcard-f"><span>${p.fail?p.fail:p.done?"Paguar plotësisht ("+p.done+")":`${c.l}, ${yrsP(p)}`}</span></div></button>`}
 function postCard(p,i=0){const liked=!!S.liked[p.id],n=p.likes+(liked?1:0),com=p.com+((S.comments[p.id]||[]).length),name=author(p);return `<article class="card post ${p.fresh?"new":""}" style="--i:${i}"><header>${avatar(name,"",!!p.v)}<div><b>${esc(name)}${p.v?`<span class="verified" title="Profil zyrtar i verifikuar">${ic("check",11)}</span>`:""}</b><small>${hoodName(p.h)}, ${p.ago}</small></div></header><span class="tag ptag" style="${tone(PCAT[p.c].c)}">${PCAT[p.c].l}</span><p>${esc(p.text)}</p><footer><button class="act-like ${liked?"on":""}" data-act="like:${p.id}" aria-pressed="${liked}" aria-label="Pëlqe">${ic("heart",20)}<span>${n}</span></button><button data-act="comments:${p.id}" aria-label="Komentet">${ic("comment",20)}<span data-cc="${p.id}">${com}</span></button><button data-act="sharepost:${p.id}" aria-label="Shpërndaje">${ic("share",20)}</button></footer></article>`}
 function hoodProjects(id){const own=PROJECTS.filter(p=>p.h===id).sort((a,b)=>(a.st===3?-1:0)-(b.st===3?-1:0)||b.st-a.st);if(own.length>=3)return own.map(p=>[p,false]);return [...own.map(p=>[p,false]),...PROJECTS.filter(p=>p.h!==id&&p.st===3).slice(0,4-own.length).map(p=>[p,true])]}
 function renderHome(anim=false){
   const v=$("#v-home"),h=hood(),st=v.scrollTop,ser=series(h),max=Math.max(...ser,1),unread=NOTIFS.filter(n=>!S.read[n.id]).length;
   const al=NOTIFS.find(n=>!S.read[n.id]&&(n.k==="uje"||n.k==="rryme"));
-  const posts=allPosts().filter(p=>p.s==="lagje"&&(p.h||S.hood)===S.hood).slice(0,2);
   v.innerHTML=`
-  <header class="vbar"><div class="vbar-l"><button data-act="profile" aria-label="Profili">${avatar(S.name,"sm")}</button></div><div class="vbar-title">${h.name}</div><div class="vbar-r"><button class="ibtn" data-act="notifs" aria-label="Njoftimet, ${unread} të palexuara">${ic("bell",21)}${unread?`<span class="badge">${unread}</span>`:""}</button></div></header>
+  <header class="vbar"><div class="vbar-l"><button data-act="profile" aria-label="Profili">${avatar(S.name,"sm")}</button></div><div class="vbar-title">${h.name}</div><div class="vbar-r"><button class="sos-btn" data-act="sos" aria-label="Numrat e emergjencës">${ic("phone",17)}<span>SOS</span></button></div></header>
   <div class="vwrap">
    <section class="hero">
     <button class="hero-map" data-act="tab:map" aria-label="Hap hartën e lagjeve">${mosaic({hl:h.id,dot:true})}</button>
@@ -1767,24 +1923,28 @@ function renderHome(anim=false){
    </div>
    <div class="home-grid">
     <div class="col">
-     <button class="card inv-card" data-act="tab:invest">
-      <div class="inv-top"><span class="tag" style="${tone("gold")}">${ic("invest",15)}Investime publike</span><span class="muted" style="font-size:13px">${DATA_YEAR}</span></div>
-      <div class="big" data-count="${h.inv26}" data-pre="€">${eur(h.inv26)}</div>
-      <div class="spark" aria-hidden="true">${ser.map((x,i)=>`<i style="--h:${(x/max).toFixed(3)};--i:${i}" class="${i===6?"now":""}"></i>`).join("")}</div>
-      <div class="spark-x"><span>2020</span><span>€${compact(h.inv10)} që nga 2020</span><span>2026</span></div>
-     </button>
-     ${(()=>{const L=plan27(h.id).sort((a,b)=>b[1]-a[1]);return `<button class="card y27" data-act="y2027"><span class="tag" style="${tone("violet")}">${ic("calendar",15)}Çka vjen në ${PLAN_YEAR}</span>${L.length?`<b class="y27-n"><span data-count="${L.length}">${L.length}</span> projekte të planifikuara</b>${L.slice(0,3).map((x,i)=>`<span class="y27-i" style="--i:${i}">${esc(x[0].length>70?x[0].slice(0,68)+"…":x[0])}<em>${eur(x[1])}</em></span>`).join("")}`:`<b class="y27-n">Asnjë projekt me emrin e lagjes në buxhetin ${PLAN_YEAR}</b><span class="y27-i">Shiko projektet e mëdha për gjithë qytetin</span>`}</button>`})()}
-     ${(()=>{const c=stageCounts(h.id);return `<button class="card stage-card" data-act="summary"><div><b style="color:var(--gold)" data-count="${c.punim}">${c.punim}</b><small>duke u punuar</small></div><div><b style="color:var(--violet)" data-count="${c.tender}">${c.tender}</b><small>në tenderim</small></div><div><b style="color:var(--green)" data-count="${c.perfunduar}">${c.perfunduar}</b><small>të paguara plotësisht nga 2020</small></div></button>`})()}
-     <button class="card prob-card" data-act="reports"><div><b>${S.myReports.length}</b> raportime të tuat<small>Raportimet e qytetarëve ende nuk lidhen me institucionet</small></div>${ic("chev",18)}</button>
+     ${(()=>{const M=MEDIA_N().filter(x=>x.d>=ymd(-1)).slice(0,6);return `<div class="card media-card"><div class="inv-top"><span class="tag" style="${tone("rose")}">${ic("comment",15)}Nga mediat</span><button class="more" data-act="news:media">Të gjitha${ic("chev",14)}</button></div>${M.length?M.map((x,i)=>mediaRow(x,i)).join(""):`<p class="muted" style="margin:12px 0 4px;font-size:14px">Sot ende pa tituj për Prishtinën.</p>`}<small class="srcline">Vetëm titulli dhe lidhja, 12 orë pas publikimit (Ligji 08/L-205).</small></div>`})()}
+     ${(()=>{const K=KOM_N().slice(0,3);return K.length?`<div class="card kom-card"><div class="inv-top"><span class="tag" style="${tone("blue")}">${ic("doc",15)}Nga Komuna</span><button class="more" data-act="news:komuna">Të gjitha${ic("chev",14)}</button></div><div class="kom-list">${K.map((x,i)=>komRow(x,i)).join("")}</div></div>`:""})()}
+     <div class="svc-tiles"><a class="svt" style="${tone("sky")};--i:0" href="https://kru-prishtina.com/nderprerjet-e-ujit/" target="_blank" rel="noopener">${ic("drop",24)}<b>Ndërprerjet e ujit</b><small>KRU ${ic("ext",12)}</small></a><a class="svt" style="${tone("gold")};--i:1" href="https://outage.keds-energy.com/" target="_blank" rel="noopener">${ic("bolt",24)}<b>Ndërprerjet e rrymës</b><small>KEDS ${ic("ext",12)}</small></a><button class="svt wide" style="${tone("sky")};--i:2" data-act="bus">${ic("bus",22)}<span><b>Autobusët</b><small>Linjat dhe oraret e Trafikut Urban</small></span>${ic("chev",16)}</button><button class="svt wide" style="${tone("violet")};--i:3" data-act="kuvend">${ic("users",22)}<span><b>Kuvendi i Komunës</b><small>Mbledhjet, materialet, vendimet</small></span>${ic("chev",16)}</button></div>
     </div>
     <div class="col">
-     <div class="sec"><h2>Projektet në lagje</h2><button data-act="tab:invest">Të gjitha</button></div>
-     <div class="hscroll">${hoodProjects(h.id).map(([p,o])=>projCard(p,o)).join("")}</div>
-     <div class="sec"><h2>Nga fqinjët</h2><button data-act="tab:community">Komuniteti</button></div>
-     ${posts.map((p,i)=>postCard(p,i)).join("")}
+     ${(()=>{const c=stageCounts(h.id);return `<div class="card proj-card"><div class="pc-head"><span><b>Projektet e Komunës në ${esc(h.name)}</b><small>Nga viti 2020, sipas e-Prokurimit dhe raporteve financiare</small></span><button class="more" data-act="tab:invest">Historiku${ic("chev",14)}</button></div>
+      <button class="pc-counts" data-act="summary"><div><b style="color:var(--gold)" data-count="${c.punim}">${c.punim}</b><small>po punohen tani</small></div><div><b style="color:var(--violet)" data-count="${c.tender}">${c.tender}</b><small>në tender ose të planifikuara</small></div><div><b style="color:var(--green)" data-count="${c.perfunduar}">${c.perfunduar}</b><small>të paguara plotësisht</small></div></button>
+      <div class="pc-sub">${ic("cone",15)}Po punohen tani dhe vijnë në ${PLAN_YEAR}</div>`})()}
+     ${(()=>{const N=PROJECTS.filter(p=>p.h===h.id&&stage(p)==="punim"),X=capItems(h.id).filter(x=>x.st==="punim"),Y=plan27(h.id);
+       const cards=[...N.map(p=>projCard(p)),...X.map(x=>`<button class="card pcard" data-act="tab:invest"><div class="pcard-top"><span class="cat-ic" style="${tone("gold")}">${ic("cone",19)}</span><span class="pill" style="${tone("gold")}">Në zbatim</span></div><h3>${esc(x.name.length>80?x.name.slice(0,78)+"…":x.name)}</h3><div class="pcard-f"><span>Buxheti i Komunës, ${x.years}</span></div></button>`),...Y.map(x=>`<button class="card pcard p27c" data-act="y2027"><div class="pcard-top"><span class="cat-ic" style="${tone("violet")}">${ic("calendar",19)}</span><span class="pill" style="${tone("violet")}">Vjen në ${PLAN_YEAR}</span></div><h3>${esc(x[0].length>80?x[0].slice(0,78)+"…":x[0])}</h3><div class="pcard-f"><span>Buxheti ${PLAN_YEAR}${x[2].length>1?` · ${x[2].length} lagje`:""}</span></div></button>`)];
+       return cards.length?`<div class="hscroll pc-scroll">${cards.join("")}</div>`:`<p class="pc-none">Asnjë projekt në punim ose i planifikuar për ${PLAN_YEAR} me emrin e lagjes. Projektet e kaluara janë te Historiku.</p>`})()}
+     </div>
+     ${(()=>{const L=plan27(h.id).sort((a,b)=>b[1]-a[1]);return `<button class="card y27" data-act="y2027"><span class="tag" style="${tone("violet")}">${ic("calendar",15)}Çka vjen në ${PLAN_YEAR}</span>${L.length?`<b class="y27-n"><span data-count="${L.length}">${L.length}</span> projekte të planifikuara</b>${L.slice(0,3).map((x,i)=>`<span class="y27-i" style="--i:${i}">${esc(x[0].length>70?x[0].slice(0,68)+"…":x[0])}</span>`).join("")}`:`<b class="y27-n">Asnjë projekt me emrin e lagjes në buxhetin ${PLAN_YEAR}</b><span class="y27-i">Shiko projektet e mëdha për gjithë qytetin</span>`}</button>`})()}
+     <button class="card inv-card" data-act="tab:invest">
+      <div class="inv-top"><span class="tag" style="${tone("gold")}">${ic("invest",15)}Investime publike</span><span class="muted" style="font-size:13px">nga 2020</span></div>
+      <div class="big" data-count="${h.inv10}">${h.inv10}</div><div class="muted" style="font-size:13px;margin-top:-4px">projekte të Komunës në lagjen tënde</div>
+      <div class="spark" aria-hidden="true">${ser.map((x,i)=>`<i style="--h:${(x/max).toFixed(3)};--i:${i}" class="${i===6?"now":""}"></i>`).join("")}</div>
+      <div class="spark-x"><span>2020</span><span>projekte sipas vitit</span><span>${PLAN_YEAR}</span></div>
+     </button>
     </div>
    </div>
-   <p class="foot">Shifrat në këtë prototip janë ilustruese, sipas konceptit. Në versionin e plotë vijnë nga buxheti i Komunës, e-Prokurimi dhe raportet financiare.</p>
+   <p class="foot">Të dhënat vijnë nga e-Prokurimi, raportet financiare dhe buxheti i Komunës. Çfarë nuk dihet, e themi hapur.</p>
   </div>`;
   v.classList.toggle("animate",anim);if(anim)countUps(v);v.scrollTop=st;
 }
@@ -1803,45 +1963,197 @@ function renderInvest(anim=true){
   <header class="vbar"><div class="vbar-l"></div><div class="vbar-title">Investimet</div><div class="vbar-r"></div></header>
   <div class="vwrap">
    <h1 class="ltitle">Investimet</h1>
-   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button class="hood-chip" data-act="hoodpick:invest">${ic("pin",17)}${h.name}${ic("down",15)}</button><button class="hood-chip" data-act="summary">${ic("invest",17)}Përmbledhja</button><button class="hood-chip" data-act="objects">${ic("book",17)}Objektet</button><button class="hood-chip" data-act="cmp">${ic("compare",17)}Krahaso</button><button class="hood-chip" data-act="psearch">${ic("search",17)}Kërko</button><button class="hood-chip" data-act="guide">${ic("doc",17)}Si lexohet</button></div>
+   <button class="inv-hood" data-act="hoodpick:invest" aria-label="Lagjja: ${h.name}. Prek për ta ndryshuar">${ic("pin",20)}<span><small>Lagjja</small><b>${h.name}</b></span>${ic("down",16)}</button>
+   <nav class="inv-tiles" aria-label="Pjesët e Investimeve">${[["summary","invest","Përmbledhja"],["objects","book","Objektet"],["buxhet","invest","Buxheti"],["cmp","compare","Krahaso"],["psearch","search","Kërko"],["guide","doc","Si lexohet"]].map(([a,i,l],k)=>`<button class="inv-tile" style="--i:${k}" data-act="${a}"><span>${ic(i,22)}</span>${l}</button>`).join("")}</nav>
    <div class="inv-grid">
     <div class="card chart-card">
-     <div class="cc-top"><div><small>Investime sipas tenderëve (KRPP), 2020–2025</small><div class="big">€${compact(h.inv10)}</div></div></div>
-     <div class="bars ${I.year!=="all"?"sel":""}">${ser.map((x,i)=>`<button class="bar ${I.year==2020+i?"on":""}" data-act="ybar:${2020+i}" style="--h:${(x/max).toFixed(3)};--i:${i}" aria-label="${2020+i}: ${eur(x)}"><span class="tip">€${compact(x)}</span><i></i></button>`).join("")}</div>
-     <div class="bars-x">${ser.map((_,i)=>`<span>${String(2020+i).slice(2)}</span>`).join("")}</div>
+     <div class="cc-top"><div><h2 class="cc-t">Sa projekte u nisën çdo vit</h2><div class="cc-n"><span class="big" data-count="${h.inv10}">${h.inv10}</span><span>projekte nga 2020 në ${h.name}</span></div><small>Shtylla e ${PLAN_YEAR} tregon projektet e planifikuara. Prek një shtyllë për të parë vetëm atë vit.</small></div></div>
+     <div class="bars ${I.year!=="all"?"sel":""}" role="group" aria-label="Projekte sipas vitit">${ser.map((x,i)=>`<button class="bar ${I.year==2020+i?"on":""} ${i===7?"plan":""}" data-act="ybar:${2020+i}" style="--h:${(x/max).toFixed(3)};--i:${i}" aria-pressed="${I.year==2020+i}" aria-label="Viti ${2020+i}: ${x} ${x===1?"projekt":"projekte"}${i===7?" të planifikuara":""}"><span class="val">${x}</span><i></i></button>`).join("")}</div>
+     <div class="bars-x" aria-hidden="true">${ser.map((_,i)=>`<span>${2020+i}</span>`).join("")}</div>
     </div>
     <div class="card funnel">
-     <h3>Nga tenderi te kontrata</h3><p>${fl.length} projekte, ${yr}${I.cat!=="all"?", "+CATS[I.cat].l.toLowerCase():""}</p>
-     ${F.plan?fn.map(([l,val,c],i)=>`<div class="fn-row"><span>${l}</span><b>${eur(val)}</b><div class="fn-bar"><i style="--w:${(val/F.plan).toFixed(3)};--c:var(--${c});--i:${i}"></i></div></div>`).join(""):`<p style="margin:0 0 12px;color:var(--ink-2)">Nuk ka projekte të listuara për këtë zgjedhje.</p>`}
+     <h3>Statusi i projekteve</h3><p>${fl.length} projekte${fl.some(p=>stage(p)==="anuluar")?" (përfshirë të anuluarat)":""}, ${yr}${I.cat!=="all"?", "+CATS[I.cat].l.toLowerCase():""}</p>
+     ${fl.length?["punim","tender","perfunduar","panjohur","anuluar"].map((k,i)=>{const n=fl.filter(p=>stage(p)===k).length;return `<div class="fn-row"><span>${STG[k][0]}</span><b>${n}</b><div class="fn-bar"><i style="--w:${(n/fl.length).toFixed(3)};--c:var(--${STG[k][2]});--i:${i}"></i></div></div>`}).join(""):`<p style="margin:0 0 12px;color:var(--ink-2)">Nuk ka projekte me tender ose kontratë për këtë zgjedhje.</p>`}
     </div>
    </div>
-   ${(()=>{const ok=CITY.filter(c=>!c.x),t=ok.reduce((a,c)=>a+c.v,0);return `<button class="card city-btn" data-act="citylist"><span class="cat-ic" style="${tone("blue")}">${ic("invest",20)}</span><span><b>Investime në nivel qyteti</b><small>${ok.length} tenderë pa lagje të caktuar · ${eur(t)}</small></span>${ic("chev",18)}</button>`})()}
+   ${(()=>{const ok=CITY.filter(c=>!c.x),t=ok.reduce((a,c)=>a+c.v,0);return `<button class="card city-btn" data-act="citylist"><span class="cat-ic" style="${tone("blue")}">${ic("invest",20)}</span><span><b>Investime në nivel qyteti</b><small>${ok.length} tenderë pa lagje të caktuar</small></span>${ic("chev",18)}</button>`})()}
    <div class="filters">
-    <div class="chips">${[["all","Të gjitha vitet"],["2025","2025"],["2024","2024"],["2023","2023"],["2022","2022"]].map(([k,l])=>`<button class="chip ${String(I.year)===k?"on":""}" data-act="year:${k}">${l}</button>`).join("")}</div>
+    <div class="chips">${[["all","Të gjitha vitet"],...[2027,2026,2025,2024,2023,2022,2021,2020].map(y=>[String(y),String(y)])].map(([k,l])=>`<button class="chip ${String(I.year)===k?"on":""}" data-act="year:${k}">${l}</button>`).join("")}</div>
     <div class="chips"><button class="chip ${I.cat==="all"?"on":""}" data-act="icat:all">Të gjitha kategoritë</button>${Object.entries(CATS).map(([k,c])=>`<button class="chip ${I.cat===k?"on":""}" data-act="icat:${k}">${ic(c.i,15)}${c.l}</button>`).join("")}</div>
     <div class="chips"><button class="chip ${I.st==="all"?"on":""}" data-act="ist:all">Të gjitha</button>${Object.entries(STG).map(([k,[l]])=>`<button class="chip ${I.st===k?"on":""}" data-act="ist:${k}">${l} <b style="opacity:.6">${fl.filter(p=>stage(p)===k).length}</b></button>`).join("")}</div>
    </div>
-   <div class="plist">${(list.length||capItems(h.id).length||plan27(h.id).length)?(I.st==="all"?Object.entries(STG).map(([k,[l,d,c]])=>{const L=list.filter(p=>stage(p)===k),X=(I.year==="all"&&I.cat==="all")?capItems(h.id).filter(x=>x.st===k):[],Y=(k==="tender"&&I.year==="all"&&I.cat==="all")?plan27(h.id):[];if(!L.length&&!X.length&&!Y.length)return "";const body=L.map(prow).join("")+X.map(crow).join("")+Y.map(p27row).join("");return (k==="anuluar"||k==="panjohur")?`<details class="stg"><summary><span class="stg-dot" style="background:var(--${c})"></span>${l} <b>${L.length}</b><small>${d}</small></summary>${body}</details>`:`<div class="stg"><h3><span class="stg-dot" style="background:var(--${c})"></span>${l} <b>${L.length+X.length+Y.length}</b></h3><small>${d}</small></div>${body}`}).join(""):list.map(prow).join("")):`<div class="card empty">${ic("doc",28)}<p>Nuk ka projekte me këto filtra${I.year!=="all"&&I.year<2025?`. Të dhënat për ${I.year} do të importohen nga raportet vjetore financiare`:""}.</p><button class="btn ghost sm" data-act="clearf">Pastro filtrat</button></div>`}</div>
-   <p class="foot">Dallojmë buxhetin e planifikuar, vlerën e kontratës, shumën e paguar dhe realizimin fizik, sepse rrallë janë të njëjta.</p>
+   <div class="plist">${(list.length||capItems(h.id).length||plan27(h.id).length)?(I.st==="all"?Object.entries(STG).map(([k,[l,d,c]])=>{const L=list.filter(p=>stage(p)===k),X=I.cat==="all"?capItems(h.id).filter(x=>x.st===k&&(I.year==="all"||x.years.includes(String(I.year)))):[],Y=(k==="tender"&&(I.year==="all"||I.year==PLAN_YEAR)&&I.cat==="all")?plan27(h.id):[];if(!L.length&&!X.length&&!Y.length)return "";const body=L.map(prow).join("")+X.map(crow).join("")+Y.map(p27row).join("");return (k==="anuluar"||k==="panjohur")?`<details class="stg"><summary><span class="stg-dot" style="background:var(--${c})"></span>${l} <b>${L.length}</b><small>${d}</small></summary>${body}</details>`:`<div class="stg"><h3><span class="stg-dot" style="background:var(--${c})"></span>${l} <b>${L.length+X.length+Y.length}</b></h3><small>${d}</small></div>${body}`}).join(""):list.map(prow).join("")):`<div class="card empty">${ic("doc",28)}<p>Nuk ka projekte me këto filtra${I.year!=="all"&&I.year<2025?`. Të dhënat për ${I.year} do të importohen nga raportet vjetore financiare`:""}.</p><button class="btn ghost sm" data-act="clearf">Pastro filtrat</button></div>`}</div>
+   <p class="foot">Tregojmë vetëm projektet e Komunës me burim publik. Viti ${PLAN_YEAR} përfshin projektet e planifikuara në buxhet.</p>
   </div>`;
-  v.classList.toggle("animate",anim);v.scrollTop=st;
+  v.classList.toggle("animate",anim);if(anim)countUps(v);v.scrollTop=st;
 }
 const sumP=(p,k)=>[p,...(p.rel||[])].filter(x=>!x.fail).reduce((a,x)=>a+(x[k]||0),0);
 const yrsP=p=>[...new Set([p.y,...(p.rel||[]).map(r=>r.y)])].sort().join(" / ");
 const NTN={B05:"Shpallja e tenderit",B08:"Vendimi për dhënien e kontratës",B52:"Nënshkrimi i kontratës",B10:"Anulimi i tenderit",B11:"Anulimi i dhënies së kontratës",B54:"Korrigjim i njoftimit",B58:"Vendim pas ankesës",B06:"Konkurs projektimi",B09:"Rezultatet e konkursit"};
+/* Kompresimi i fotos në pajisje: max 1280px, WebP (ose JPEG ku WebP s'mbështetet), pa metadata */
+async function compressPhoto(file,max=1280,q=.7){
+  let bmp;try{bmp=await createImageBitmap(file,{imageOrientation:"from-image"})}catch(e){bmp=await new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=URL.createObjectURL(file)})}
+  const W=bmp.width,H=bmp.height,k=Math.min(1,max/Math.max(W,H)),w=Math.round(W*k),h=Math.round(H*k);
+  const c=document.createElement("canvas");c.width=w;c.height=h;c.getContext("2d").drawImage(bmp,0,0,w,h);
+  const tb=(t,qq)=>new Promise(r=>c.toBlob(r,t,qq));let t="image/webp",b=await tb(t,q);if(!b||b.type!=="image/webp"){t="image/jpeg";q=.72;b=await tb(t,q)}while(b&&b.size>200*1024&&q>.32){q-=.08;b=await tb(t,q)}
+  return{blob:b,url:URL.createObjectURL(b),w,h,W,H,size:b.size,orig:file.size,type:b.type.split("/")[1].toUpperCase()}}
+const kb=n=>n>=1048576?(n/1048576).toFixed(1)+" MB":Math.round(n/1024)+" KB";
+const FIELD=[["nuk","Nuk ka filluar","grey"],["po","Po punohet","gold"],["kryer","Ka përfunduar","green"]];
+function voteHTML(p){const v=S.pv[p.id]||0,fd=S.field[p.id]||"";
+  return `<div class="card vote" data-vote="${p.id}">
+    <div><h3>A të duhet ky projekt?</h3></div>
+    <div class="vrow"><button class="vbtn ${v===1?"on":""}" style="--c:var(--green)" data-act="pv:${p.id}|1" aria-pressed="${v===1}">👍 Po</button><button class="vbtn ${v===-1?"on":""}" style="--c:var(--coral)" data-act="pv:${p.id}|-1" aria-pressed="${v===-1}">👎 Jo</button></div>
+    ${signed(p)&&!p.fail?`<div><h3>Çka sheh në terren?</h3></div>
+    <div class="vrow">${FIELD.map(([k,l,c])=>`<button class="vbtn sm ${fd===k?"on":""}" style="--c:var(--${c})" data-act="fd:${p.id}|${k}" aria-pressed="${fd===k}">${l}</button>`).join("")}</div>
+    <div class="ptest" id="ptest"><label class="vbtn sm" style="flex:none">${ic("camera",16)} Provo një foto<input type="file" accept="image/*" id="ptIn" class="sr"></label><div id="ptOut"></div></div>`:""}
+    <small>Mendimi i banorëve, jo informacion zyrtar. Tani vota ruhet vetëm në telefonin tënd. Numrat e të gjithë banorëve do të shfaqen kur të lidhet serveri. Fotoja është vetëm provë: kompresohet në telefon dhe nuk dërgohet askund.</small>
+  </div>`}
+function bindPhotoTest(root){const i=$("#ptIn",root);if(!i)return;i.addEventListener("change",async e=>{const f=e.target.files&&e.target.files[0];if(!f)return;const o=$("#ptOut",root);o.innerHTML=`<small>Po kompresohet…</small>`;
+  try{const r=await compressPhoto(f),u0=URL.createObjectURL(f);o.innerHTML=`<div class="cmp"><figure><img src="${u0}" alt="Origjinali"><figcaption>Origjinali: ${kb(r.orig)} · ${r.W}×${r.H}</figcaption></figure><figure><img src="${r.url}" alt="E kompresuar"><figcaption>E kompresuar: ${kb(r.size)} · ${r.w}×${r.h} · ${r.type}</figcaption></figure></div><small><b>${Math.max(1,Math.round(r.orig/r.size))}× më e vogël.</b> Me këtë madhësi, 50,000 foto në muaj zënë rreth ${(r.size*5e4/1073741824).toFixed(1)} GB. Vendndodhja GPS dhe të dhënat e telefonit janë hequr.</small>`}
+  catch(er){o.innerHTML=`<small>Kjo foto nuk mund të lexohej. Provo një foto JPEG ose PNG.</small>`}})}
+const CHECKED="3 dhjetor 2026";
+const telHref=n=>"tel:"+String(n).replace(/[^\d+]/g,"");
+const GSRC={
+ fcdo:["GOV.UK, Kosovo: Getting help (përditësuar 23.09.2026)","https://www.gov.uk/foreign-travel-advice/kosovo/getting-help"],
+ tk:["Telekomi i Kosovës, Numrat e rëndësishëm","https://kosovotelecom.com/?p=2606"],
+ osce:["OSBE, fletëpalosja për viktimat e dhunës në familje","https://www.osce.org/files/f/documents/2/3/484391.pdf"],
+ eulex:["EULEX, fletëpalosja për dhunën në familje","https://www.eulex-kosovo.eu/eul/repository/docs/9009-Leaflet.pdf"],
+ shskuk:["ShSKUK, Kontakt","https://shskuk.rks-gov.net/kontakt/"],
+ shskukE:["ShSKUK, Shërbimet emergjente","https://shskuk.rks-gov.net/sherbimet-emergjente/"],
+ kru:["KRU Prishtina, faqja zyrtare","https://kru-prishtina.com"],
+ keds:["KEDS, faqja zyrtare","https://keds-energy.com"],
+ kesco:["KESCO, faqja zyrtare","https://kesco-energy.com"],
+ termokos:["Termokos, faqja zyrtare","https://termokos.org"],
+ koha:["Koha, Shtrenjtohen biletat e autobusëve në Prishtinë","https://www.koha.net/en/arberi/shtrenjtohen-biletat-e-autobuseve-ne-prishtine"],
+ trainkos:["Trainkos, Kontakti","https://www.trainkos.com/contactus"],
+ parking:["Periskopi, Prishtina Parking rinis punën (shtator 2025)","https://periskopi.com/en/2025/9/pristina-parking-resumes-rules-payment-fines-lawyers-concerned-citizens"],
+ kontakt:["Prishtina Online, Kontakti","https://prishtinaonline.com/kontakti"],
+ zgjedhje:["Prishtina Insight, balotazhi 9.11.2025","https://prishtinainsight.com/kosovo-elects-mayors-in-18-runoffs/"],
+ mpb:["MPB, Procedura për pajisje me letërnjoftim","https://mpb.rks-gov.net/f/42"],
+ cert:["Komuna e Prishtinës, Dokumentacioni për certifikata (PDF)","https://www.prishtinaonline.com/uploads/dokumentacioni_i_nevojshem_per_certifikata.pdf"],
+ tatimi:["Komuna e Prishtinës, Plani i punës 2026, Tatimi në pronë (PDF)","https://prishtinaonline.com/uploads/plani_i_punes_i_vitit_2026_-_sektori_i_tatimit_ne_prone.pdf"],
+ b26:["Raporti financiar buxhetor janar–mars 2026 (PDF)","https://prishtina.rks-gov.net/wp-content/uploads/2026/04/1.Raporti-financiar-buxhetor-i-Komunes-se-Prishtines-janar-mars-2026-TM-1-L.pdf"],
+ b25:["Raporti financiar buxhetor 2025 (PDF)","https://prishtina.rks-gov.net/wp-content/uploads/2026/03/Raporti-Financiar-Buxhetor-i-Komunes-se-Prishtines-per-periudhen-1-Janar-31-Dhjetor-2025.pdf"],
+ ask:["Telegrafi, rezultatet preliminare të ASK-së (12.07.2024)","https://telegrafi.com/rajoni-prishtines-nga-regjistrimi-popullsise-2024-arrin-shifren-e-507443-banoreve-prishtina-ka-227154-banore/"],
+ open:["Open Data Prishtina","https://opendata.prishtinaonline.com/dataset/bashkesitelokale"],
+};
+const GUIDE=[
+ {id:"emergj",t:"Emergjenca",i:"alert",c:"coral",items:[
+  {n:"Numrat e emergjencës",d:"Thirrje falas, 24 orë në ditë.",tel:[["112","Emergjenca"],["192","Policia"],["193","Zjarrfikësit"],["194","Ambulanca"]],src:["fcdo","tk"]},
+  {n:"Dhuna në familje",d:"Policia e Kosovës pranon raportime 24/7. Mund të përdoret edhe aplikacioni \"Lajmëro Policinë\".",tel:[["0800 19999","Policia, falas"],["192","Policia"]],src:["osce"]},
+  {n:"Ndihmë për viktimat",d:"Linja falas e Zyrës për Mbrojtje dhe Ndihmë Viktimave, e hapur 24/7.",tel:[["0800 11 112","Falas"]],src:["eulex"]},
+ ]},
+ {id:"shendet",t:"Shëndetësia",i:"cross",c:"rose",items:[
+  {n:"QKUK, Klinika Emergjente",d:"Shërbimi Spitalor dhe Klinik Universitar i Kosovës. Hapur 24/7.",tel:[["038 500 600","Centrali dhe emergjenca"]],addr:"Lagjja e Spitalit, 10000 Prishtinë",web:[["https://shskuk.rks-gov.net","shskuk.rks-gov.net"]],src:["shskuk","shskukE"]},
+  {n:"Qendra e Shëndetit Mendor në Bashkësi",d:"Qendra e Prishtinës, pjesë e ShSKUK-së.",tel:[["038 542 195",""],["038 542 199",""]],addr:"Rr. \"Henry Dunant\", Prishtinë",src:["shskuk"]},
+ ]},
+ {id:"sherb",t:"Uji, rryma, ngrohja",i:"drop",c:"sky",items:[
+  {id:"kru",n:"KRU \"Prishtina\" (uji dhe kanalizimi)",d:"Rrjedhjet e ujit raportohen në faqen zyrtare ose në aplikacionin eKrup. Ndërprerjet e ujit publikohen në kohë reale.",tel:[["080090009","Numri në faqen zyrtare"]],web:[["https://kru-prishtina.com/raporto-rrjedhjet/","Raporto rrjedhje"],["https://kru-prishtina.com/nderprerjet-e-ujit/","Ndërprerjet e ujit"]],src:["kru"]},
+  {id:"keds",n:"KEDS (rrjeti i rrymës)",d:"Defektet dhe ndërprerjet e rrymës. Harta tregon ndërprerjet aktuale.",tel:[["0800 791 00","Qendra e thirrjeve"]],web:[["https://outage.keds-energy.com/","Harta e ndërprerjeve"]],src:["keds"]},
+  {n:"KESCO (faturat e rrymës)",d:"Faturat dhe pagesat online përmes portalit eKesco.",web:[["https://fatura.kesco-energy.com/auth/login","eKesco"]],mail:"info@kesco-energy.com",src:["kesco"]},
+  {n:"Termokos (ngrohja qendrore)",d:"Sezoni i ngrohjes: 15 tetor deri 15 prill. Në raste të jashtëzakonshme zgjatet nga 1 tetori deri 30 prill.",tel:[["044 966 150","Shërbimi për klientë"]],hrs:"E hënë deri të premte, 08:00–16:00",mail:"info@termokos.org",src:["termokos"]},
+ ]},
+ {id:"transport",t:"Transporti dhe parkimi",i:"bus",c:"blue",items:[
+  {n:"Autobusi urban (Trafiku Urban)",d:"Çmimet nga 1 korriku 2026. Biletat digjitale paguhen përmes aplikacionit të Trafikut Urban.",kv:[["Biletë e vetme, me para në dorë","€0,80"],["Biletë e vetme, digjitale","€0,60"],["Biletë ditore, me para në dorë","€1,20"],["Biletë ditore, digjitale","€1,00"]],src:["koha"]},
+  {n:"Trainkos (treni)",d:"Hekurudhat e Kosovës.",tel:[["038 606 839","Linja kryesore"]],addr:"Rr. Salih Puçolli, Fushë Kosovë",web:[["https://www.trainkos.com/timetable","Orari i trenave"]],src:["trainkos"]},
+  {n:"Prishtina Parking",d:"Parkimi publik paguhet me SMS, me aplikacion ose me biletë. Gjobat janë €30–100 dhe përgjysmohen nëse paguhen brenda 15 ditëve.",src:["parking"]},
+ ]},
+ {id:"komuna",t:"Komuna",i:"invest",c:"violet",items:[
+  {id:"komuna",n:"Komuna e Prishtinës",d:"Për probleme komunale (rrugë, ndriçim, mbeturina) Komuna ka dy linja falas.",tel:[["0800 1 22 33","Linjë falas"],["0800 1 22 44","Linjë falas"],["038 230 900","Centrali"]],addr:"Rr. UÇK 2, 10000 Prishtinë",web:[["https://prishtina.rks-gov.net","prishtina.rks-gov.net"]],src:["kontakt"]},
+  {n:"Kryetari i Komunës",d:"Përparim Rama (LDK), rizgjedhur në balotazhin e 9 nëntorit 2025 me 51,54% të votave (rezultat preliminar i KQZ-së).",src:["zgjedhje"]},
+  {n:"Kuvendi i Kryeqytetit",d:"Materialet e mbledhjeve publikohen si PDF në faqen zyrtare të Komunës.",web:[["https://prishtina.rks-gov.net","prishtina.rks-gov.net"]],src:["kontakt"]},
+ ]},
+ {id:"dok",t:"Dokumentet",i:"doc",c:"gold",items:[
+  {n:"Letërnjoftimi",d:"Aplikohet personalisht. Të miturit 16–18 vjeç vijnë me prind ose kujdestar. Për letërnjoftim të humbur ose të vjedhur duhet raporti i policisë.",kv:[["Procedurë e rregullt, brenda 15 ditëve","€10"],["Pensionistët","€5"],["Procedurë e shpejtë, brenda 72 orëve","€10 + €50"]],src:["mpb"]},
+  {n:"Certifikatat e gjendjes civile",d:"Merren në Zyrën e Gjendjes Civile ose shkarkohen online në eKosova.",kv:[["Lindja, kurorëzimi, statusi martesor, shtetësia, vendbanimi, vdekja","€1"],["Certifikata e bashkësisë familjare","€2"],["Vërtetim vendqëndrimi (vetëm në bashkësitë lokale)","€3"]],web:[["https://ekosova.rks-gov.net","eKosova"]],src:["cert"]},
+  {n:"Tatimi në pronë",d:"Fatura shkarkohet në eKosova, dërgohet me postë në adresën kryesore, ose merret në bashkësitë lokale dhe në sportelet e Komunës. Pagesa bëhet edhe online.",web:[["https://ekosova.rks-gov.net","eKosova"]],src:["tatimi"]},
+ ]},
+ {id:"transp",t:"Transparenca",i:"invest",c:"green",items:[
+  {n:"Të dhëna të hapura",d:"Portali i të dhënave të hapura të Prishtinës, me listën e kryetarëve dhe këshillave të bashkësive lokale.",web:[["https://opendata.prishtinaonline.com","Open Data Prishtina"]],src:["open"]},
+ ]},
+];
+
+const guideItem=id=>{for(const s of GUIDE)for(const it of s.items)if(it.id===id)return it};
+const RCONTACT={rruge:"komuna",ndricim:"komuna",mbeturina:"komuna",kanalizim:"kru",gjelber:"komuna",tjeter:"komuna"};
+const telBtn=([n,l])=>`<a class="tel" href="${telHref(n)}">${ic("phone",16)}<span>${esc(n)}${l?` <small>${esc(l)}</small>`:""}</span></a>`;
+function contactHTML(cat,text){const it=guideItem(RCONTACT[cat]);return it&&it.tel?`<div class="urgent">${ic("phone",20)}<div><b>${esc(it.n)}</b>${text}</div>${telBtn([it.tel[0][0],""])}</div>`:""}
+function guideItemHTML(it){return `<article class="card citem"><h3>${esc(it.n)}</h3>${it.d?`<p>${esc(it.d)}</p>`:""}
+  ${it.kv?`<div class="kv">${it.kv.map(([k,v])=>`<span>${esc(k)}</span><b>${esc(v)}</b>`).join("")}</div>`:""}
+  ${it.addr||it.hrs||it.mail?`<div class="ci-rows">${it.addr?`<div class="ci-row">${ic("pin",17)}<span>${esc(it.addr)}</span></div>`:""}${it.hrs?`<div class="ci-row">${ic("clock",17)}<span>${esc(it.hrs)}</span></div>`:""}${it.mail?`<div class="ci-row">${ic("send",17)}<span>${esc(it.mail)}</span></div>`:""}</div>`:""}
+  ${it.tel||it.web?`<div class="ci-acts">${(it.tel||[]).map(telBtn).join("")}${(it.web||[]).map(([u,l])=>`<a class="lnk" href="${esc(u)}" target="_blank" rel="noopener">${ic("ext",15)}${esc(l)}</a>`).join("")}</div>`:""}
+  <small class="srcline">Burimi: ${it.src.map(k=>`<a href="${esc(GSRC[k][1])}" target="_blank" rel="noopener">${esc(GSRC[k][0])}</a>`).join("; ")}. Kontrolluar më ${CHECKED}.</small></article>`}
+const SOSN=[["112","Emergjenca"],["192","Policia"],["193","Zjarrfikësit"],["194","Ambulanca"]];
+function renderGuide(q=""){const box=$("#citySecs");if(!box)return;const n=norm(q.trim());
+  const secs=GUIDE.map(s=>({...s,items:s.items.filter(it=>!n||norm([s.t,it.n,it.d,it.addr,(it.tel||[]).map(t=>t.join(" ")).join(" "),(it.kv||[]).flat().join(" ")].join(" ")).includes(n))})).filter(s=>s.items.length);
+  box.innerHTML=secs.length?secs.map(s=>`<section class="csec" id="cs-${s.id}"><h2><span class="cat-ic" style="${tone(s.c)}">${ic(s.i,18)}</span>${s.t}</h2>
+    ${s.id==="emergj"&&!n?`<div class="ctile-g" style="margin-bottom:10px">${SOSN.map(([x,l],i)=>`<a class="ctile" style="--i:${i}" href="tel:${x}"><span class="cat-ic" style="${tone("coral")}">${ic("phone",19)}</span><span><b>${x}</b><span>${l}</span></span></a>`).join("")}</div>`:""}
+    <div class="citems">${s.items.filter(it=>!(s.id==="emergj"&&!n&&it.tel&&it.tel[0][0]==="112")).map(guideItemHTML).join("")}</div></section>`).join(""):`<p class="nores">Asgjë për "${esc(q)}". Provo një fjalë tjetër, p.sh. "ujë" ose "letërnjoftim".</p>`}
+function openSOS(){const E=GUIDE.find(g=>g.id==="emergj"),H=GUIDE.find(g=>g.id==="shendet"),xtra=[...E.items.filter(it=>!(it.tel&&it.tel[0][0]==="112")),H.items[0]];
+  openScreen({title:"Emergjenca",body:`<div style="padding:0 16px 24px"><p class="hint" style="margin:0 4px 14px">Thirrje falas, 24 orë në ditë. Prek numrin për të thirrur.</p>
+  <div class="sos-sq">${SOSN.map(([n,l],i)=>`<a href="tel:${n}" style="--i:${i}">${ic(["alert","shield","bolt","cross"][i],26)}<b>${n}</b><span>${l}</span></a>`).join("")}</div>
+  <div class="citems" style="margin-top:16px">${xtra.map(guideItemHTML).join("")}</div>
+  <button class="btn ghost block" style="margin-top:16px" data-act="udh">${ic("pin",18)}Udhëzuesi i Prishtinës</button></div>`})}
+const dfmt=d=>{const[y,m,dd]=d.split("-");return `${+dd}.${m}.${y}`};
+const newsRow=(x,i)=>`<a class="nrow2" style="--i:${i}" href="${esc(x.u)}" target="_blank" rel="noopener"><time>${dfmt(x.d)}${x.s?` · ${esc(x.s)}`:""}</time><span>${esc(x.t)}</span>${ic("ext",15)}</a>`;
+const ymd=o=>{const d=new Date();d.setDate(d.getDate()+o);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const rday=d=>d===ymd(0)?"Sot":d===ymd(-1)?"Dje":dfmt(d);
+/* Trafiku Urban: vijat dhe oraret zyrtare (https://trafikurban-pr.com/2022/orari-dhe-linjat/, kontrolluar 4.12.2026).
+   Oraret publikohen nga operatori si fotografi, prandaj nuk i kopjojmë në tekst: hapen drejt nga burimi zyrtar. */
+const BUS_SRC="https://trafikurban-pr.com/2022/orari-dhe-linjat/",BUS_IMG="https://trafikurban-pr.com/2022/wp-content/uploads/2026/07/";
+const BUS=[["1","Bregu i Diellit – Fushë Kosovë","Linja-1-1-scaled.png","Linja-1-2-scaled.png"],["1A","Stacioni i Autobusëve, Prishtinë → Aeroport","Linja-1A-scaled.png","Linja-1A-1-scaled.png"],["3","Rrethi i Matit – fshati Bardhosh","Linja-3-scaled.png","Linja-3-1-scaled.png"],["3B","Bërnicë e Ulët → Rrethi i Matit","Linja-3B-scaled.png","Linja-3B-1-scaled.png"],["3C","Sinidoll – Bregu i Diellit","Linja-3C-scaled.png","Linja-3C-1-scaled.png"],["4","Lagjja Mat – Parku i Gërmisë","Linja-4-scaled.png","Linja-4-1-scaled.png"],["7C","Kalabri – Qendër – Kalabri","Linja-7C-scaled.png","Linja-7C-1-scaled.png"],["15","Prishtinë → Keçekollë → Prapashticë","Linja-15-5-scaled.png","Linja-15-6-scaled.png"],["19","Kishnicë – Graçanicë – Prishtinë","Linja-19-2-scaled.png","Linja-19-vikend-2026.png"]];
+let BUSV={l:"7C",d:"w"};
+function busImgHTML(){const b=BUS.find(x=>x[0]===BUSV.l),f=BUSV.d==="w"?b[2]:b[3];
+  return `<div class="bus-img"><img src="${BUS_IMG}${f}" alt="Orari zyrtar i linjës ${b[0]}" loading="lazy" onerror="this.parentNode.classList.add('bad')"><p class="bus-bad">Fotografia e orarit nuk u hap. Shiko orarin te burimi zyrtar.</p></div>`}
+function busTopHTML(){const b=BUS.find(x=>x[0]===BUSV.l);return `<div class="bus-top"><span class="bus-n">${b[0]}</span><span><b>Linja ${b[0]}</b><small>${b[1]}</small></span></div>${seg("busd",[["w","Ditët e punës"],["v","Vikend dhe festat"]],BUSV.d)}`}
+function openBusLine(l,d){BUSV={l,d:d||"w"};openScreen({title:"Orari i linjës "+l,body:`<div style="padding:0 16px 24px"><div id="busBox">${busTopHTML()}<div id="busImg" style="margin-top:12px">${busImgHTML()}</div></div>
+  <p class="note" style="margin:12px 4px 0">Fotografia është orari zyrtar i Trafikut Urban Prishtinë. Shtyp mbi të për ta zmadhuar ose rrëshqit anash. Në orar shihen nisjet dhe stacionet.</p>
+  <a class="btn ghost block" style="margin-top:14px" href="${BUS_SRC}" target="_blank" rel="noopener">${ic("ext",16)}Hap orarin te Trafiku Urban</a></div>`})}
+function openBus(){const N=LAJME.filter(x=>x.z&&/transport|autobus|linj|itinerar/i.test(x.t)).slice(0,3);
+  openScreen({title:"Autobusët",body:`<div style="padding:0 16px 24px"><p class="hint" style="margin:0 4px 12px">Linjat urbane të Trafikut Urban Prishtinë dhe oraret e tyre zyrtare. Zgjidh linjën për të parë nisjet dhe stacionet.</p>
+  ${N.length?`<div class="card kom-card" style="margin-bottom:12px"><div class="inv-top"><span class="tag" style="${tone("gold")}">${ic("alert",15)}Njoftime për ndryshime</span></div><div class="kom-list">${N.map((x,i)=>komRow(x,i)).join("")}</div></div>`:""}
+  <div class="bus-list">${BUS.map(([n,r],i)=>`<button class="bus-row" style="--i:${i}" data-act="busl:${n}"><span class="bus-n">${n}</span><span><b>${r}</b><small>Orari i nisjeve dhe stacionet</small></span>${ic("chev",16)}</button>`).join("")}</div>
+  <p class="note" style="margin:12px 4px 0">Burimi: <a href="${BUS_SRC}" target="_blank" rel="noopener">trafikurban-pr.com</a>, kontrolluar më 4.12.2026. Linjat dhe oraret mund të ndryshojnë, ndaj para udhëtimit shiko edhe njoftimet e Komunës.</p></div>`})}
+const MON=["Jan","Shk","Mar","Pri","Maj","Qer","Kor","Gus","Sht","Tet","Nën","Dhj"];
+const MEDIA_N=()=>LAJME.filter(x=>!x.z);
+const KOM_N=()=>LAJME.filter(x=>x.z&&!/kuvend|test me shkrim|procesverbal|materialet/i.test(x.t));
+const srcHue=n=>[...n].reduce((a,c)=>a+c.charCodeAt(0),0)%360;
+const mediaRow=(x,i)=>`<a class="mrow" style="--i:${i};--h:${srcHue(x.s)}" href="${esc(x.u)}" target="_blank" rel="noopener"><span class="msrc">${esc(x.s)}</span><span class="mt">${esc(x.t)}</span><time>${rday(x.d)}${x.h?" · ora "+x.h:""}</time></a>`;
+const komRow=(x,i)=>{const[y,m,d]=x.d.split("-");return `<a class="krow" style="--i:${i}" href="${esc(x.u)}" target="_blank" rel="noopener"><span class="kdate"><b>${+d}</b><small>${MON[+m-1]}</small></span><span class="kt">${esc(x.t)}${x.h?`<small class="kh">${rday(x.d)}, ora ${x.h}</small>`:""}</span>${ic("ext",15)}</a>`};
+let NT="media";
+function newsBody(){const L=NT==="media"?MEDIA_N():KOM_N();return `${seg("ntab",[["media","Nga mediat"],["komuna","Nga Komuna"]],NT)}
+  <div class="card ${NT==="media"?"media-card":"kom-card"}" style="margin-top:12px">${L.length?(NT==="media"?L.map(mediaRow).join(""):`<div class="kom-list">${L.map(komRow).join("")}</div>`):`<p class="muted" style="padding:14px 0">${NT==="media"?"Ende pa tituj për Prishtinën.":"Ende pa njoftime."}</p>`}</div>
+  <p class="note" style="margin:12px 4px 0">${NT==="media"?"Media: KALLXO.com, Klan Kosova, Nacionale, ATV, Vox Kosova, Koha. Merren titujt që përmendin Prishtinën, pa kronikë të zezë (aksidente, krime, gjykata). Sipas Ligjit Nr. 08/L-205 (nenet 6 dhe 76), vetëm titulli dhe lidhja, së paku 12 orë pas publikimit.":"Njoftimet për publikun nga faqja zyrtare e Komunës së Prishtinës. Njoftimet e Kuvendit janë te ekrani i Kuvendit."} Përditësuar më ${dfmt(LAJME_AT)}.</p>`}
+function openNews(tab){NT=tab||"media";openScreen({title:"Të rejat në Prishtinë",body:`<div style="padding:0 16px 24px" id="newsBox">${newsBody()}</div>`})}
+function openKuvend(){const K=LAJME.filter(x=>/kuvend/i.test(x.t));const lk=[["Materialet e mbledhjeve","https://prishtina.rks-gov.net/materialet-percjellese-te-seancave-te-kuvendit-te-kryeqytetit/"],["Vendimet e Kuvendit","https://prishtina.rks-gov.net/vendimet-kuvendi/"],["Shiko mbledhjen online","https://prishtina.rks-gov.net/shiko-online-mbledhjen-e-kuvendit-te-komunes/"],["Video-incizimet e mbledhjeve","https://prishtina.rks-gov.net/videoincizimet-e-mbledhjeve-te-kuvendit-komunal/"]];
+  openScreen({title:"Kuvendi i Komunës",body:`<div style="padding:0 16px 24px"><p class="hint" style="margin:0 4px 12px">Dokumentet zyrtare të Kuvendit të Kryeqytetit. Lidhjet hapen në faqen e Komunës; ne nuk i përmbledhim, që të mos ketë interpretim.</p>
+  <div class="card" style="padding:4px 14px">${lk.map(([l,u])=>`<a class="nrow2" href="${u}" target="_blank" rel="noopener"><span>${l}</span>${ic("ext",15)}</a>`).join("")}</div>
+  ${K.length?`<div class="sec" style="margin:22px 4px 10px"><h2>Njoftimet e fundit për Kuvendin</h2></div><div class="card" style="padding:4px 14px">${K.map(newsRow).join("")}</div>`:""}
+  <p class="note" style="margin:12px 4px 0">Burimi: prishtina.rks-gov.net.</p></div>`})}
+function openFollows(){const L=PROJECTS.filter(p=>S.follows[p.id]);openScreen({title:"Projektet që ndjek",body:`<div style="padding:0 0 24px">${L.length?`<div class="plist">${L.map(prow).join("")}</div>`:`<div class="card empty" style="margin:0 16px"><p>Ende nuk ndjek asnjë projekt. Hap një projekt dhe prek "Ndiq projektin".</p></div>`}<p class="note">Lista ruhet vetëm në këtë telefon. Nuk dërgohen njoftime.</p></div>`})}
+function openUdh(sec){const el=openScreen({title:"Udhëzuesi i Prishtinës",body:`<h1 class="ltitle s">Prishtina</h1><p class="hint">Numra, shërbime dhe dokumente, secili me burimin e vet. Kontrolluar më ${CHECKED}. Para se të shkosh diku, kontrollo edhe faqen zyrtare.</p>
+  <label class="city-search">${ic("search",20)}<input class="input" id="cityQ" type="search" placeholder="Kërko: ujë, letërnjoftim, autobus…" autocomplete="off" aria-label="Kërko në udhëzues"></label>
+  <div class="chips">${GUIDE.map(s=>`<button class="chip" data-act="gsec:${s.id}">${s.t}</button>`).join("")}</div>
+  <div id="citySecs"></div><p class="foot">Informacionet që nuk mundëm t'i verifikojmë nga burime zyrtare (p.sh. barnatoret kujdestare, linjat e autobusëve) nuk janë përfshirë.</p>`});
+  renderGuide("");$("#cityQ",el).addEventListener("input",e=>renderGuide(e.target.value));if(sec)setTimeout(()=>ACT.gsec(sec),RM?30:420)}
+/* Rregullat e komunitetit dhe mbrojtja e të dhënave personale */
+const PRIV=/(\+?\d[\d\s\-\/.]{7,}\d)|([\w.+-]+@[\w-]+\.[\w.]+)/;
+function privBlock(el,msg){if(!el)return;el.classList.remove("shake");void el.offsetWidth;el.classList.add("shake");el.focus&&el.focus();toast(msg||"Hiq numrat e telefonit ose email-et","shield")}
+function rulesHTML(then){return `<h2 class="sh-title">Rregullat e komunitetit</h2><p class="sh-sub">Lagjja funksionon kur fqinjët respektojnë njëri-tjetrin.</p><ul class="rules">
+  ${["Fol me respekt. Pa ofendime, kërcënime apo gjuhë urrejtjeje.","Mos publiko adresa, numra telefoni, targa apo foto të njerëzve pa leje. Numrat e telefonit dhe email-et nuk pranohen.","Pa reklama dhe pa fushata politike.","Shkruaj për fakte që i ke parë vetë. Mos akuzo persona me emër."].map(t=>`<li>${ic("check",18)}<span>${t}</span></li>`).join("")}</ul>
+  <button class="btn primary block" data-act="rulesok:${then?1:0}">E kuptova</button>`}
 function tlHTML(p){
   const N=t=>(p.nt||[]).filter(n=>n[0]===t).map(n=>n[1]),E=[],pc=(a,b)=>Math.round(a/Math.max(1,b)*100);
   const b05=N("B05")[0],b08=N("B08")[0],can=N("B10").concat(N("B11"))[0];
-  if(b05)E.push(["violet","doc",b05,"Tenderi u shpall","Njoftimi për kontratë në e-Prokurim."+(p.plan?` Vlera e parashikuar: ${eur(p.plan)}.`:"")]);
+  if(b05)E.push(["violet","doc",b05,"Tenderi u shpall","Njoftimi për kontratë në e-Prokurim."]);
   if(can)E.push(["grey","doc",can,"Procedura u anulua","Njoftim zyrtar anulimi në e-Prokurim. Nuk u lidh kontratë."]);
-  else if(b08)E.push(["violet","check",b08,"U zgjodh kontraktori",(p.con?`Oferta fituese: ${eur(p.con)}`+(p.plan&&p.con<p.plan?`, ${100-pc(p.con,p.plan)}% më pak se parashikimi.`:"."):"Vendimi për dhënien e kontratës.")]);
+  else if(b08)E.push(["violet","check",b08,"U zgjodh kontraktori","Vendimi për dhënien e kontratës."]);
   if(!can&&p.sig)E.push(["blue","doc",p.sig,"Kontrata u nënshkrua",(p.dur?`Afati sipas kontratës: ${p.dur} ditë`+(p.end?`, deri më ${p.end}.`:"."):"")]);
-  if(p.sup)E.push(["sky","doc",p.sup.m.split("-").reverse().join("."),"Raporti mbikëqyrës i Komunës",`Deri atëherë: paguar ${eur(p.sup.p)} nga ${eur(p.sup.v)}.`+(p.sup.ok?" Raporti e shënon si të përfunduar.":"")]);
-  let sum=0;if(p.pay&&!p.mix)p.pay.forEach(x=>{if(!x[2])return;sum+=x[2];E.push(["gold","EURO",String(x[0]),`Paguar gjatë ${x[0]}: ${eur(x[2])}`,`Gjithsej deri në fund të ${x[0]}: ${pc(sum,p.con)}% e kontratës.`])});
+  if(p.sup)E.push(["sky","doc",p.sup.m.split("-").reverse().join("."),"Raporti mbikëqyrës i Komunës",`Deri atëherë: paguar ${pc(p.sup.p,p.sup.v)}% e kontratës.`+(p.sup.ok?" Raporti e shënon si të përfunduar.":"")]);
+  let sum=0;if(p.pay&&!p.mix)p.pay.forEach(x=>{if(!x[2])return;sum+=x[2];E.push(["gold","EURO",String(x[0]),`Paguar gjatë ${x[0]}`,`Gjithsej deri në fund të ${x[0]}: ${pc(sum,p.con)}% e kontratës.`])});
   const full=p.con&&sum>=p.con*0.995;
   if(full)E.push(["green","check",String(p.pay[p.pay.length-1][0]),"Paguar plotësisht","",1]);
   const todo=[];
-  if(!can&&!p.fail){if(!b08&&!p.sig&&!p.con)todo.push("Vendimi për kontraktorin: ende jo");else if(!full&&p.con&&!p.mix)todo.push(sum?`Pa paguar ende sipas raporteve: ${eur(p.con-sum)}`:"Pagesa e plotë: nuk konfirmohet në raportet e publikuara")}
+  if(!can&&!p.fail){if(!b08&&!p.sig&&!p.con)todo.push("Vendimi për kontraktorin: ende jo");else if(!full&&p.con&&!p.mix)todo.push("Pagesa e plotë: nuk konfirmohet në raportet e publikuara")}
   const dot=i=>i==="EURO"?"<b style=\"font-size:13px\">€</b>":ic(i,14);
   const st=E.map(([c,i,d,h,t,ok])=>`<li class="tl-st" style="--c:var(--${c})"><div class="tl-dot">${dot(i)}</div><div><time>${d}</time><h3>${h}</h3>${t?`<p>${t}</p>`:""}${ok?`<span class="tl-ok">${ic("check",12)} Shuma e pagesave = vlera e kontratës</span>`:""}</div></li>`).join("")+todo.map(t=>`<li class="tl-st todo"><div class="tl-dot"></div><div><h3>${t}</h3></div></li>`).join("");
   const note=p.mix?"Pagesat e kësaj kontrate në raportet e Komunës janë bashkë me kontrata të tjera, ndaj nuk tregohen veç.":full?"“Paguar plotësisht” do të thotë që Komuna ia ka paguar kontraktorit gjithë vlerën e kontratës. Pranimi i punës nuk publikohet, ndaj nuk themi asgjë për cilësinë.":"Tregohen vetëm hapat që kanë dokument publik. Raportet financiare tregojnë shumën e paguar brenda vitit, jo çdo pagesë veç.";
@@ -1849,7 +2161,7 @@ function tlHTML(p){
 }
 function runTL(root){const tl=$("[data-tl]",root);if(!tl)return;const s=$$(".tl-st:not(.todo)",tl),f=$(".tl-fill",tl);if(RM){s.forEach(x=>x.classList.add("on"));if(s.length)f.style.height=Math.max(0,s[s.length-1].offsetTop-14)+"px";return}
   s.forEach((x,i)=>setTimeout(()=>{x.classList.add("on");f.style.height=Math.max(0,x.offsetTop-14)+"px"},350+i*420))}
-function histHTML(p){const all=[p,...(p.rel||[])].sort((a,b)=>a.y-b.y);return all.map(x=>`<div class="card ilist" style="margin-bottom:10px"><div><span><b>${x.y}</b> · ${esc(x.t.slice(0,70))}</span><b>${x.fail?"Anuluar":x.sup&&x.sup.ok?"Përfunduar (mbikëqyrja)":x.sup?"Në realizim ("+x.sup.m+")":x.done?"Përfunduar":x.likely?"Me gjasë i përfunduar":x.st>=2?"Kontraktuar":"Në tender"}</b></div><div><span>Çmimi i Komunës / Oferta</span><b>${eur(x.plan)} / ${x.con?eur(x.con):"—"}</b></div>${(x.nt||[]).filter(([t])=>["B05","B08","B52","B10","B11"].includes(t)).map(([t,d])=>`<div><span>${NTN[t]}</span><b>${d}</b></div>`).join("")}</div>`).join("")}
+function histHTML(p){const all=[p,...(p.rel||[])].sort((a,b)=>a.y-b.y);return all.map(x=>`<div class="card ilist" style="margin-bottom:10px"><div><span><b>${x.y}</b> · ${esc(x.t.slice(0,70))}</span><b>${x.fail?"Anuluar":x.sup&&x.sup.ok?"Përfunduar (mbikëqyrja)":x.sup?"Në realizim ("+x.sup.m+")":x.done?"Përfunduar":x.likely?"Me gjasë i përfunduar":x.st>=2?"Kontraktuar":"Në tender"}</b></div>${(x.nt||[]).filter(([t])=>["B05","B08","B52","B10","B11"].includes(t)).map(([t,d])=>`<div><span>${NTN[t]}</span><b>${d}</b></div>`).join("")}</div>`).join("")}
 let _LK=null;const LINKED=()=>_LK||(_LK=new Set(PROJECTS.flatMap(p=>[p,...(p.rel||[])]).flatMap(p=>(p.pay||[]).map(x=>x[0]+"|"+norm(x[3]).slice(0,60)))));
 const TODAY=new Date(2026,11,1),dt=d=>d?new Date(d.split(".").reverse().join("-")):null;
 const STG={punim:["Në zbatim","Kontratë e nënshkruar: afati ende nuk ka kaluar, ose Komuna po paguan për të në 2025–2026","gold"],tender:["Në tenderim / të planifikuara","Tender i shpallur pa vendim ende, projekt në buxhetin 2026 pa pagesë ende, ose projekt i planifikuar në buxhetin e vitit të ardhshëm","violet"],perfunduar:["Të paguara plotësisht","Raportet financiare të Komunës tregojnë që kontraktori u pagua ≥95% e kontratës. Pranimi i punës nuk publikohet","green"],panjohur:["Pa konfirmim","Kontrata u dha, por përfundimi nuk konfirmohet në dokumente publike. Sipas rregullave, kontrata quhet e kryer vetëm me Certifikatën e Pranimit Përfundimtar, e cila nuk publikohet","grey"],anuluar:["Të anuluara","Njoftim zyrtar anulimi në e-Prokurim","grey"]};
@@ -1862,15 +2174,15 @@ const SPILL={punim:["Në zbatim","gold"],tender:["Në tenderim","violet"],perfun
 const stagePill=p=>{const[l,c]=SPILL[stage(p)];return `<span class="pill" style="${tone(c)}">${l}</span>`};
 const plan27=hid=>PLAN27.filter(x=>x[2].includes(hid));
 const city27=()=>PLAN27.filter(x=>!x[2].length).sort((a,b)=>b[1]-a[1]);
-function p27row(x){return `<div class="card crow"><div class="crow-t"><b>${esc(x[0])}</b><small>Planifikuar në buxhetin ${PLAN_YEAR}: ${eur(x[1])}${x[2].length>1?` · projekt i përbashkët për ${x[2].length} lagje`:""}</small></div><span class="crow-src">buxheti ${PLAN_YEAR}</span></div>`}
+function p27row(x){return `<div class="card crow"><div class="crow-t"><b>${esc(x[0])}</b><small>Planifikuar në buxhetin ${PLAN_YEAR}${x[2].length>1?` · projekt i përbashkët për ${x[2].length} lagje`:""}</small></div><span class="crow-src">buxheti ${PLAN_YEAR}</span></div>`}
 function stageCounts(hid){const c={punim:0,tender:0,perfunduar:0,panjohur:0,anuluar:0};PROJECTS.filter(p=>p.h===hid).forEach(p=>c[stage(p)]++);capItems(hid).forEach(x=>c[x.st]++);c.tender+=plan27(hid).length;return c}
 function capItems(hid){const all=[...Object.entries(CAPY).flatMap(([y,C])=>C.map(c=>[+y,c])),...CAPITAL.map(c=>[2026,c])].filter(([y,c])=>c.h===hid&&!LINKED().has(y+"|"+norm(c.e).slice(0,60))),G={};
   all.forEach(([y,c])=>{(G[c.k]=G[c.k]||[]).push([y,c])});
   return Object.values(G).map(L=>{L.sort((a,b)=>a[0]-b[0]);const[ly,lc]=L[L.length-1],P=L.reduce((a,[,c])=>a+c.p,0);
     const st=ly===2026?(lc.p<=0?"tender":lc.p>=0.98*lc.b?"perfunduar":"punim"):(lc.p>=0.98*lc.b?"perfunduar":null);
     return st&&{st,name:lc.e,years:L.map(([y])=>y).join(" / "),P,b:lc.b,p:lc.p,ly}}).filter(Boolean)}
-function crow(x){return `<div class="card crow"><div class="crow-t"><b>${esc(x.name)}</b><small>${x.years} · ${x.st==="tender"?`planifikuar në buxhetin 2026: ${eur(x.b)}`:x.st==="punim"?`paguar ${eur(x.p)} nga ${eur(x.b)} në 2026`:`paguar ${eur(x.P)}`}</small></div><span class="crow-src">buxheti i Komunës</span></div>`}
-function prow(p){const c=CATS[p.c];return `<button class="card prow" data-act="project:${p.id}"><div class="prow-top"><span class="cat-ic" style="${tone(c.c)}">${ic(c.i,19)}</span><div><h3>${p.t}</h3><small>${c.l}, ${yrsP(p)}${p.rel?` · ${p.rel.length+1} procedura`:""}</small></div>${stagePill(p)}</div><div class="nest" aria-hidden="true"><i class="n-con" style="width:${(p.con/p.plan*100).toFixed(1)}%"></i><i style="width:${(p.paid/p.plan*100).toFixed(1)}%"></i></div><div class="legend"><span>Çmimi i Komunës <b>${eur(sumP(p,"plan")||p.plan)}</b></span><span><i class="l"></i>Oferta ${sumP(p,"con")?eur(sumP(p,"con")):p.fail?"—":"ende jo"}</span><span><i></i>${p.fail?`<b>${p.fail}</b>`:p.mix?`Linja buxhetore <b>${eur(p.paid)}</b>*`:p.sup?`Paguar <b>${eur(p.sup.p)}</b> (${Math.round(p.sup.p/Math.max(1,p.sup.v)*100)}%)`:p.pay?`Paguar <b>${eur(p.paid)}</b>`:p.likely?"Përfunduar sipas afatit":"Paguar: pa të dhëna"}</span></div></button>`}
+function crow(x){return `<div class="card crow"><div class="crow-t"><b>${esc(x.name)}</b><small>${x.years} · ${x.st==="tender"?"planifikuar në buxhetin 2026":x.st==="punim"?"në zbatim në 2026":"paguar plotësisht"}</small></div><span class="crow-src">buxheti i Komunës</span></div>`}
+function prow(p){const c=CATS[p.c];return `<button class="card prow" data-act="project:${p.id}"><div class="prow-top"><span class="cat-ic" style="${tone(c.c)}">${ic(c.i,19)}</span><div><h3>${p.t}</h3><small>${c.l}, ${yrsP(p)}${p.rel?` · ${p.rel.length+1} procedura`:""}</small></div>${stagePill(p)}</div><div class="legend"><span>${p.fail?`<b>${p.fail}</b>`:p.sig?`Kontrata e nënshkruar: <b>${p.sig}</b>`:"Pa kontratë të nënshkruar"}</span></div></button>`}
 
 /* ================= Community ================= */
 const C={scope:"lagje",cat:"all"};
@@ -1893,7 +2205,7 @@ function renderTabbar(){$("#tabbar").innerHTML=`<span class="tab-pill" id="tabPi
   <button class="tab" data-act="tab:invest" data-tab="invest">${ic("invest")}<span>Investimet</span></button>
   <button class="tab" data-act="tab:community" data-tab="community">${ic("users")}<span>Komuniteti</span></button>`}
 function movePill(){const b=$(".tabbar .tab.on"),p=$("#tabPill");if(!b||!p)return;const w=Math.min(b.offsetWidth-6,92);p.style.width=w+"px";p.style.transform=`translateX(${b.offsetLeft+(b.offsetWidth-w)/2}px)`}
-function renderRail(){const unread=NOTIFS.filter(n=>!S.read[n.id]).length;$("#rail").innerHTML=`<div class="brand">${LOGO}<span>Lagjja <sup class="ver">v1.034</sup></span></div>
+function renderRail(){const unread=NOTIFS.filter(n=>!S.read[n.id]).length;$("#rail").innerHTML=`<div class="brand">${LOGO}<span>Lagjja <sup class="ver">v1.052</sup></span></div>
   ${[["home","home","Ballina"],["map","map","Harta"],["invest","invest","Investimet"],["community","users","Komuniteti"]].map(([t,i,l])=>`<button class="rlink ${TAB===t?"on":""}" data-act="tab:${t}" data-tab="${t}">${ic(i,20)}${l}</button>`).join("")}
   <div class="rsep"></div>
   <button class="rlink" data-act="reports">${ic("clock",20)}Raportimet</button>
@@ -1978,10 +2290,10 @@ function mapRefresh(first=false){
 function mapTap(t){const poi=t.closest&&t.closest(".poi");if(poi){openPoi(poi.dataset.poi);return}const cell=t.closest&&t.closest(".mcell");selectHood(cell?cell.dataset.hood:null)}
 function selectHood(id){SEL=id;$$("#mCells .mcell").forEach(c=>c.classList.toggle("sel",c.dataset.hood===id&&id!==S.hood));$$("#mLabels .mlab").forEach((g,i)=>g.classList.toggle("sel",HOODS[i]&&HOODS[i].id===id&&id!==S.hood));const card=$("#mapCard");
   if(!id){card.classList.remove("on");return}const h=hood(id);haptic(6);
-  card.innerHTML=`<div class="mc-head"><div><small>${id===S.hood?"Lagjja jote":"Lagje"}</small><h3 style="display:flex;align-items:center;gap:8px">${h.name}<button class="ibtn ghost" data-act="realmap:${h.id}" aria-label="Hap hartën reale të ${h.name}" title="Harta reale">${ic("map",18)}</button></h3></div><button class="ibtn ghost" data-act="mcclose" aria-label="Mbyll">${ic("x",18)}</button></div><div class="mc-stats"><div><b>${h.active}</b><span>Projekte 2025</span></div><div><b>€${compact(h.inv26)}</b><span>Tenderuar 2025</span></div><div><b>${PROJECTS.filter(p=>p.h===h.id).length}</b><span>Projekte 2018–2025</span></div></div><div class="mc-act">${id!==S.hood?`<button class="btn ghost sm" data-act="sethood:${id}">Bëje lagjen time</button>`:""}<button class="btn primary sm" data-act="investhood:${id}">Shiko investimet</button></div>`;
+  card.innerHTML=`<div class="mc-head"><div><small>${id===S.hood?"Lagjja jote":"Lagje"}</small><h3 style="display:flex;align-items:center;gap:8px">${h.name}<button class="ibtn ghost" data-act="realmap:${h.id}" aria-label="Hap hartën reale të ${h.name}" title="Harta reale">${ic("map",18)}</button></h3></div><button class="ibtn ghost" data-act="mcclose" aria-label="Mbyll">${ic("x",18)}</button></div><div class="mc-stats"><div><b>${h.active}</b><span>Projekte 2025</span></div><div><b>${stageCounts(id).punim}</b><span>Në zbatim</span></div><div><b>${h.inv10}</b><span>Projekte nga 2020</span></div></div><div class="mc-act">${id!==S.hood?`<button class="btn ghost sm" data-act="sethood:${id}">Bëje lagjen time</button>`:""}<button class="btn primary sm" data-act="investhood:${id}">Shiko investimet</button></div>`;
   card.classList.add("on")}
 function openPoi(pid){
-  if(pid.startsWith("i-")){const p=proj(pid.slice(2)),c=CATS[p.c];openSheet(`<div class="rd-head"><span class="cat-ic lg" style="${tone(c.c)}">${ic(c.i,24)}</span><div><h2 class="sh-title sm">${p.t}</h2><p class="sh-sub" style="margin:0">${hoodName(p.h)}, ${p.y}</p></div></div><div style="margin:14px 0">${stagePill(p)}</div><div class="fn-row"><span>Kontrata</span><b>${p.con?eur(p.con):"ende jo"}</b></div><div class="fn-row"><span>Realizimi fizik</span><b>${p.prog}%</b><div class="fn-bar"><i style="--w:${p.prog/100};--c:var(--green)"></i></div></div><button class="btn primary block" data-act="poiproj:${p.id}">Hap projektin</button>`);return}
+  if(pid.startsWith("i-")){const p=proj(pid.slice(2)),c=CATS[p.c];openSheet(`<div class="rd-head"><span class="cat-ic lg" style="${tone(c.c)}">${ic(c.i,24)}</span><div><h2 class="sh-title sm">${p.t}</h2><p class="sh-sub" style="margin:0">${hoodName(p.h)}, ${p.y}</p></div></div><div style="margin:14px 0">${stagePill(p)}</div><button class="btn primary block" data-act="poiproj:${p.id}">Hap projektin</button>`);return}
   if(pid.startsWith("r-")){openReportDetail(pid.slice(2));return}
   const p=STATIC_POIS.find(x=>x.id===pid),l=LAYERS.find(x=>x.id===p.layer);
   openSheet(`<div class="rd-head"><span class="cat-ic lg" style="${tone(l.c)}">${ic(l.i,24)}</span><div><h2 class="sh-title sm">${p.name}</h2><p class="sh-sub" style="margin:0">${p.sub}</p></div></div><div class="card ilist" style="margin:16px 0"><div><span>Lagjja</span><b>${hoodName(p.h)}</b></div><div><span>Shtresa</span><b>${l.l}</b></div><div><span>Burimi</span><b>OpenStreetMap (shembull)</b></div></div><button class="btn ghost block" data-act="back">Mbyll</button>`);
@@ -1996,8 +2308,10 @@ function openProject(id){
    <div class="p-hero" style="${tone(c.c)}">${mosaic()}<span class="big-ic">${ic(c.i,28)}</span><h1>${p.t}</h1><p>${h.name}, ${c.l.toLowerCase()}, ${yrsP(p)}</p></div>
    <div class="sec"><h2>Rruga e projektit</h2></div>
    ${tlHTML(p)}
+   <div class="sec"><h2>Mendimi yt</h2></div>
+   ${voteHTML(p)}
    <div class="sec"><h2>Paratë</h2></div>
-   <div class="card money">${money.map(([l,val,w,col],i)=>`<div class="fn-row"><span>${l}</span><b>${val?eur(val):p.fail?"—":"ende jo"}</b><div class="fn-bar"><i style="--w:${w.toFixed(3)};--c:var(--${col});--i:${i}"></i></div></div>`).join("")}</div>
+   <div class="card ilist"><div><span>Vlera e kontratës</span><b>${p.con?eur(p.con):p.fail?"—":"ende jo"}</b></div></div>
    <p class="note">${p.fail?p.fail+". Kjo procedurë nuk përfundoi me kontratë.":p.mix?"Pagesat e këtij projekti në raportet e Komunës përfshijnë edhe kontrata të tjera, ndaj shuma për këtë kontratë nuk dihet saktë.":p.pay?"Burimi i pagesave: raportet financiare të Komunës së Prishtinës.":"Pagesat për këtë kontratë nuk gjenden veç në raportet financiare të publikuara."}</p>
    <div class="tl-src">${p.b52?`<a href="${p.b52}" target="_blank" rel="noopener">Njoftimi i kontratës (e-Prokurimi)</a>`:""}<a href="https://e-prokurimi.rks-gov.net" target="_blank" rel="noopener">e-Prokurimi</a>${p.pay?`<a href="https://prishtinaonline.com" target="_blank" rel="noopener">Raportet financiare të Komunës</a>`:""}</div>
    ${p.rel?`<div class="sec"><h2>Të gjitha procedurat për këtë projekt (${p.rel.length+1})</h2></div>${histHTML(p)}`:""}
@@ -2008,7 +2322,7 @@ function openProject(id){
    <button class="card loc-card" data-act="onmap:${p.id}"><svg viewBox="${(p.mx-170).toFixed(0)} ${(p.my-80).toFixed(0)} 340 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="mosaic" style="--gap:var(--surface)">${HOODS.map((hh,i)=>`<path class="cell t${i%6+1} ${hh.id===p.h?"me":""}" d="${CPATH[i]}" style="stroke-width:6"/>`).join("")}</g><g transform="translate(${p.mx} ${p.my}) scale(1.6)"><path d="M0 0C-3 -6 -13 -11 -13 -22a13 13 0 1 1 26 0C13 -11 3 -6 0 0z" fill="var(--gold)" stroke="#fff" stroke-width="2"/><circle cx="0" cy="-22" r="5" fill="#fff"/></g></svg><span>Shiko në hartë${ic("chev",18)}</span></button>
    <div class="p-actions"><button class="btn ${fol?"ghost":"primary"} block" data-act="follow:${p.id}">${ic("bell",18)}<span>${fol?"Po e ndjek":"Ndiq projektin"}</span></button></div>`;
   const el=openScreen({title:"Projekti",right:`<button class="ibtn ghost" data-act="share:${p.id}" aria-label="Shpërndaje">${ic("share",20)}</button>`,body});
-  runTL(el);
+  runTL(el);bindPhotoTest(el);
 }
 function scene(after,accent){
   const C=after?{sky:"#CFE8FA",b1:"#EAEFF7",b2:"#D3DCEB",win:"#9CC2EA",gr:"#C6CFD9",side:"#EEF1F5"}:{sky:"#CBCED3",b1:"#BABEC5",b2:"#A9AEB6",win:"#8D939B",gr:"#949AA1",side:"#ACB0B6"};
@@ -2060,6 +2374,8 @@ function openProfile(){const h=hood();openScreen({title:"Profili",body:`
   </div>
   <div class="card group">
    <button class="gitem" data-act="install">${ic("download",20)}<span>Instalo aplikacionin</span>${ic("chev",18)}</button>
+   <button class="gitem" data-act="follows">${ic("bell",20)}<span>Projektet që ndjek</span><b>${PROJECTS.filter(p=>S.follows[p.id]).length}</b>${ic("chev",18)}</button>
+   <button class="gitem" data-act="udh">${ic("pin",20)}<span>Udhëzuesi i Prishtinës</span>${ic("chev",18)}</button>
    <button class="gitem" data-act="myreports">${ic("alert",20)}<span>Raportimet e mia</span><b>${S.myReports.length}</b>${ic("chev",18)}</button>
    <button class="gitem" data-act="hearings">${ic("calendar",20)}<span>Dëgjimet publike</span><b></b>${ic("chev",18)}</button>
    <button class="gitem" data-act="guide">${ic("doc",20)}<span>Si lexohet</span><b></b>${ic("chev",18)}</button>
@@ -2070,7 +2386,7 @@ function openProfile(){const h=hood();openScreen({title:"Profili",body:`
   const ni=$("#nameIn");ni.addEventListener("change",()=>{S.name=ni.value.trim().slice(0,40);save();renderHome(false);renderRail();toast("Emri u ruajt")});ni.addEventListener("keydown",e=>{if(e.key==="Enter")ni.blur()})}
 
 function openHoodPicker(ctx=""){const cur=ctx==="invest"?(I.hood||S.hood):S.hood;
-  const items=q=>HOODS.map((h,i)=>[h,i]).filter(([h])=>!q||norm(h.name).includes(norm(q))).map(([h,i])=>`<button class="hitem ${h.id===cur?"on":""}" data-act="pickhood:${h.id}|${ctx}">${shapeSVG(i)}<span><b>${h.name}</b><small>€${compact(h.inv26)} tenderuar në 2025</small></span>${h.id===cur?ic("check",20):""}</button>`).join("")||`<p class="muted" style="padding:16px 4px">Asnjë lagje me këtë emër.</p>`;
+  const items=q=>HOODS.map((h,i)=>[h,i]).filter(([h])=>!q||norm(h.name).includes(norm(q))).map(([h,i])=>`<button class="hitem ${h.id===cur?"on":""}" data-act="pickhood:${h.id}|${ctx}">${shapeSVG(i)}<span><b>${h.name}</b><small>${h.inv10} projekte nga 2020</small></span>${h.id===cur?ic("check",20):""}</button>`).join("")||`<p class="muted" style="padding:16px 4px">Asnjë lagje me këtë emër.</p>`;
   openSheet(`<h2 class="sh-title">${ctx==="invest"?"Investimet e cilës lagje?":"Zgjidh lagjen tënde"}</h2><input class="input" id="hoodQ" type="search" placeholder="Kërko lagjen" autocomplete="off" aria-label="Kërko lagjen"><button class="hood-chip" data-act="mystreet" style="margin:0 0 10px">${ic("pin",17)}Gjej lagjen nga rruga</button><div class="hlist" id="hlist">${items("")}</div>`);
   $("#hoodQ").addEventListener("input",e=>$("#hlist").innerHTML=items(e.target.value))}
 
@@ -2083,7 +2399,7 @@ function reportHTML(){
    <div class="cat-grid">${Object.entries(RCATS).map(([k,c])=>`<button class="cat-tile" data-act="rcat:${k}" style="${tone(c.c)}"><span>${ic(c.i,26)}</span>${c.l}</button>`).join("")}</div>`;
   const c=RCATS[R.cat];const dup=allReports().find(r=>!r.mine&&r.c===R.cat&&(r.h||S.hood)===S.hood&&r.st<4);
   return `<div class="flow-head"><button class="ibtn ghost" data-act="rback" aria-label="Kthehu">${ic("back",20)}</button><div class="steps" aria-label="Hapi 2 nga 3"><i class="on"></i><i class="on"></i><i></i></div><button class="ibtn ghost" data-act="back" aria-label="Mbyll">${ic("x",20)}</button></div>
-   <h2 class="sh-title">${c.l}</h2><p class="sh-sub">Një foto dhe disa fjalë mjaftojnë.</p>
+   <h2 class="sh-title">${c.l}</h2><p class="sh-sub">Një foto dhe disa fjalë mjaftojnë.</p>${contactHTML(R.cat,"Për defekt ose rrezik urgjent, njofto edhe institucionin direkt.")}
    ${dup&&!S.confirms[dup.id]?`<div class="dup"><div class="dup-head">${ic("spark",16)}Mund të jetë raportuar tashmë afër teje</div><div class="dup-item"><div><b>${esc(dup.t)}</b><small>${RST[dup.st]}, ${dup.n} konfirmime</small></div><button class="btn sm primary" data-act="rdup:${dup.id}">Po, është ky</button></div></div>`:""}
    <label class="photo-drop" id="rDrop">${R.photo?`<img src="${R.photo}" alt="Foto e problemit"><span class="retake">Ndrysho foton</span>`:`${ic("camera",30)}<span>Shto një foto</span>`}<input type="file" accept="image/*" capture="environment" id="rPhoto" class="sr"></label>
    <label class="field"><span>Përshkrimi</span><textarea id="rDesc" rows="3" maxlength="400" placeholder="P.sh. Puseta pa kapak para hyrjes së ndërtesës">${esc(R.desc)}</textarea></label>
@@ -2091,7 +2407,7 @@ function reportHTML(){
    <p class="privacy">${ic("user",15)}Emri yt nuk shfaqet publikisht te raportimi.</p>
    <button class="btn primary block" data-act="rsend">Dërgo raportimin</button>`;
 }
-function bindReport(){const ph=$("#rPhoto"),ds=$("#rDesc");if(ph)ph.addEventListener("change",e=>{const f=e.target.files&&e.target.files[0];if(!f)return;if(R.photo)URL.revokeObjectURL(R.photo);R.photo=URL.createObjectURL(f);$("#rDrop").innerHTML=`<img src="${R.photo}" alt="Foto e problemit"><span class="retake">Ndrysho foton</span>`;$("#rDrop").appendChild(ph);haptic(8)});if(ds)ds.addEventListener("input",()=>R.desc=ds.value)}
+function bindReport(){const ph=$("#rPhoto"),ds=$("#rDesc");if(ph)ph.addEventListener("change",e=>{const f=e.target.files&&e.target.files[0];if(!f)return;if(R.photo)URL.revokeObjectURL(R.photo);compressPhoto(f).then(r=>{R.photo=r.url;R.blob=r.blob;$("#rDrop").innerHTML=`<img src="${R.photo}" alt="Foto e problemit"><span class="retake">Ndrysho foton · ${kb(r.size)}</span>`;$("#rDrop").appendChild(ph);haptic(8)}).catch(()=>toast("Kjo foto nuk mund të lexohej","alert"))});if(ds)ds.addEventListener("input",()=>R.desc=ds.value)}
 function doneHTML(title,text,id,track=true){return `<div class="done"><svg class="done-check" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36"/><path d="M24 41l11 11 21-23"/></svg><h2 class="sh-title">${title}</h2><p>${text}</p>${track?`<div class="animate"><div class="track" style="--p:0">${RST.map((_,i)=>`<i class="${i===0?"on cur":""}"></i>`).join("")}</div><div class="track-l"><span>Raportuar</span><span>Zgjidhur</span></div></div>`:""}<div class="row2"><button class="btn ghost" data-act="back">Mbyll</button><button class="btn primary" data-act="rview:${id}">Shiko raportimin</button></div></div>`}
 function fireConfetti(){setTimeout(()=>{const c=$(".done-check");if(c){const r=c.getBoundingClientRect();confetti(r.left+r.width/2,r.top+r.height/2)}},520);haptic(25)}
 
@@ -2101,15 +2417,15 @@ function openAI(){const h=hood();const el=openScreen({title:"Pyet asistentin",bo
   $("#aiForm",el).addEventListener("submit",e=>{e.preventDefault();const i=$("#aiIn",el);const q=i.value.trim();if(!q)return;i.value="";askAI(q)})}
 function aiAnswer(q){const h=hood(),n=norm(q),P=PROJECTS.filter(p=>p.h===h.id),src=[["e-Prokurimi","Tenderët dhe kontratat e Komunës"],["Komuna e Prishtinës","Raportet financiare dhe buxheti 2027"]];
   const lst=(L,f)=>L.slice(0,8).map(f).join("\n");
-  if(new RegExp(PLAN_YEAR+"|ardhsh|vjen|planifik|pritet").test(n)){const L=plan27(h.id).sort((a,b)=>b[1]-a[1]);return{text:L.length?`Në buxhetin ${PLAN_YEAR} janë planifikuar ${L.length} projekte që përmendin ${h.name}:\n`+lst(L,x=>`• ${x[0]}: ${eur(x[1])}${x[2].length>1?" (i përbashkët me lagje të tjera)":""}`):`Asnjë projekt i buxhetit ${PLAN_YEAR} nuk e përmend ${h.name} me emër. Shiko "Çka vjen në ${PLAN_YEAR}" për projektet e mëdha të qytetit.`,src:[["Komuna e Prishtinës",P27SRC]],act:`<button class="btn sm primary" data-act="y2027">${ic("calendar",16)}Çka vjen në ${PLAN_YEAR}</button>`}}
+  if(new RegExp(PLAN_YEAR+"|ardhsh|vjen|planifik|pritet").test(n)){const L=plan27(h.id).sort((a,b)=>b[1]-a[1]);return{text:L.length?`Në buxhetin ${PLAN_YEAR} janë planifikuar ${L.length} projekte që përmendin ${h.name}:\n`+lst(L,x=>`• ${x[0]}${x[2].length>1?" (i përbashkët me lagje të tjera)":""}`):`Asnjë projekt i buxhetit ${PLAN_YEAR} nuk e përmend ${h.name} me emër. Shiko "Çka vjen në ${PLAN_YEAR}" për projektet e mëdha të qytetit.`,src:[["Komuna e Prishtinës",P27SRC]],act:`<button class="btn sm primary" data-act="y2027">${ic("calendar",16)}Çka vjen në ${PLAN_YEAR}</button>`}}
   if(/perfund|kryer|mbaru/.test(n)){const L=[...P.filter(p=>stage(p)==="perfunduar").map(p=>`• ${p.t} (${p.done||p.y})`),...capItems(h.id).filter(x=>x.st==="perfunduar").map(x=>`• ${x.name} (paguar plotësisht, ${x.ly})`)];return{text:L.length?`Projektet e përfunduara (të konfirmuara me pagesë) në ${h.name}:\n`+L.slice(0,8).join("\n"):`Për ${h.name} nuk ka ende projekte me përfundim të konfirmuar në dokumente publike.`,src}}
-  if(/punohet|zbatim|realizim|tani/.test(n)){const L=[...P.filter(p=>stage(p)==="punim").map(p=>`• ${p.t}${p.end?` (afati i kontratës ${p.end})`:""}`),...capItems(h.id).filter(x=>x.st==="punim").map(x=>`• ${x.name} (paguar ${eur(x.p)} nga ${eur(x.b)} në 2026)`)];return{text:L.length?`Në zbatim në ${h.name}:\n`+L.slice(0,8).join("\n"):`Për ${h.name} nuk ka projekte në zbatim sipas të dhënave publike.`,src}}
-  if(/tender/.test(n)){const L=P.filter(p=>stage(p)==="tender");return{text:L.length?`Në tenderim në ${h.name}:\n`+lst(L,p=>`• ${p.t}: çmimi i Komunës ${eur(p.plan)}`):`Për ${h.name} nuk ka tender të hapur me emrin e lagjes.`,src}}
-  if(/shkoll|cerdh|arsim/.test(n)){const O=STATIC_POIS.filter(p=>p.h===h.id&&p.layer==="arsim").map(p=>[p,objInv(p)]).filter(x=>x[1].length);return{text:O.length?`Investime në shkollat dhe çerdhet e ${h.name}:\n`+O.map(([p,I])=>`• ${p.name}: `+I.slice(0,3).map(x=>`${x[0]} ${eur(x[2])}`).join(", ")).join("\n"):`Nuk ka projekte që përmendin me emër shkollat apo çerdhet e ${h.name} nga 2020.`,src,act:`<button class="btn sm primary" data-act="objects">${ic("book",16)}Objektet publike</button>`}}
+  if(/punohet|zbatim|realizim|tani/.test(n)){const L=[...P.filter(p=>stage(p)==="punim").map(p=>`• ${p.t}${p.end?` (afati i kontratës ${p.end})`:""}`),...capItems(h.id).filter(x=>x.st==="punim").map(x=>`• ${x.name} (në zbatim në 2026)`)];return{text:L.length?`Në zbatim në ${h.name}:\n`+L.slice(0,8).join("\n"):`Për ${h.name} nuk ka projekte në zbatim sipas të dhënave publike.`,src}}
+  if(/tender/.test(n)){const L=P.filter(p=>stage(p)==="tender");return{text:L.length?`Në tenderim në ${h.name}:\n`+lst(L,p=>`• ${p.t}`):`Për ${h.name} nuk ka tender të hapur me emrin e lagjes.`,src}}
+  if(/shkoll|cerdh|arsim/.test(n)){const O=STATIC_POIS.filter(p=>p.h===h.id&&p.layer==="arsim").map(p=>[p,objInv(p)]).filter(x=>x[1].length);return{text:O.length?`Investime në shkollat dhe çerdhet e ${h.name}:\n`+O.map(([p,I])=>`• ${p.name}: `+I.slice(0,3).map(x=>`${x[0]}`).join(", ")).join("\n"):`Nuk ka projekte që përmendin me emër shkollat apo çerdhet e ${h.name} nga 2020.`,src,act:`<button class="btn sm primary" data-act="objects">${ic("book",16)}Objektet publike</button>`}}
   if(/park|loj|femij|gjelb/.test(n)){const c=STATIC_POIS.filter(p=>p.layer==="gjelber"&&p.lat);let best=null,bd=1e9;c.forEach(p=>{const d=Math.hypot((p.lat-h.lat)*111320,(p.lon-h.lon)*111320*Math.cos(h.lat*Math.PI/180));if(d<bd){bd=d;best=p}});
     return best?{text:`Parku më i afërt me qendrën e ${h.name} sipas OpenStreetMap është "${best.name}", rreth ${Math.max(50,Math.round(bd/50)*50)} m në vijë ajrore.`,src:[["OpenStreetMap","© OpenStreetMap contributors (ODbL)"]]}:{text:"Nuk gjeta park në hartë.",src:[]}}
   if(/rrug/.test(n))return{text:`Shkruaj emrin e rrugës te "Rruga ime" dhe do të shohësh lagjen dhe projektet që e përmendin.`,src:[],act:`<button class="btn sm primary" data-act="mystreet">${ic("pin",16)}Rruga ime</button>`};
-  if(/invest|para|shpenz|buxhet|pagu|sa /.test(n)){const S0=hoodSummary(h.id);return{text:`${h.name}, nga viti 2020:\n• ${S0.signedL.length} kontrata të nënshkruara, me vlerë ${eur(S0.con)}\n• Paguar sipas raporteve të Komunës (2023–2026): ${eur(S0.paid)}\n• Planifikuar për ${PLAN_YEAR}: ${S0.p27.length} projekte`,src,act:`<button class="btn sm primary" data-act="summary">${ic("invest",16)}Përmbledhja</button>`}}
+  if(/invest|para|shpenz|buxhet|pagu|sa /.test(n)){const S0=hoodSummary(h.id);return{text:`${h.name}, nga viti 2020:\n• ${S0.signedL.length} kontrata të nënshkruara\n• ${S0.sc.punim} projekte në zbatim, ${S0.sc.perfunduar} të paguara plotësisht\n• Planifikuar për ${PLAN_YEAR}: ${S0.p27.length} projekte`,src,act:`<button class="btn sm primary" data-act="summary">${ic("invest",16)}Përmbledhja</button>`}}
   return{text:`Mund të të përgjigjem për ${h.name}: çka vjen në ${PLAN_YEAR}, çka po punohet, çka ka përfunduar, tenderët, shkollat dhe parqet.`,src:[]}}
 function askAI(q){if(aiBusy)return;const chat=$("#chat");if(!chat)return;aiBusy=true;const sb=chat.closest(".sbody");const sg=$("#sugg");if(sg)sg.remove();
   chat.insertAdjacentHTML("beforeend",`<div class="msg me">${esc(q)}</div><div class="msg ai" id="aiTyping"><span class="typing"><i></i><i></i><i></i></span></div>`);sb.scrollTo({top:sb.scrollHeight,behavior:"smooth"});
@@ -2127,7 +2443,7 @@ function loadLeaflet(){return window.L?Promise.resolve():loadScript("vendor/leaf
 function getJSON(u){return fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()})}
 function openRealMap(id){const h=hood(id);
   openScreen({title:esc(h.name),body:`<p class="sh-sub" style="margin:4px 0 10px">Harta e OpenStreetMap me objektet publike dhe investimet që kanë rrugë në titull (pikat e verdha). Kufiri me ngjyrë është zona zyrtare (Bashkësia Lokale).</p>
-  <div id="rmMap" class="rm-map"><div class="card empty"><p>Po ngarkohet harta…</p></div></div><div style="display:flex;gap:14px;flex-wrap:wrap;margin:10px 0 0;font-size:13px;color:var(--ink-2)"><span><span class="p27pin" style="position:static;display:inline-block;transform:none">${PLAN_YEAR}</span> planifikuar ${PLAN_YEAR}</span><span><i style="display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--gold)"></i> investim me tender</span></div>${(()=>{const L2=plan27(h.id);return L2.length?`<div class="sec" style="padding:0;margin-top:14px"><h2>Planifikuar për ${PLAN_YEAR} në ${esc(h.name)}</h2></div><div class="ct-list">${L2.map((x,i)=>`<div class="ct-row" style="--i:${i}"><span>${esc(x[0])}<small style="display:block">${x[4]?"në hartë":"pa vendndodhje të saktë në emër"}</small></span><b style="text-decoration:none;color:var(--ink)">${eur(x[1])}</b></div>`).join("")}</div>`:""})()}<p class="note" id="rmNote">© OpenStreetMap contributors (ODbL). Zonat: Komuna e Prishtinës, Rregullorja 01-030/01-0134831/18, Shtojca 1; kufijtë janë georeferencuar nga Lagjja dhe kanë pasaktësi rreth 50–300 m.</p>`});
+  <div id="rmMap" class="rm-map"><div class="card empty"><p>Po ngarkohet harta…</p></div></div><div style="display:flex;gap:14px;flex-wrap:wrap;margin:10px 0 0;font-size:13px;color:var(--ink-2)"><span><span class="p27pin" style="position:static;display:inline-block;transform:none">${PLAN_YEAR}</span> planifikuar ${PLAN_YEAR}</span><span><i style="display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--gold)"></i> investim me tender</span></div>${(()=>{const L2=plan27(h.id);return L2.length?`<div class="sec" style="padding:0;margin-top:14px"><h2>Planifikuar për ${PLAN_YEAR} në ${esc(h.name)}</h2></div><div class="ct-list">${L2.map((x,i)=>`<div class="ct-row" style="--i:${i}"><span>${esc(x[0])}<small style="display:block">${x[4]?"në hartë":"pa vendndodhje të saktë në emër"}</small></span></div>`).join("")}</div>`:""})()}<p class="note" id="rmNote">© OpenStreetMap contributors (ODbL). Zonat: Komuna e Prishtinës, Rregullorja 01-030/01-0134831/18, Shtojca 1; kufijtë janë georeferencuar nga Lagjja dhe kanë pasaktësi rreth 50–300 m.</p>`});
   Promise.all([loadLeaflet(),ZONES?ZONES:getJSON("data/zonat.geojson").then(d=>ZONES=d)]).then(()=>{const el=$("#rmMap");if(!el)return;el.innerHTML="";if(LMAP){LMAP.remove();LMAP=null}
     const m=LMAP=L.map(el,{zoomControl:true,attributionControl:true}).setView([h.lat,h.lon],15);let fell=false;
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap contributors"}).on("tileerror",()=>{if(fell)return;fell=true;
@@ -2135,8 +2451,8 @@ function openRealMap(id){const h=hood(id);
     const mine=f=>(h.z||[]).includes(f.properties.nr);
     const gz=L.geoJSON(ZONES,{style:f=>mine(f)?{color:cssv("blue"),weight:3,fillColor:cssv("blue"),fillOpacity:.12}:{color:cssv("ink-3"),weight:1,dashArray:"4 4",fillOpacity:0},onEachFeature:(f,l)=>l.bindTooltip(f.properties.emri,{sticky:true})}).addTo(m);
     OSM_POIS.filter(p=>p.layer!=="transport"&&isPublic(p)).forEach(p=>{const l=LAYERS.find(x=>x.id===p.layer);L.circleMarker([p.lat,p.lon],{radius:7,color:"#fff",weight:2,fillColor:cssv(l?l.c:"blue"),fillOpacity:1}).bindPopup(`<b>${esc(p.name)}</b><br>${esc(p.sub.split(" · ")[0])}`).addTo(m)});
-    PROJECTS.filter(p=>p.lat).forEach(p=>L.circleMarker([p.lat,p.lon],{radius:9,color:"#fff",weight:2,fillColor:cssv("gold"),fillOpacity:1}).bindPopup(`<b>${esc(p.t)}</b><br>${p.y} · tenderi ${eur(p.plan)}${p.con?` · kontrata ${eur(p.con)}`:""}<br><small>Vendndodhja sipas rrugës në titull: ${esc(p.rr)}. Burimi: KRPP.</small>`).addTo(m));
-    PLAN27.filter(x=>x[4]).forEach(x=>L.marker([x[4][0],x[4][1]],{icon:L.divIcon({className:"",html:`<div class="p27pin">${PLAN_YEAR}</div>`,iconSize:[44,24],iconAnchor:[22,12]})}).bindPopup(`<b>${esc(x[0])}</b><br>Planifikuar në buxhetin ${PLAN_YEAR}: ${eur(x[1])}<br><small>Vendndodhja sipas rrugës në emrin e projektit (OSM).</small>`).addTo(m));
+    PROJECTS.filter(p=>p.lat).forEach(p=>L.circleMarker([p.lat,p.lon],{radius:9,color:"#fff",weight:2,fillColor:cssv("gold"),fillOpacity:1}).bindPopup(`<b>${esc(p.t)}</b><br>${p.y}<br><small>Vendndodhja sipas rrugës në titull: ${esc(p.rr)}. Burimi: KRPP.</small>`).addTo(m));
+    PLAN27.filter(x=>x[4]).forEach(x=>L.marker([x[4][0],x[4][1]],{icon:L.divIcon({className:"",html:`<div class="p27pin">${PLAN_YEAR}</div>`,iconSize:[44,24],iconAnchor:[22,12]})}).bindPopup(`<b>${esc(x[0])}</b><br>Planifikuar në buxhetin ${PLAN_YEAR}<br><small>Vendndodhja sipas rrugës në emrin e projektit (OSM).</small>`).addTo(m));
     const lay=L.layerGroup(gz.getLayers().filter(x=>mine(x.feature)));if(lay.getLayers().length)m.fitBounds(L.featureGroup(lay.getLayers()).getBounds(),{padding:[20,20]});
     setTimeout(()=>m.invalidateSize(),350)}).catch(()=>{const el=$("#rmMap");if(el)el.innerHTML=`<div class="card empty"><p>Harta nuk u ngarkua. Kontrollo lidhjen me internetin.</p></div>`})}
 const SOURCES=[
@@ -2153,8 +2469,8 @@ function openSources(){openSheet(`<h2 class="sh-title sm">Burimet e të dhënave
 let CY="all";
 function cityHTML(){const ys=[...new Set(CITY.map(c=>c.y))].sort().reverse(),L=CITY.filter(c=>CY==="all"||c.y==CY),ok=L.filter(c=>!c.x),x=L.filter(c=>c.x),mx=Math.max(1,...L.map(c=>c.v));
   return `<div class="chips" style="margin:0 0 12px">${[["all","Të gjitha"],...ys.map(y=>[String(y),String(y)])].map(([k,l])=>`<button class="chip ${CY===k?"on":""}" data-act="cityyear:${k}">${l}</button>`).join("")}</div>
-  <div class="ct-sum"><div><b>${ok.length}</b><small>tenderë</small></div><div><b>€${compact(ok.reduce((a,c)=>a+c.v,0))}</b><small>vlera e tenderëve</small></div><div><b>${x.length}</b><small>të anuluar</small></div></div>
-  <div class="ct-list">${L.slice(0,150).map((c,i)=>`<div class="ct-row ${c.x?"x":""}" style="--i:${Math.min(i,30)}"><span>${esc(c.t)}<small style="display:block">${c.y}${c.x?`<span class="ct-tag">${c.x}</span>`:c.k?`<span class="ct-tag">kontraktuar</span>`:""}</small></span><b>${eur(c.v)}</b><div class="ct-bar"><i style="--w:${(c.v/mx).toFixed(3)}"></i></div></div>`).join("")}</div>
+  <div class="ct-sum"><div><b>${ok.length}</b><small>tenderë</small></div><div><b>${x.length}</b><small>të anuluar</small></div></div>
+  <div class="ct-list">${L.slice(0,150).map((c,i)=>`<div class="ct-row ${c.x?"x":""}" style="--i:${Math.min(i,30)}"><span>${esc(c.t)}<small style="display:block">${c.y}${c.x?`<span class="ct-tag">${c.x}</span>`:c.k?`<span class="ct-tag">kontraktuar</span>`:""}</small></span></div>`).join("")}</div>
   ${L.length>150?`<p class="note">Shfaqen 150 më të mëdhenjtë nga ${L.length}.</p>`:""}<p class="note">Tenderë infrastrukturorë të Komunës që nuk përmendin lagje ose rrugë të identifikueshme. Vlera është ajo e tenderit, jo shuma e paguar. Të anuluarit nuk llogariten. Burimi: KRPP, e-Prokurimi.</p>`}
 function openCity(){openScreen({title:"Investime në nivel qyteti",body:`<div id="cityBox" style="padding:0 16px 24px">${cityHTML()}</div>`})}
 /* ================= Rruga ime, kërkimi, si lexohet ================= */
@@ -2171,7 +2487,7 @@ function showStreet(n){const e=STREETS.find(x=>x[0]===n);if(!e)return;const hs=[
 function openSearch(){openScreen({title:"Kërko projekte",body:`<div style="padding:0 16px 24px"><input class="input" id="srQ" type="search" placeholder="Emri i projektit, rruga ose shkolla" autocomplete="off" aria-label="Kërko projekte"><div id="srRes" class="plist" style="margin-top:12px"></div></div>`});
   const q=$("#srQ");q.focus();q.addEventListener("input",()=>{const v=norm(q.value.trim());if(v.length<3){$("#srRes").innerHTML="";return}
     const L=PROJECTS.filter(p=>norm(p.t+" "+(p.rr||"")+" "+hoodName(p.h)).includes(v)).slice(0,40),C=CITY.filter(c=>norm(c.t).includes(v)).slice(0,20);
-    $("#srRes").innerHTML=(L.map(prow).join("")+C.map(c=>`<div class="card crow"><div class="crow-t"><b>${esc(c.t)}</b><small>${c.y} · ${eur(c.v)} · pa lagje të caktuar${c.x?" · "+c.x:""}</small></div><span class="crow-src">qyteti</span></div>`).join(""))||`<p class="muted">Asnjë projekt nuk u gjet.</p>`})}
+    $("#srRes").innerHTML=(L.map(prow).join("")+C.map(c=>`<div class="card crow"><div class="crow-t"><b>${esc(c.t)}</b><small>${c.y} · pa lagje të caktuar${c.x?" · "+c.x:""}</small></div><span class="crow-src">qyteti</span></div>`).join(""))||`<p class="muted">Asnjë projekt nuk u gjet.</p>`})}
 function openGuide(){openScreen({title:"Si lexohet",body:`<div style="padding:0 16px 24px">
   <p class="sh-sub">Lagjja tregon investimet e Komunës së Prishtinës në lagjen tënde, nga viti 2020. Çdo status vjen nga një dokument publik.</p>
   <div class="card ilist" style="margin:0 0 14px">${Object.entries(STG).map(([k,[l,d,c]])=>`<div style="display:block;padding:12px 0"><span style="display:flex;align-items:center;gap:8px;font-weight:700"><span class="stg-dot" style="background:var(--${c})"></span>${l}</span><small style="display:block;color:var(--ink-2);margin-top:4px">${d}</small></div>`).join("")}</div>
@@ -2179,7 +2495,7 @@ function openGuide(){openScreen({title:"Si lexohet",body:`<div style="padding:0 
   <p class="note">Sipas rregullave të prokurimit, kontrata quhet e kryer plotësisht vetëm me Certifikatën e Pranimit Përfundimtar, e cila nuk publikohet. Prandaj disa projekte shfaqen "Pa konfirmim".</p>
   <button class="btn ghost block" data-act="sources">Burimet e të dhënave</button></div>`})}
 function shareProject(id){const p=proj(id),g=stage(p),[l]=SPILL[g];const link=location.href.split("#")[0]+"#p-"+id;
-  share(p.t,`${p.t}\n${hoodName(p.h)} · ${l}\nÇmimi i Komunës: ${eur(p.plan)}${p.con?` · Kontrata: ${eur(p.con)}`:""}${p.pay&&!p.mix?` · Paguar: ${eur(p.paid)}`:""}\nBurimi: e-Prokurimi, Komuna e Prishtinës\n${link}`)}
+  share(p.t,`${p.t}\n${hoodName(p.h)} · ${l}\nBurimi: e-Prokurimi, Komuna e Prishtinës\n${link}`)}
 function openHearings(){const now=TODAY;openScreen({title:"Dëgjimet publike",body:`<div style="padding:0 16px 24px">
   <p class="sh-sub">Në dëgjimet publike banorët mund të propozojnë projekte dhe të japin mendim për buxhetin dhe rregulloret e Komunës. Diskutimet për buxhetin e vitit pasues mbahen në verë.</p>
   <div class="ct-list">${HEAR.slice().reverse().map((x,i)=>`<div class="ct-row" style="--i:${i}"><span><b style="text-decoration:none;color:var(--ink)">${esc(x.t)}</b><small style="display:block">${x.d}${x.v?" · "+esc(x.v):""}${x.b?` <span class="ct-tag">buxheti</span>`:""}</small></span></div>`).join("")}</div>
@@ -2197,33 +2513,95 @@ const isPublic=p=>{const n=norm(p.name);if(p.layer==="shendet")return /\b(qkmf|q
 function openObjects(hid){const h=hood(hid||S.hood),ly={arsim:"Shkolla dhe çerdhe",shendet:"Shëndetësia",gjelber:"Parqe dhe gjelbërim",sport:"Sport"};
   const P=STATIC_POIS.filter(p=>p.h===h.id&&ly[p.layer]&&!GENERIC.test(p.name));
   openScreen({title:"Objektet publike",body:`<div style="padding:0 16px 24px"><p class="sh-sub">Objektet publike në ${esc(h.name)} dhe projektet e Komunës që i përmendin me emër (nga 2020).</p>
-  ${Object.entries(ly).map(([k,l])=>{const L=P.filter(p=>p.layer===k);if(!L.length)return "";return `<div class="sec" style="padding:0"><h2>${l} <small style="color:var(--ink-3)">${L.length}</small></h2></div><div class="ct-list" style="margin-bottom:14px">${L.map(p=>{const I=objInv(p);return I.length?`<details class="obj"><summary><b>${esc(p.name)}</b><span class="ct-tag">${I.length} investime</span></summary>${I.map(x=>`<div class="obj-i"><span>${x[0]} · ${esc(x[1])}</span><b>${eur(x[2])}</b><small>${x[3]==="plan"?"planifikuar në buxhetin "+PLAN_YEAR:x[3]==="buxhet"?"buxheti i Komunës":"tender"}</small></div>`).join("")}</details>`:`<div class="obj"><b>${esc(p.name)}</b><small>pa projekte me emër nga 2020</small></div>`}).join("")}</div>`}).join("")||`<p class="muted">Nuk ka objekte publike me emër në hartë për këtë lagje.</p>`}
+  ${Object.entries(ly).map(([k,l])=>{const L=P.filter(p=>p.layer===k);if(!L.length)return "";return `<div class="sec" style="padding:0"><h2>${l} <small style="color:var(--ink-3)">${L.length}</small></h2></div><div class="ct-list" style="margin-bottom:14px">${L.map(p=>{const I=objInv(p);return I.length?`<details class="obj"><summary><b>${esc(p.name)}</b><span class="ct-tag">${I.length} investime</span></summary>${I.map(x=>`<div class="obj-i"><span>${x[0]} · ${esc(x[1])}</span><small>${x[3]==="plan"?"planifikuar në buxhetin "+PLAN_YEAR:x[3]==="buxhet"?"buxheti i Komunës":"tender"}</small></div>`).join("")}</details>`:`<div class="obj"><b>${esc(p.name)}</b><small>pa projekte me emër nga 2020</small></div>`}).join("")}</div>`}).join("")||`<p class="muted">Nuk ka objekte publike me emër në hartë për këtë lagje.</p>`}
   <p class="note">Objektet: OpenStreetMap. Investimet: e-Prokurimi dhe buxheti i Komunës; lidhen kur emri i objektit përmendet në titull.</p></div>`})}
 function hoodSummary(hid){const h=hood(hid),P=PROJECTS.filter(p=>p.h===h.id),all=P.flatMap(p=>[p,...(p.rel||[])]);
   const signedL=all.filter(x=>!x.fail&&signed(x)),con=signedL.reduce((a,x)=>a+(x.con||0),0);
   const cap=[...Object.entries(CAPY).flatMap(([y,C])=>C),...CAPITAL].filter(c=>c.h===h.id),paid=cap.reduce((a,c)=>a+c.p,0);
-  const p27=plan27(h.id),own27=p27.filter(x=>x[2].length===1).reduce((a,x)=>a+x[1],0),cats={};P.forEach(p=>cats[p.c]=(cats[p.c]||0)+1);const sc=stageCounts(h.id);return{h,signedL,con,paid,p27,own27,cats,sc}}
+  const p27=plan27(h.id),own27=p27.filter(x=>x[2].length===1).length,cats={};P.forEach(p=>cats[p.c]=(cats[p.c]||0)+1);const sc=stageCounts(h.id);return{h,signedL,con,paid,p27,own27,cats,sc}}
 function openSummary(hid){const S0=hoodSummary(hid||S.hood);
   openScreen({title:"Përmbledhja e lagjes",body:`<div style="padding:0 16px 24px"><h2 class="sh-title" style="margin:0 0 4px">${esc(S0.h.name)}</h2><p class="sh-sub">Investimet e Komunës së Prishtinës nga viti 2020.</p>
-  <div class="ct-sum"><div><b>${S0.signedL.length}</b><small>kontrata të nënshkruara</small></div><div><b>€${compact(S0.con)}</b><small>vlera e tyre</small></div><div><b>€${compact(S0.paid)}</b><small>paguar 2023–2026</small></div></div>
+  <div class="ct-sum"><div><b>${S0.signedL.length}</b><small>kontrata të nënshkruara</small></div><div><b>${S0.sc.punim}</b><small>në zbatim</small></div><div><b>${S0.p27.length}</b><small>planifikuar ${PLAN_YEAR}</small></div></div>
   <div class="card ilist" style="margin:0 0 14px">${Object.entries(STG).map(([k,[l,,c]])=>`<div><span style="display:flex;align-items:center;gap:8px"><span class="stg-dot" style="background:var(--${c})"></span>${l}</span><b>${S0.sc[k]}</b></div>`).join("")}</div>
   <div class="card ilist" style="margin:0 0 14px">${Object.entries(S0.cats).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`<div><span>${CATS[k].l}</span><b>${n}</b></div>`).join("")}</div>
-  ${S0.p27.length?`<div class="card ilist" style="margin:0 0 14px"><div><span>Planifikuar për ${PLAN_YEAR}</span><b>${S0.p27.length} projekte</b></div>${S0.own27?`<div><span>Vetëm për këtë lagje</span><b>${eur(S0.own27)}</b></div>`:""}</div>`:""}
+  ${S0.p27.length?`<div class="card ilist" style="margin:0 0 14px"><div><span>Planifikuar për ${PLAN_YEAR}</span><b>${S0.p27.length} projekte</b></div>${S0.own27?`<div><span>Vetëm për këtë lagje</span><b>${S0.own27} projekte</b></div>`:""}</div>`:""}
   <div style="display:grid;gap:8px"><button class="btn primary block" data-act="tab:invest">Shiko projektet</button><button class="btn ghost block" data-act="objects">Objektet publike</button><button class="btn ghost block" data-act="cmp">Krahaso me lagjet e tjera</button></div>
   <p class="note">"Paguar" përfshin linjat e buxhetit kapital që e përmendin lagjen në raportet financiare të Komunës 2023–2026.</p></div>`})}
 function open2027(hid){const h=hood(hid||S.hood),L=plan27(h.id).sort((a,b)=>b[1]-a[1]),C=city27(),T=PROJECTS.filter(p=>p.h===h.id&&stage(p)==="tender");
-  openScreen({title:"Çka vjen në ${PLAN_YEAR}",body:`<div style="padding:0 16px 24px"><h2 class="sh-title" style="margin:0 0 4px">${esc(h.name)}</h2><p class="sh-sub">Projektet që Komuna ka planifikuar për vitin ${PLAN_YEAR}.</p>
-  ${L.length?`<div class="ct-list" style="margin-bottom:14px">${L.map((x,i)=>`<div class="ct-row" style="--i:${i}"><span>${esc(x[0])}<small style="display:block">${x[3]||""}${x[2].length>1?` · i përbashkët për ${x[2].length} lagje`:""}</small></span><b style="text-decoration:none;color:var(--ink)">${eur(x[1])}</b></div>`).join("")}</div>`:`<div class="card empty" style="margin-bottom:14px"><p>Asnjë projekt i buxhetit ${PLAN_YEAR} nuk e përmend ${esc(h.name)} me emër.</p></div>`}
+  openScreen({title:`Çka vjen në ${PLAN_YEAR}`,body:`<div style="padding:0 16px 24px"><h2 class="sh-title" style="margin:0 0 4px">${esc(h.name)}</h2><p class="sh-sub">Projektet që Komuna ka planifikuar për vitin ${PLAN_YEAR}.</p>
+  ${L.length?`<div class="ct-list" style="margin-bottom:14px">${L.map((x,i)=>`<div class="ct-row" style="--i:${i}"><span>${esc(x[0])}<small style="display:block">${x[3]||""}${x[2].length>1?` · i përbashkët për ${x[2].length} lagje`:""}</small></span></div>`).join("")}</div>`:`<div class="card empty" style="margin-bottom:14px"><p>Asnjë projekt i buxhetit ${PLAN_YEAR} nuk e përmend ${esc(h.name)} me emër.</p></div>`}
   ${T.length?`<div class="sec" style="padding:0"><h2>Tani në tenderim</h2></div><div class="plist" style="margin-bottom:14px">${T.map(prow).join("")}</div>`:""}
-  <div class="sec" style="padding:0"><h2>Projektet e mëdha për gjithë qytetin</h2></div><div class="ct-list" style="margin-bottom:14px">${C.slice(0,12).map((x,i)=>`<div class="ct-row" style="--i:${i}"><span>${esc(x[0])}<small style="display:block">${x[3]||""}</small></span><b style="text-decoration:none;color:var(--ink)">${eur(x[1])}</b></div>`).join("")}</div>
+  <div class="sec" style="padding:0"><h2>Projektet e mëdha për gjithë qytetin</h2></div><div class="ct-list" style="margin-bottom:14px">${C.slice(0,12).map((x,i)=>`<div class="ct-row" style="--i:${i}"><span>${esc(x[0])}<small style="display:block">${x[3]||""}</small></span></div>`).join("")}</div>
   <p class="note">Burimi: ${P27SRC}. Shumat janë të planifikuara; zbatimi varet nga tenderët dhe kontratat.</p></div>`})}
-let CMPK="con";
-function cmpData(){return HOODS.map(h=>{const S0=hoodSummary(h.id);return{h,con:S0.con,paid:S0.paid,p27:S0.own27,punim:S0.sc.punim,n:S0.signedL.length}})}
-function cmpHTML(){const M={con:["Vlera e kontratave nga 2020",x=>x.con,eur],paid:["Paguar 2023–2026",x=>x.paid,eur],p27:["Planifikuar "+PLAN_YEAR+" (vetëm për lagjen)",x=>x.p27,eur],punim:["Projekte në zbatim",x=>x.punim,v=>v]};
+const KOM26=[["Gllogovc",48079,21465334,2269199,23734533],["Fushë Kosovë",63949,22379835,4423751,26803586],["Lipjan",55044,24396319,3368140,27764459],["Obiliq",22815,14883517,1398314,16281831],["Podujevë",70975,32420629,2358325,34778954],["Prishtinë",227466,108288677,41244772,151533449],["Shtime",24308,10584488,859497,11443985],["Graçanicë",18486,9695110,2835540,12530650],["Dragash",20140,12665153,589728,13254882],["Prizreni",147246,62279445,11365868,75045313],["Rahovec",41799,19296320,2251414,21547734],["Suharekë",45749,21141279,2648591,23789870],["Malishevë",43888,20144762,1943948,22088710],["Mamushë",5607,3422343,99793,3522136],["Deçan",27775,13583695,968279,14551974],["Gjakovë",78699,35573121,6820123,42393244],["Istog",33008,15087472,1600274,16687746],["Klinë",30503,14787114,1551784,16338898],["Pejë",82745,35770288,6183551,41953839],["Junik",3943,2343311,195301,2538612],["Leposaviq",3185,6098918,107756,6206674],["Mitrovica e Jugut",64742,28718756,3700000,32418756],["Skenderaj",40664,18504483,1740912,20245395],["Vushtrri",61528,26464288,3827647,30291935],["Zubin Potok",763,3309632,68072,3377704],["Zveçan",434,3252126,76600,3328726],["Mitrovica Veriore",2326,6579584,135700,6715284],["Gjilan",82980,36107722,5821202,41928924],["Kaçanik",27716,12334620,1065133,13399753],["Kamenicë",22868,14381187,1223917,15605104],["Novobërdë",4493,4175382,465957,4641339],["Shtërpcë",10771,7260735,410525,7671260],["Ferizaj",109255,45408225,7660269,53068494],["Viti",35566,17029555,1294660,18324215],["Partesh",3240,2514923,251737,2766660],["Han i Elezit",8533,3877962,356720,4234682],["Kllokot",3041,1741536,208107,1949643],["Ranillugë",2481,2595817,112349,2708166]];
+/* Buxheti i komunave 2026: Ligji Nr. 10/L-001, Tabela 4.3 (GZ). Popullsia: ASK, regjistrimi 2024. [komuna, banorë, transfere qeveritare, të hyra vetanake, të hyra totale] */
+let K26M="tr";
+const eur0=n=>"€"+Math.round(n).toLocaleString("en-US");
+function k26HTML(){const TP=KOM26.reduce((a,x)=>a+x[1],0),TT=KOM26.reduce((a,x)=>a+x[2],0),M={tr:["Transfere nga shteti për banor",x=>x[2]/x[1]],vet:["Të hyra vetanake për banor",x=>x[3]/x[1]]},[,f]=M[K26M];
+  const D=KOM26.filter(x=>x[1]>=10000).sort((a,b)=>f(b)-f(a)),mx=Math.max(...D.map(f)),me=KOM26.find(x=>x[0]==="Prishtinë");
+  return `<div class="card gap-card"><small>Komuna e Prishtinës, buxheti 2026</small><div class="big" style="margin:4px 0 2px">${eur0(me[2]/me[1])}</div><small>transfere nga shteti për çdo banor (gjithsej ${(me[2]/1e6).toFixed(1).replace(".",",")} mln €)</small>
+  <div class="gap-leg" style="margin-top:12px"><span>Të hyra vetanake për banor (taksa dhe tarifa komunale): <b>${eur0(me[3]/me[1])}</b></span><span>Pjesa e popullsisë së Kosovës: <b>${(me[1]/TP*100).toFixed(1).replace(".",",")}%</b></span><span>Pjesa e transfereve për komunat: <b>${(me[2]/TT*100).toFixed(1).replace(".",",")}%</b></span></div></div>
+  <div class="chips" style="margin:12px -16px 4px;padding:0 16px">${Object.entries(M).map(([k,[t]])=>`<button class="chip ${K26M===k?"on":""}" data-act="k26m:${k}">${t}</button>`).join("")}</div>
+  <div class="ct-list">${D.map((x,i)=>`<div class="ct-row ${x[0]==="Prishtinë"?"me-row":""}" style="--i:${Math.min(i,25)}"><span>${i+1}. ${esc(x[0])}<small style="display:block">${x[1].toLocaleString("en-US")} banorë</small></span><b style="text-decoration:none;color:var(--ink)">${eur0(f(x))}</b><div class="ct-bar"><i style="--w:${(f(x)/mx).toFixed(3)}"></i></div></div>`).join("")}</div>`}
+function openKom26(){openScreen({title:"Paratë e komunave",body:`<div style="padding:0 16px 24px"><p class="hint" style="margin:0 4px 12px">Sa para marrin komunat nga buxheti i shtetit dhe sa mbledhin vetë, për çdo banor, sipas buxhetit të vitit 2026.</p><div id="k26Box">${k26HTML()}</div>
+  <p class="note" style="margin:12px 4px 0"><b>Çka nuk dihet:</b> sa tatime paguajnë banorët e secilës komuna te shteti (TVSH, tatim në të ardhura, doganë) nuk publikohet sipas vendbanimit. Ndaj nuk mund të llogarisim sa "kthehet" nga ajo që ka paguar qytetari, por vetëm sa merr komuna për banor.</p>
+  <p class="note" style="margin:8px 4px 0">Transferet përfshijnë grantin e përgjithshëm, grantin për arsim dhe shëndetësi dhe grantet e posaçme. Prishtina ka edhe grant shtesë si kryeqytet (20,3 mln €). Komunat me më pak se 10,000 banorë nuk shfaqen në renditje, sepse grantet e posaçme i bëjnë shifrat për banor shumë të larta (në veri regjistrimi ka numëruar shumë më pak banorë sesa ka llogaritur formula e grantit).</p>
+  <p class="note" style="margin:8px 4px 0">Burimet: <a href="https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682" target="_blank" rel="noopener">Ligji Nr. 10/L-001 për ndarjet buxhetore 2026</a>, Tabela 4.3 (Gazeta Zyrtare), dhe regjistrimi i popullsisë 2024 (ASK). Llogaritjet për banor janë të Lagjja.</p></div>`})}
+function openBuxhet(){const G=GAP27,m=n=>String(n).replace(".",","),TP=KOM26.reduce((a,x)=>a+x[1],0),TT=KOM26.reduce((a,x)=>a+x[2],0),me=KOM26.find(x=>x[0]==="Prishtinë"),
+  big=KOM26.filter(x=>x[1]>=60000).sort((a,b)=>b[1]-a[1]),q=t=>`<blockquote class="gq">“${t}”<cite>Instituti GAP, Projektbuxheti 2027</cite></blockquote>`;
+  openScreen({title:"Buxheti",body:`<div class="bx">
+  <p class="hint" style="margin:0 4px 6px">Çka thotë buxheti për Prishtinën dhe për komunat. Çdo pjesë e tregon burimin.</p>
+
+  <h2 class="bx-h">Prishtina, buxheti 2026</h2>
+  <div class="card gap-card"><div class="big" style="margin:0 0 2px">${eur0(me[2]/me[1])}</div><small>transfere nga shteti për çdo banor (gjithsej ${(me[2]/1e6).toFixed(1).replace(".",",")} mln €), plus ${eur0(me[3]/me[1])} të hyra vetanake për banor.</small>
+   <div class="gap-leg" style="margin-top:10px"><span>Pjesa e popullsisë së Kosovës: <b>${(me[1]/TP*100).toFixed(1).replace(".",",")}%</b></span><span>Pjesa e transfereve për komunat: <b>${(me[2]/TT*100).toFixed(1).replace(".",",")}%</b></span></div></div>
+  <div class="card gap-card" style="margin-top:10px"><small>Komunat e mëdha, për banor</small>
+   <div class="bx-tab"><span></span><b>Nga shteti</b><b>Vetanake</b>${big.map(x=>`<span class="${x[0]==="Prishtinë"?"me":""}">${esc(x[0])}</span><b>${eur0(x[2]/x[1])}</b><b>${eur0(x[3]/x[1])}</b>`).join("")}</div></div>
+  <p class="note">Sa tatime paguajnë banorët e secilës komunë te shteti nuk publikohet sipas vendbanimit, ndaj nuk mund të llogaritet sa "kthehet". Burimet: <a href="https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682" target="_blank" rel="noopener">Ligji 10/L-001, Tabela 4.3</a> dhe regjistrimi 2024 (ASK). Llogaritjet për banor janë të Lagjja.</p>
+
+  <h2 class="bx-h">Kosova 2027, investimet kapitale</h2>
+  <div class="card gap-card"><div class="big" style="margin:0 0 2px">${m(G.tot)} mln €</div><small>${m(G.rritja)}% më shumë se në 2026</small>
+   <div class="gap-bar" aria-hidden="true"><i style="--w:${G.qe[1]};--c:var(--gold)"></i><i style="--w:${G.lo[1]};--c:var(--sky)"></i></div>
+   <div class="gap-leg"><span><i style="background:var(--gold)"></i>Niveli qendror <b>${m(G.qe[0])} mln €</b> (${G.qe[1]}%)</span><span><i style="background:var(--sky)"></i>Komunat <b>${m(G.lo[0])} mln €</b> (${G.lo[1]}%)</span></div>
+   <div class="gap-bar" aria-hidden="true" style="margin-top:16px"><i style="--w:${G.vaz[1]};--c:var(--violet)"></i><i style="--w:${G.re[1]};--c:var(--green)"></i></div>
+   <div class="gap-leg"><span><i style="background:var(--violet)"></i>Projekte në vazhdim <b>${m(G.vaz[0])} mln €</b> (${G.vaz[1]}%)</span><span><i style="background:var(--green)"></i>Projekte të reja <b>${m(G.re[0])} mln €</b> (${G.re[1]}%)</span></div></div>
+
+  <h2 class="bx-h">Komunat në 2027</h2>
+  <div class="card gap-card"><div class="big" style="margin:0 0 2px">${m(908)} mln €</div><small>buxheti i 38 komunave, rreth 5% më shumë se në 2026</small>
+   <div class="gap-leg" style="margin-top:10px"><span>Grante nga shteti: <b>${m(771)} mln €</b> (85%)</span><span>Granti i përgjithshëm: <b>${m(385)} mln €</b></span><span>Granti për arsim: <b>${m(261)} mln €</b> (3% më pak)</span><span>Të hyra vetanake: <b>${m(132)} mln €</b></span><span>Prishtina: <b>rreth 161 mln €</b>, buxheti më i madh</span></div></div>
+
+  <h2 class="bx-h">Çka thotë GAP</h2>
+  ${q("Zero euro për Grantin e performancës në vitin 2027.")}
+  ${q("Granti shtesë për Kryeqytetin është për mbi 870 mijë euro më i ulët se vlera e llogaritur sipas nenit 19 të Ligjit për Kryeqytetin.")}
+  ${q("Pjesa dërrmuese e investimeve kapitale shkon për projekte të filluara vite më herët, që tregon dinamikë të ulët të realizimit të investimeve.")}
+  <p class="note">Këto janë vlerësime të Institutit GAP, jo të Lagjja. Shumat janë të planifikuara në projektbuxhet, jo shpenzime. <a href="https://www.institutigap.org/documents/42865_Projektbuxheti_2027_f.pdf" target="_blank" rel="noopener">Analiza e plotë (PDF)</a></p>
+  </div>`})}
+const GAP27={tot:1070.5,qe:[823.5,77],lo:[247.0,23],vaz:[888.3,83],re:[182.2,17],rritja:7.2,reQ:[112.8,"qendror"],reL:[69.4,"lokal"],src:"Instituti GAP, duke përdorur të dhënat e Projektligjit për buxhetin 2027 dhe Ligjit të buxhetit 2026 (analiza e plotë e botuar në institutigap.org)"};
+function openGap27(){const G=GAP27,m=n=>String(n).replace(".",",");
+  openScreen({title:"Investimet kapitale 2027",body:`<div style="padding:0 16px 24px"><p class="hint" style="margin:0 4px 12px">Projektbuxheti i Kosovës për vitin 2027, pjesa e investimeve kapitale (qeveria qendrore dhe komunat bashkë). Kjo nuk është buxheti i Komunës së Prishtinës.</p>
+  <div class="card gap-card"><small>Gjithsej investime kapitale</small><div class="big" style="margin:4px 0 2px">${m(G.tot)} mln €</div><small>${m(G.rritja)}% më shumë se në 2026</small>
+  <div class="gap-bar" aria-hidden="true"><i style="--w:${G.qe[1]};--c:var(--gold)"></i><i style="--w:${G.lo[1]};--c:var(--sky)"></i></div>
+  <div class="gap-leg"><span><i style="background:var(--gold)"></i>Niveli qendror <b>${m(G.qe[0])} mln €</b> (${G.qe[1]}%)</span><span><i style="background:var(--sky)"></i>Komunat <b>${m(G.lo[0])} mln €</b> (${G.lo[1]}%)</span></div></div>
+  <div class="card gap-card" style="margin-top:12px"><small>Sa shkon për projekte ekzistuese dhe sa për të reja</small>
+  <div class="gap-bar" aria-hidden="true"><i style="--w:${G.vaz[1]};--c:var(--violet)"></i><i style="--w:${G.re[1]};--c:var(--green)"></i></div>
+  <div class="gap-leg"><span><i style="background:var(--violet)"></i>Projekte në vazhdim <b>${m(G.vaz[0])} mln €</b> (${G.vaz[1]}%)</span><span><i style="background:var(--green)"></i>Projekte të reja <b>${m(G.re[0])} mln €</b> (${G.re[1]}%)</span></div>
+  <p class="note" style="margin:10px 0 0">Projektet e reja: ${m(G.reQ[0])} mln € në nivelin qendror dhe ${m(G.reL[0])} mln € te komunat.</p></div>
+  <div class="card gap-card" style="margin-top:12px"><small>Buxheti i komunave 2027 (të gjitha 38 komunat)</small><div class="big" style="margin:4px 0 2px">${m(908)} mln €</div><small>rreth 5% më shumë se në 2026</small>
+  <div class="gap-leg" style="margin-top:12px"><span>Grante nga shteti: <b>${m(771)} mln €</b> (85%)</span><span>Granti i përgjithshëm: <b>${m(385)} mln €</b> (rreth 12% më shumë)</span><span>Granti për arsim: <b>${m(261)} mln €</b> (3% më pak)</span><span>Granti për shëndetësi: <b>${m(86)} mln €</b></span><span>Të hyra vetanake: <b>${m(132)} mln €</b> (7% më shumë, rreth 15% e buxheteve)</span></div></div>
+  <div class="card gap-card" style="margin-top:12px"><small>Komunat me buxhetin më të madh në 2027 (afërsisht)</small>
+  <div class="gap-leg" style="margin-top:10px"><span>Prishtina: <b>161 mln €</b> (më e madhja; merr edhe grantin shtesë si kryeqytet)</span><span>Prizreni: <b>79 mln €</b></span><span>Ferizaj: <b>56 mln €</b></span><span>Peja, Gjakova, Gjilani: <b>rreth 44 mln €</b> secila</span></div>
+  <p class="note" style="margin:10px 0 0">Pesë komunat e mëdha (Prishtina, Prizreni, Ferizaj, Peja, Gjakova) sigurojnë 59% të të hyrave vetanake të të gjitha komunave.</p></div>
+  <div class="card gap-card" style="margin-top:12px"><small>Investimet e ministrive nëpër komuna, 2027</small><div class="big" style="margin:4px 0 2px">${m(142.5)} mln €</div><small>17,3% e investimeve kapitale të nivelit qendror</small>
+  <div class="gap-leg" style="margin-top:10px"><span>Për projekte të vazhduara: <b>${m(132.8)} mln €</b> (93%)</span><span>Për projekte të reja: <b>${m(9.7)} mln €</b> (7%)</span><span>Nga projektet e reja, Prishtinës i takojnë <b>${m(2.48)} mln €</b> (26%)</span></div></div>
+  <p class="note" style="margin:12px 4px 0">Burimi: ${G.src}. Shifrat janë nga analiza e Institutit GAP "Projektbuxheti 2027: analizë e të hyrave dhe shpenzimeve"; ne marrim vetëm shifrat dhe e tregojmë burimin. Janë shuma të planifikuara në projektbuxhet, jo shpenzime.</p>
+  <a class="btn ghost block" style="margin-top:14px" href="https://www.institutigap.org/documents/42865_Projektbuxheti_2027_f.pdf" target="_blank" rel="noopener">${ic("ext",16)}Analiza e plotë e GAP (PDF)</a></div>`})}
+let CMPK="n";
+function cmpData(){return HOODS.map(h=>{const S0=hoodSummary(h.id);return{h,done:S0.sc.perfunduar,p27:S0.own27,punim:S0.sc.punim,n:S0.signedL.length}})}
+function cmpHTML(){const M={n:["Kontrata nga 2020",x=>x.n,v=>v],punim:["Në zbatim",x=>x.punim,v=>v],paid:["Paguar plotësisht",x=>x.done,v=>v],p27:["Planifikuar "+PLAN_YEAR,x=>x.p27,v=>v]};
   const [l,f,fm]=M[CMPK],D=cmpData().sort((a,b)=>f(b)-f(a)),mx=Math.max(1,...D.map(f));
   return `<div class="chips" style="margin:0 0 12px">${Object.entries(M).map(([k,[t]])=>`<button class="chip ${CMPK===k?"on":""}" data-act="cmpk:${k}">${t}</button>`).join("")}</div>
   <div class="ct-list">${D.map((x,i)=>`<div class="ct-row ${x.h.id===S.hood?"me-row":""}" style="--i:${Math.min(i,25)}"><span>${i+1}. ${esc(x.h.name)}${x.h.id===S.hood?' <span class="ct-tag">lagjja jote</span>':""}<small style="display:block">${x.n} kontrata nga 2020</small></span><b style="text-decoration:none;color:var(--ink)">${fm(f(x))}</b><div class="ct-bar"><i style="--w:${(f(x)/mx).toFixed(3)}"></i></div></div>`).join("")}</div>
-  <p class="note">Vetëm investimet e Komunës që përmendin lagjen me emër ose rrugë. Projektet për gjithë qytetin nuk përfshihen. Nuk llogaritet "për banor", sepse popullsia sipas lagjeve nuk publikohet.</p>`}
+  <p class="note">Vetëm projektet e Komunës që përmendin lagjen me emër ose rrugë. Projektet për gjithë qytetin nuk përfshihen. Nuk llogaritet "për banor", sepse popullsia sipas lagjeve nuk publikohet.</p>`}
 function openCompare(){openScreen({title:"Krahaso lagjet",body:`<div id="cmpBox" style="padding:0 16px 24px">${cmpHTML()}</div>`})}
 const ACT={
  cmp:()=>openCompare(),
@@ -2249,11 +2627,11 @@ const ACT={
  rloc:(_,b)=>{if(!navigator.geolocation){toast("Kjo pajisje nuk e jep vendndodhjen","pin");return}b.innerHTML=`<span class="spin"></span>`;b.disabled=true;
    navigator.geolocation.getCurrentPosition(p=>{R.loc={label:`${p.coords.latitude.toFixed(5)}, ${p.coords.longitude.toFixed(5)}`,acc:`Saktësia rreth ${Math.round(p.coords.accuracy)} m`};$("#rLocT").textContent=R.loc.label;$("#rLocS").textContent=R.loc.acc;b.textContent="Rifresko";b.disabled=false;haptic(10)},
    ()=>{b.textContent="Përdor GPS";b.disabled=false;toast("Vendndodhja nuk u lejua. Raportimi lidhet me lagjen.","pin")},{enableHighAccuracy:true,timeout:9000})},
- rsend:()=>{const d=R.desc.trim();if(d.length<5&&!R.photo){const t=$("#rDesc");t.classList.remove("shake");void t.offsetWidth;t.classList.add("shake");t.focus();toast("Shkruaj një përshkrim të shkurtër ose shto një foto","alert");return}
+ rsend:()=>{const d=R.desc.trim();if(PRIV.test(d)){privBlock($("#rDesc"),"Hiq numrat e telefonit ose email-et nga përshkrimi");return}if(d.length<5&&!R.photo){const t=$("#rDesc");t.classList.remove("shake");void t.offsetWidth;t.classList.add("shake");t.focus();toast("Shkruaj një përshkrim të shkurtër ose shto një foto","alert");return}
    const rep={id:"m"+Date.now(),t:d?(d.length>64?d.slice(0,62)+"…":d):RCATS[R.cat].l,c:R.cat,h:S.hood,st:0,n:1,ago:"tani",mine:true,loc:R.loc};S.myReports.unshift(rep);save();
    const API=window.LAGJJA_API||"";if(API){fetch(API+"/reports",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({hood:S.hood,kategoria:({mbeturina:"mbetje",kanalizim:"uje"})[R.cat]||R.cat,pershkrimi:(d||RCATS[R.cat].l+" (pa përshkrim)").padEnd(10,"."),lat:R.loc&&R.loc.lat||null,lon:R.loc&&R.loc.lon||null})}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{rep.sid=j.id;save()}).catch(()=>{})}
    setSheet(doneHTML("Raportimi u ruajt",API?"Raportimi u ruajt në serverin e Lagjja. Nuk është dërguar ende te institucioni dhe nuk ka konfirmim pranimi prej tij.":"Raportimi u ruajt vetëm në pajisjen tënde. Nuk është dërguar te asnjë institucion.",rep.id));fireConfetti();renderHome(false);renderRail();if(mapReady&&LAY.has("probleme")){removeLayer("probleme");setTimeout(()=>addLayer("probleme"),250)}},
- rdup:id=>{S.confirms[id]=true;save();const r=allReports().find(x=>x.id===id);setSheet(doneHTML("Konfirmimi u shtua",`Problemi tani ka ${r.n+1} konfirmime. Sa më shumë konfirmime, aq më shpejt trajtohet.`,id,false));fireConfetti()},
+ rdup:id=>{S.confirms[id]=true;save();const r=allReports().find(x=>x.id===id);setSheet(doneHTML("Konfirmimi u shtua",`Konfirmimi yt u ruajt në këtë pajisje.`,id,false));fireConfetti()},
  rview:id=>{swapTop();openReports(S.myReports.some(r=>r.id===id)?"mine":"lagje",id)},
  reports:()=>openReports("lagje"),
  myreports:()=>openReports("mine"),
@@ -2264,6 +2642,8 @@ const ACT={
    haptic(on?14:6);if(on)toast("Faleminderit! Konfirmimi u shtua")},
  project:id=>openProject(id),
  poiproj:id=>{swapTop();openProject(id)},
+ pv:(a,b)=>{const[id,v]=a.split("|"),n=+v;S.pv[id]=S.pv[id]===n?0:n;save();const box=b.closest("[data-vote]");$$('[data-act^="pv:"]',box).forEach(x=>{const on=+x.dataset.act.split("|")[1]===S.pv[id];x.classList.toggle("on",on);x.setAttribute("aria-pressed",on)});haptic(8)},
+ fd:(a,b)=>{const[id,k]=a.split("|");S.field[id]=S.field[id]===k?"":k;save();const box=b.closest("[data-vote]");$$('[data-act^="fd:"]',box).forEach(x=>{const on=x.dataset.act.split("|")[1]===S.field[id];x.classList.toggle("on",on);x.setAttribute("aria-pressed",on)});haptic(8)},
  follow:(id,b)=>{S.follows[id]=!S.follows[id];save();const on=S.follows[id];b.classList.toggle("primary",!on);b.classList.toggle("ghost",on);$("span",b).textContent=on?"Po e ndjek":"Ndiq projektin";haptic(10);toast(on?"Do të njoftohesh për çdo ndryshim":"Nuk e ndjek më projektin","bell")},
  share:id=>shareProject(id),
  sharepost:id=>{const p=allPosts().find(x=>x.id===id);share("Lagjja",p.text)},
@@ -2277,26 +2657,42 @@ const ACT={
  readall:()=>{NOTIFS.forEach(n=>S.read[n.id]=true);save();$$(".nrow.unread").forEach(e=>e.classList.remove("unread"));refreshBadges();toast("Të gjitha u shënuan si të lexuara")},
  profile:()=>openProfile(),
  proposals:()=>openProposals(),
- propnew:()=>openSheet(`<h2 class="sh-title">Propozo një ide</h2><p class="sh-sub">Fqinjët votojnë 30 ditë. Rezultati i dërgohet këshillit të lagjes.</p><label class="field"><span>Titulli</span><input id="pqT" maxlength="80" placeholder="P.sh. Ulëse te stacioni i autobusit"></label><label class="field"><span>Përshkrimi</span><textarea id="pqD" rows="3" maxlength="300" placeholder="Çfarë problemi zgjidh dhe ku?"></textarea></label><button class="btn primary block" data-act="proppub">Publiko propozimin</button>`),
- proppub:()=>{const t=$("#pqT").value.trim(),d=$("#pqD").value.trim();if(t.length<4){const e=$("#pqT");e.classList.remove("shake");void e.offsetWidth;e.classList.add("shake");e.focus();return}const q={id:"uq"+Date.now(),t,d:d||"Pa përshkrim.",pro:0,con:0,days:30,by:S.name||"Ti"};S.props.unshift(q);save();closeTop();const l=$("#propList");if(l){l.insertAdjacentHTML("afterbegin",propCard(q));l.firstElementChild.classList.add("rcard","new")}toast("Propozimi u publikua")},
+ propnew:()=>openSheet(`<h2 class="sh-title">Propozo një ide</h2><p class="sh-sub">Fqinjët votojnë 30 ditë. Votimi është mendim i banorëve dhe nuk i dërgohet automatikisht asnjë institucioni.</p><label class="field"><span>Titulli</span><input id="pqT" maxlength="80" placeholder="P.sh. Ulëse te stacioni i autobusit"></label><label class="field"><span>Përshkrimi</span><textarea id="pqD" rows="3" maxlength="300" placeholder="Çfarë problemi zgjidh dhe ku?"></textarea></label><button class="btn primary block" data-act="proppub">Publiko propozimin</button>`),
+ proppub:()=>{const t=$("#pqT").value.trim(),d=$("#pqD").value.trim();if(PRIV.test(t+" "+d)){privBlock($("#pqD"));return}if(t.length<4){const e=$("#pqT");e.classList.remove("shake");void e.offsetWidth;e.classList.add("shake");e.focus();return}const q={id:"uq"+Date.now(),t,d:d||"Pa përshkrim.",pro:0,con:0,days:30,by:S.name||"Ti"};S.props.unshift(q);save();closeTop();const l=$("#propList");if(l){l.insertAdjacentHTML("afterbegin",propCard(q));l.firstElementChild.classList.add("rcard","new")}toast("Propozimi u publikua")},
  vote:a=>{const[id,d]=a.split("|");if(S.votes[id]===d)delete S.votes[id];else S.votes[id]=d;save();const q=allProps().find(x=>x.id===id),card=$(`[data-prop="${id}"]`);if(!card)return;const v=S.votes[id],pro=q.pro+(v==="pro"?1:0),con=q.con+(v==="con"?1:0),tot=pro+con||1;
    $(".vbar2 .pro",card).style.flexGrow=pro||.001;$(".vbar2 .con",card).style.flexGrow=con||.001;$(".vmeta span",card).innerHTML=`<b>${Math.round(pro/tot*100)}%</b> pro, ${fmtN(pro+con)} vota`;
    $$(".vbtn",card).forEach(b=>{const on=b.dataset.act.endsWith("|"+v);b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});haptic(12);if(v){burst($(`.vbtn.${v}`,card),v==="pro"?"var(--green)":"var(--coral)");toast("Vota u regjistrua","vote")}},
  compare:()=>openCompare(),
+ udh:()=>openUdh(),
+ gap27:()=>openGap27(),
+ buxhet:()=>openBuxhet(),
+ kom26:()=>openKom26(),
+ k26m:k=>{K26M=k;const x=$("#k26Box");if(x)x.innerHTML=k26HTML();haptic(5)},
+ bus:()=>openBus(),
+ busl:l=>openBusLine(l),
+ busd:(k,b)=>{BUSV.d=k;const x=$("#busBox");if(x)x.innerHTML=busTopHTML()+`<div id="busImg" style="margin-top:12px">${busImgHTML()}</div>`;haptic(5)},
+ news:t=>openNews(t),
+ ntab:(k,b)=>{NT=k;const x=$("#newsBox");if(x)x.innerHTML=newsBody();haptic(5)},
+ kuvend:()=>openKuvend(),
+ follows:()=>openFollows(),
+ sos:()=>{openSOS();haptic(10)},
+ gsec:id=>{const q=$("#cityQ");if(q&&q.value){q.value="";renderGuide("")}const x=$("#cs-"+id);if(x)x.scrollIntoView({behavior:RM?"auto":"smooth",block:"start"})},
+ rulesview:()=>openSheet(rulesHTML(0)),
+ rulesok:then=>{S.rulesOk=true;save();closeTop();if(then==="1")setTimeout(()=>ACT.compose(),RM?20:420)},
  metric:(k,b)=>{$$(".chip",b.parentElement).forEach(c=>c.classList.toggle("on",c===b));renderCmp(k);haptic(5)},
  ai:()=>openAI(),
  ask:i=>askAI(AIQ[+i]),
  like:(id,b)=>{S.liked[id]=!S.liked[id];if(!S.liked[id])delete S.liked[id];save();const p=allPosts().find(x=>x.id===id),on=!!S.liked[id],n=p.likes+(on?1:0);
    $$(`[data-act="like:${id}"]`).forEach(x=>{x.classList.toggle("on",on);x.setAttribute("aria-pressed",on);$("span",x).textContent=n;if(on){x.classList.remove("pop");void x.offsetWidth;x.classList.add("pop")}});if(on)burst($(".ic",b));haptic(on?12:5)},
- comments:id=>{const p=allPosts().find(x=>x.id===id);const sample=p.mine?[]:[{a:"Gent L.",t:"Faleminderit që e ndatë!"},{a:"Mimoza T.",t:"Shumë e dobishme, do t'ua tregoj edhe fqinjëve."}];const list=()=>[...(S.comments[id]||[]),...sample].map(c=>`<div class="cm">${avatar(c.a,"sm")}<div><b>${esc(c.a)}</b><p>${esc(c.t)}</p></div></div>`).join("")||`<p class="muted">Ende pa komente.</p>`;
+ comments:id=>{const p=allPosts().find(x=>x.id===id);const sample=[];const list=()=>[...(S.comments[id]||[]),...sample].map(c=>`<div class="cm">${avatar(c.a,"sm")}<div><b>${esc(c.a)}</b><p>${esc(c.t)}</p></div></div>`).join("")||`<p class="muted">Ende pa komente.</p>`;
    openSheet(`<h2 class="sh-title">Komentet</h2><div class="clist" id="clist">${list()}</div><form class="composer" id="cmForm"><input id="cmIn" placeholder="Shkruaj një koment…" autocomplete="off" enterkeyhint="send" aria-label="Komenti"><button class="send" aria-label="Dërgo">${ic("send",19)}</button></form>`);
-   $("#cmForm").addEventListener("submit",e=>{e.preventDefault();const t=$("#cmIn").value.trim();if(!t)return;(S.comments[id]=S.comments[id]||[]).unshift({a:S.name||"Ti",t});save();$("#cmIn").value="";$("#clist").innerHTML=list();$("#clist").firstElementChild.classList.add("step-in");$$(`[data-cc="${id}"]`).forEach(s=>s.textContent=p.com+S.comments[id].length);haptic(8)})},
+   $("#cmForm").addEventListener("submit",e=>{e.preventDefault();const t=$("#cmIn").value.trim();if(!t)return;if(PRIV.test(t)){privBlock($("#cmIn"),"Pa numra telefoni ose email në komente.");return}(S.comments[id]=S.comments[id]||[]).unshift({a:S.name||"Ti",t});save();$("#cmIn").value="";$("#clist").innerHTML=list();$("#clist").firstElementChild.classList.add("step-in");$$(`[data-cc="${id}"]`).forEach(s=>s.textContent=p.com+S.comments[id].length);haptic(8)})},
  scope:(k,b)=>{C.scope=k;segSet(b,k);$("#feed").innerHTML=feedHTML();haptic(5)},
  pcat:(k,b)=>{C.cat=k;$$(".chip",b.parentElement).forEach(c=>c.classList.toggle("on",c===b));$("#feed").innerHTML=feedHTML()},
- compose:()=>{CP.scope=C.scope;CP.cat="njoftim";openSheet(`<h2 class="sh-title">Shkruaj për fqinjët</h2><label class="field"><span>Mesazhi</span><textarea id="cpText" rows="4" maxlength="500" placeholder="Çfarë duhet të dinë fqinjët?"></textarea></label><div class="field"><span>Kategoria</span><div class="chips">${Object.entries(PCAT).map(([k,c])=>`<button class="chip ${k===CP.cat?"on":""}" data-act="ccat:${k}">${c.l}</button>`).join("")}</div></div><div class="field"><span>Kush e sheh</span>${seg("cscope",[["lagje","Vetëm "+hood().name],["qytet","Gjithë Prishtina"]],CP.scope)}</div><p class="privacy">${ic("user",15)}Mos shkruaj adresa ose numra telefoni në postim.</p><button class="btn primary block" data-act="cpub">Publiko</button>`)},
+ compose:()=>{if(!S.rulesOk){openSheet(rulesHTML(1));return}CP.scope=C.scope;CP.cat="njoftim";openSheet(`<h2 class="sh-title">Shkruaj për fqinjët</h2><label class="field"><span>Mesazhi</span><textarea id="cpText" rows="4" maxlength="500" placeholder="Çfarë duhet të dinë fqinjët?"></textarea></label><div class="field"><span>Kategoria</span><div class="chips">${Object.entries(PCAT).map(([k,c])=>`<button class="chip ${k===CP.cat?"on":""}" data-act="ccat:${k}">${c.l}</button>`).join("")}</div></div><div class="field"><span>Kush e sheh</span>${seg("cscope",[["lagje","Vetëm "+hood().name],["qytet","Gjithë Prishtina"]],CP.scope)}</div><p class="privacy">${ic("user",15)}Mos shkruaj adresa ose numra telefoni në postim.</p><button class="btn primary block" data-act="cpub">Publiko</button><button class="btn ghost block" style="margin-top:8px" data-act="rulesview">Rregullat e komunitetit</button>`)},
  ccat:(k,b)=>{CP.cat=k;$$(".chip",b.parentElement).forEach(c=>c.classList.toggle("on",c===b))},
  cscope:(k,b)=>{CP.scope=k;segSet(b,k)},
- cpub:()=>{const t=$("#cpText").value.trim();if(t.length<3){const e=$("#cpText");e.classList.remove("shake");void e.offsetWidth;e.classList.add("shake");e.focus();return}
+ cpub:()=>{const t=$("#cpText").value.trim();if(PRIV.test(t)){privBlock($("#cpText"),"Hiq numrat e telefonit ose email-et. Për kontakt përdor komentet.");return}if(t.length<3){const e=$("#cpText");e.classList.remove("shake");void e.offsetWidth;e.classList.add("shake");e.focus();return}
    S.posts.unshift({id:"u"+Date.now(),a:S.name||"Ti",h:S.hood,s:CP.scope,c:CP.cat,ago:"tani",likes:0,com:0,text:t,mine:true});save();closeTop();C.scope=CP.scope;C.cat="all";if(TAB!=="community")setTab("community");renderCommunity();const f=$("#feed .post");if(f)f.classList.add("new");$("#v-community").scrollTo({top:0});renderHome(false);toast("U publikua")},
  year:k=>{I.year=k==="all"?"all":+k;renderInvest()},
  ybar:y=>{I.year=(I.year==+y)?"all":+y;renderInvest(false);haptic(5)},
@@ -2333,7 +2729,7 @@ function setupPWA(){try{const icon=size=>{const c=document.createElement("canvas
   if(location.protocol.startsWith("http")){const m={name:"Lagjja",short_name:"Lagjja",description:"Lagjja jote, transparente.",start_url:location.href.split("#")[0],scope:location.href.split("#")[0].replace(/[^/]*$/,""),display:"standalone",orientation:"portrait",background_color:"#2448D8",theme_color:"#2448D8",lang:"sq",icons:[{src:i192,sizes:"192x192",type:"image/png"},{src:i512,sizes:"512x512",type:"image/png",purpose:"any maskable"}]};const l=document.createElement("link");l.rel="manifest";l.href=URL.createObjectURL(new Blob([JSON.stringify(m)],{type:"application/manifest+json"}));document.head.appendChild(l)}}catch(e){}}
 
 /* ================= Splash & onboarding ================= */
-function splash(){return new Promise(res=>{const sp=$("#splash");sp.innerHTML=`${mosaic({hl:S.onboarded?S.hood:"qendra",cls:"splash-mo",delays:true})}<div class="wordmark">Lagjja<small>Prishtina · v1.034</small></div>`;setTimeout(()=>{sp.classList.add("out");applyTheme();res();setTimeout(()=>sp.remove(),650)},RM?300:2050)})}
+function splash(){return new Promise(res=>{const sp=$("#splash");sp.innerHTML=`${mosaic({hl:S.onboarded?S.hood:"qendra",cls:"splash-mo",delays:true})}<div class="wordmark">Lagjja<small>Prishtina · v1.052</small></div>`;setTimeout(()=>{sp.classList.add("out");applyTheme();res();setTimeout(()=>sp.remove(),650)},RM?300:2050)})}
 const SLIDES=[
  {t:"Investimet në lagjen tënde",d:"Çka po punohet, çka ka përfunduar nga 2020 dhe çka vjen vitin e ardhshëm. Vetëm nga dokumentet zyrtare të Komunës.",art:`<svg viewBox="0 0 280 230" aria-hidden="true"><g class="ob-doc"><rect x="22" y="18" width="120" height="74" rx="14" fill="var(--surface)" stroke="var(--line)"/><rect x="38" y="36" width="64" height="8" rx="4" fill="var(--ink-3)" opacity=".5"/><rect x="38" y="52" width="88" height="6" rx="3" fill="var(--ink-3)" opacity=".25"/><rect x="38" y="64" width="72" height="6" rx="3" fill="var(--ink-3)" opacity=".25"/><circle cx="128" cy="24" r="12" fill="var(--green)"/><path d="M122 24l4 4 7-8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>${[60,96,78,128,158].map((h,i)=>`<rect class="ob-bar" style="--i:${i}" x="${34+i*46}" y="${206-h}" width="34" height="${h}" rx="9" fill="var(--blue)" opacity="${.3+i*.17}"/>`).join("")}<rect x="18" y="206" width="244" height="4" rx="2" fill="var(--dash)"/><g class="ob-coin"><circle cx="236" cy="40" r="28" fill="var(--gold)"/><text x="236" y="41" text-anchor="middle" dominant-baseline="middle" font-size="28" font-weight="800" fill="#fff" font-family="var(--display)">€</text></g></svg>`},
  {t:"Raporto një problem",d:"Fotografo dhe shëno vendin e problemit. Për tani, raportimi ruhet vetëm në telefonin tënd.",art:`<svg viewBox="0 0 280 230" aria-hidden="true"><g stroke="var(--bg)" stroke-width="7" stroke-linejoin="round"><path d="M30 34 128 20 138 104 44 120Z" fill="var(--t1)"/><path d="M146 20 250 40 240 114 152 104Z" fill="var(--t2)"/><path d="M44 128 138 112 148 170 58 180Z" fill="var(--t3)"/><path d="M154 112 238 122 230 176 160 174Z" fill="var(--coral-soft)"/></g><g class="ob-pin"><path transform="translate(196 150)" d="M0 0C-4 -8 -18 -15 -18 -30a18 18 0 1 1 36 0C18 -15 4 -8 0 0z" fill="var(--coral)" stroke="#fff" stroke-width="3"/><circle cx="196" cy="120" r="7" fill="#fff"/></g><line x1="40" y1="208" x2="240" y2="208" stroke="var(--dash)" stroke-width="4" stroke-linecap="round"/><line class="ob-line" x1="40" y1="208" x2="240" y2="208" stroke-linecap="round"/>${[0,1,2,3,4].map(i=>`<circle class="ob-dot" style="--i:${i}" cx="${40+i*50}" cy="208" r="9"/>`).join("")}</svg>`},
