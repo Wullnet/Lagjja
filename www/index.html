@@ -1998,7 +1998,7 @@ function openProject(id){
    ${tlHTML(p)}
    <div class="sec"><h2>Paratë</h2></div>
    <div class="card money">${money.map(([l,val,w,col],i)=>`<div class="fn-row"><span>${l}</span><b>${val?eur(val):p.fail?"—":"ende jo"}</b><div class="fn-bar"><i style="--w:${w.toFixed(3)};--c:var(--${col});--i:${i}"></i></div></div>`).join("")}</div>
-   <p class="note">${p.fail?p.fail+". Kjo procedurë nuk përfundoi me kontratë.":p.mix?"Pagesat e këtij projekti në raportet e Komunës përfshijnë edhe kontrata të tjera, ndaj shuma për këtë kontratë nuk dihet saktë.":p.pay?"Burimi i pagesave: raportet financiare të Komunës së Prishtinës.":"Pagesat për këtë kontratë nuk janë publikuar ende."}</p>
+   <p class="note">${p.fail?p.fail+". Kjo procedurë nuk përfundoi me kontratë.":p.mix?"Pagesat e këtij projekti në raportet e Komunës përfshijnë edhe kontrata të tjera, ndaj shuma për këtë kontratë nuk dihet saktë.":p.pay?"Burimi i pagesave: raportet financiare të Komunës së Prishtinës.":"Pagesat për këtë kontratë nuk gjenden veç në raportet financiare të publikuara."}</p>
    <div class="tl-src">${p.b52?`<a href="${p.b52}" target="_blank" rel="noopener">Njoftimi i kontratës (e-Prokurimi)</a>`:""}<a href="https://e-prokurimi.rks-gov.net" target="_blank" rel="noopener">e-Prokurimi</a>${p.pay?`<a href="https://prishtinaonline.com" target="_blank" rel="noopener">Raportet financiare të Komunës</a>`:""}</div>
    ${p.rel?`<div class="sec"><h2>Të gjitha procedurat për këtë projekt (${p.rel.length+1})</h2></div>${histHTML(p)}`:""}
    <div class="sec"><h2>Për projektin</h2></div>
