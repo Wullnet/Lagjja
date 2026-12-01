@@ -2,169 +2,241 @@
  "dardania": {
   "name": "Dardania",
   "regex": "dardani",
-  "lat": 42.6518389,
-  "lon": 21.1536972,
-  "osm": "Dardania"
+  "zonat": [
+   23
+  ],
+  "lat": 42.65184,
+  "lon": 21.1537
  },
  "ulpiana": {
   "name": "Ulpiana",
   "regex": "ulpian",
-  "lat": 42.6504048,
-  "lon": 21.1606768,
-  "osm": "Ulpianë"
+  "zonat": [
+   3
+  ],
+  "lat": 42.6504,
+  "lon": 21.16068
  },
  "qendra": {
   "name": "Qendra",
-  "regex": null,
-  "lat": 42.6603626,
-  "lon": 21.1606442,
-  "osm": "Qendra"
+  "regex": "\\bqafa\\b|\\bqafes\\b",
+  "zonat": [
+   8
+  ],
+  "lat": 42.66036,
+  "lon": 21.16064
  },
  "pejton": {
   "name": "Pejton",
   "regex": "pejton",
-  "lat": 42.6576816,
-  "lon": 21.1574218,
-  "osm": "Qyteza Pejton"
+  "zonat": [
+   11
+  ],
+  "lat": 42.65768,
+  "lon": 21.15742
  },
  "arberia": {
   "name": "Arbëria",
-  "regex": "arberi|dragodan|bill clinton",
-  "lat": 42.6619879,
-  "lon": 21.1501106,
-  "osm": "Arbëri"
+  "regex": "arberi|dragodan",
+  "zonat": [
+   27,
+   26
+  ],
+  "lat": 42.66199,
+  "lon": 21.15011
  },
  "kalabria": {
   "name": "Kalabria",
-  "regex": "kalabri",
-  "lat": 42.6431631,
-  "lon": 21.146015,
-  "osm": "Kalabria"
+  "regex": "kalabri|apollon",
+  "zonat": [
+   1,
+   20
+  ],
+  "lat": 42.64316,
+  "lon": 21.14601
  },
  "tophane": {
   "name": "Tophane",
   "regex": "tophan",
-  "lat": 42.6682106,
-  "lon": 21.1606227,
-  "osm": "Tophane"
+  "zonat": [
+   4
+  ],
+  "lat": 42.66821,
+  "lon": 21.16062
  },
  "mati1": {
   "name": "Mati 1",
-  "regex": "\\bmati\\b",
-  "lat": 42.6465878,
-  "lon": 21.1796654,
-  "osm": "Mati 1"
+  "regex": "mati\\s*(1|i)\\b",
+  "zonat": [
+   14,
+   29
+  ],
+  "lat": 42.64659,
+  "lon": 21.17967
  },
  "velania": {
   "name": "Velania",
   "regex": "velani",
-  "lat": 42.6621196,
-  "lon": 21.1743523,
-  "osm": "Velani"
+  "zonat": [
+   22
+  ],
+  "lat": 42.66212,
+  "lon": 21.17435
  },
  "lakrishte": {
   "name": "Lakrishte",
-  "regex": "lakrisht|lakerisht",
-  "lat": 42.6559602,
-  "lon": 21.1517078,
-  "osm": "Lakrishtë"
+  "regex": "lakeri?sht",
+  "zonat": [
+   11
+  ],
+  "lat": 42.65596,
+  "lon": 21.15171
  },
  "kodra": {
   "name": "Kodra e Diellit",
-  "regex": "kodra e diell|kodres se diell",
+  "regex": "kodr\\w* e diell|sunny hill|lagj\\w* e studenteve",
+  "zonat": [
+   19
+  ],
   "lat": 42.6567,
-  "lon": 21.1796,
-  "osm": null
+  "lon": 21.1796
  },
  "bregu": {
   "name": "Bregu i Diellit",
   "regex": "bregu i diell|bregut te diell",
-  "lat": 42.6499533,
-  "lon": 21.168782,
-  "osm": "Bregu i Diellit"
+  "zonat": [
+   19
+  ],
+  "lat": 42.64995,
+  "lon": 21.16878
  },
- "kodratrimave": {
-  "name": "Kodra e Trimave",
-  "regex": "kodra e trimave|kodres se trimave",
-  "lat": 42.6800567,
-  "lon": 21.166096,
-  "osm": "Kodra e Trimave"
+ "vreshta": {
+  "name": "Vreshtat",
+  "regex": "vresht",
+  "zonat": [
+   2
+  ],
+  "lat": 42.67446,
+  "lon": 21.18751
  },
- "aktash": {
-  "name": "Aktash",
-  "regex": "aktash",
-  "lat": 42.6560759,
-  "lon": 21.1675288,
-  "osm": "Aktash"
- },
- "muhaxheret": {
-  "name": "Mahalla e Muhaxherëve",
-  "regex": "muhaxher",
-  "lat": 42.6587734,
-  "lon": 21.1700857,
-  "osm": "Mahalla e Muhaxherëve"
+ "taslixhe": {
+  "name": "Taslixhe",
+  "regex": "taslixh|cameri",
+  "zonat": [
+   5
+  ],
+  "lat": 42.67162,
+  "lon": 21.17782
  },
  "sofali": {
   "name": "Sofali",
   "regex": "sofali",
-  "lat": 42.6677367,
-  "lon": 21.1940755,
-  "osm": "Sofali"
+  "zonat": [
+   6
+  ],
+  "lat": 42.66616,
+  "lon": 21.20958
+ },
+ "shkabaj": {
+  "name": "Shkabaj",
+  "regex": "shkabaj",
+  "zonat": [
+   7
+  ],
+  "lat": 42.66909,
+  "lon": 21.13013
  },
  "prishtinaere": {
   "name": "Prishtina e Re",
-  "regex": "prishtina e re|prishtines se re",
-  "lat": 42.6378964,
-  "lon": 21.1679302,
-  "osm": "Prishtina e Re"
+  "regex": "prishtin\\w* e re|veternik|lagj\\w* e spitalit",
+  "zonat": [
+   10,
+   9
+  ],
+  "lat": 42.63672,
+  "lon": 21.17896
+ },
+ "medresa": {
+  "name": "Medresa",
+  "regex": "medres|qendra historike",
+  "zonat": [
+   12
+  ],
+  "lat": 42.67358,
+  "lon": 21.16927
+ },
+ "mati2": {
+  "name": "Mati 2 (Mati i Vjetër)",
+  "regex": "mati\\s*(2|ii)\\b|mati i vjet",
+  "zonat": [
+   13
+  ],
+  "lat": 42.64471,
+  "lon": 21.22275
+ },
+ "muhaxheret": {
+  "name": "Lagjja e Muhaxherëve",
+  "regex": "muhaxher",
+  "zonat": [
+   15
+  ],
+  "lat": 42.65807,
+  "lon": 21.17293
+ },
+ "kolovice": {
+  "name": "Kolovica",
+  "regex": "kolovic|fusha e pajtimit",
+  "zonat": [
+   16
+  ],
+  "lat": 42.68636,
+  "lon": 21.20203
+ },
+ "kodratrimave": {
+  "name": "Kodra e Trimave",
+  "regex": "kodr\\w* e trimave|besian",
+  "zonat": [
+   18,
+   17
+  ],
+  "lat": 42.68355,
+  "lon": 21.15645
+ },
+ "hajvali": {
+  "name": "Hajvali",
+  "regex": "hajvali",
+  "zonat": [
+   21
+  ],
+  "lat": 42.58678,
+  "lon": 21.23828
  },
  "dodona": {
   "name": "Dodona",
-  "regex": "dodon",
-  "lat": 42.6623452,
-  "lon": 21.1666427,
-  "osm": "Dodona"
+  "regex": "dodon|vellush",
+  "zonat": [
+   22
+  ],
+  "lat": 42.66381,
+  "lon": 21.17079
  },
- "vreshta": {
-  "name": "Vreshta",
-  "regex": "vresht",
-  "lat": 42.6763055,
-  "lon": 21.1822829,
-  "osm": "Vreshta"
+ "cagllavica": {
+  "name": "Çagllavica",
+  "regex": "cagllavic",
+  "zonat": [
+   25,
+   24
+  ],
+  "lat": 42.62308,
+  "lon": 21.15002
  },
- "cameria": {
-  "name": "Çamëria",
-  "regex": "cameri",
-  "lat": 42.6793745,
-  "lon": 21.1765009,
-  "osm": "Çamëria"
- },
- "spitali": {
-  "name": "Lagjja e Spitalit",
-  "regex": "lagj\\w* e spitalit",
-  "lat": 42.6442898,
-  "lon": 21.1614812,
-  "osm": "Lagjja e Spitalit"
- },
- "taslixhe": {
-  "name": "Taslixhe",
-  "regex": "taslixh",
-  "lat": 42.6681631,
-  "lon": 21.1784512,
-  "osm": "Taslixhe"
- },
- "qafa": {
-  "name": "Qafa",
-  "regex": "\\bqafa\\b|\\bqafes\\b",
-  "lat": 42.6650894,
-  "lon": 21.1596985,
-  "osm": "Qafa"
- },
- "veternik": {
-  "name": "Veternik",
-  "regex": "veternik",
-  "lat": 42.6316897,
-  "lon": 21.1537286,
-  "osm": "Veternik"
+ "aktash": {
+  "name": "Aktash",
+  "regex": "aktash",
+  "zonat": [
+   28
+  ],
+  "lat": 42.65484,
+  "lon": 21.1709
  }
 }

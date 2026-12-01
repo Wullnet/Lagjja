@@ -24,3 +24,9 @@ Popullsia e vendbanimit Prishtinë (ASK): 2011 = 198,897; 2024 = 227,466 (58,710
 
 # www/data/roads.json
 Rrugët e Prishtinës nga OSM (ODbL), të thjeshtuara me `tools/build_roads.py`, për hartën reale të lagjes.
+
+# data/zonat_zyrtare.geojson, www/data/zonat.geojson
+29 zonat urbane (Bashkësitë Lokale) nga Rregullorja 01-030/01-0134831/18, Shtojca 1 (`data/shtojca_1_ndarja_e_zonave.pdf`).
+Poligonet u nxorën nga vektorët e PDF-së sipas ngjyrave të legjendës dhe u georeferencuan me 8 pika kontrolli OSM
+(gabimi mesatar 48 m; në disa zona deri ~300 m). Përdoren vetëm në hartën reale; ikona/harta skematike ruan formën origjinale.
+`data/hoods.json`: 26 lagjet e aplikacionit (12 origjinale + 14 që mungonin) dhe zonat zyrtare ku bëjnë pjesë.

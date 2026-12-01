@@ -8,6 +8,7 @@ OUTLINE=[[130,300],[250,150],[470,85],[700,115],[865,245],[915,470],[855,705],[7
 cs=math.cos(math.radians(42.66))
 m=lambda a,b:math.hypot((a[0]-b[0])*111320,(a[1]-b[1])*111320*cs)
 LL={k:(v['lat'],v['lon']) for k,v in HD.items()}
+ZG=json.load(open('www/data/zonat.geojson',encoding='utf-8'))['features']
 def inpoly(x,y,p):
     c=False
     for i in range(len(p)):
@@ -26,13 +27,15 @@ for k in HD:
         if not inpoly(x,y,OUTLINE):x+=(500-x)*.05;y+=(500-y)*.05
     XY[k]=(round(x),round(y))
 s=open('www/index.html',encoding='utf-8').read()
-hoods=',\n'.join('{id:"%s",name:"%s",x:%d,y:%d,lat:%.5f,lon:%.5f}'%(k,HD[k]['name'],XY[k][0],XY[k][1],*LL[k]) for k in HD)
+hoods=',\n'.join('{id:"%s",name:"%s",x:%d,y:%d,lat:%.5f,lon:%.5f,z:%s}'%(k,HD[k]['name'],XY[k][0],XY[k][1],*LL[k],json.dumps(HD[k]['zonat'])) for k in HD)
 s=re.sub(r'const HOODS=\[.*?\n?\];','const HOODS=[\n'+hoods+'\n];',s,count=1,flags=re.S)
 s=re.sub(r'const OUTLINE=\[.*?\];','const OUTLINE='+json.dumps(OUTLINE,separators=(',',':'))+';',s,count=1)
 P=json.load(open('data/osm_prishtina.json',encoding='utf-8'))['objektet']
 pois=[]
 for p in P:
-    h=min(LL,key=lambda k:m((p['lat'],p['lon']),LL[k]))
+    z=[f['properties']['nr'] for f in ZG if any(inpoly(p['lon'],p['lat'],[tuple(q) for q in poly[0]]) for poly in f['geometry']['coordinates'])]
+    cand=[k for k in HD if z and z[0] in HD[k]['zonat']] or list(HD)  # zona zyrtare -> lagjja; nëse ndahet, më e afërta
+    h=min(cand,key=lambda k:m((p['lat'],p['lon']),LL[k]))
     pois.append({'id':p['id'],'layer':p['layer'],'h':h,'name':p['name'],'sub':p['sub'],'lat':p['lat'],'lon':p['lon']})
 s=re.sub(r'const OSM_POIS=.*?;\n','const OSM_POIS='+json.dumps(pois,ensure_ascii=False,separators=(',',':'))+';\n',s,count=1,flags=re.S)
 s=s.replace('  STATIC_POIS=OSM_POIS;','  OSM_POIS.forEach(p=>{const pt=randIn(hidx(p.h),rng(hash(p.id)),14);p.x=pt[0];p.y=pt[1]});STATIC_POIS=OSM_POIS;',1)
