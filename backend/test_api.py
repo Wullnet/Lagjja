@@ -24,3 +24,6 @@ def test_portali_kerkon_token(c):
 def test_kapitale_2025(c):
     d=c.get('/capital?year=2025').json();assert round(sum(x['buxheti'] for x in d))==72256626 and round(sum(x['paguar'] for x in d))==71516079
     assert c.get('/capital?year=1999').status_code==404
+def test_kapitale_zyrtare(c):
+    v={x['viti']:x for x in c.get('/capital/official').json()['vitet']};assert v[2024]['paguar']==56358577.25 and v[2020]['buxheti'] is None
+    assert round(sum(x['paguar'] for x in c.get('/capital?year=2024').json()))==56358578

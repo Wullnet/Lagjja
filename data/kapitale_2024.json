@@ -1,0 +1,1992 @@
+[
+ {
+  "kodi": "52452",
+  "drejtoria": "Drejtoria e Administratës - 16306",
+  "emri": "Ndertimi i Aneksi dhe renovimi i Komunes se Prishtines",
+  "buxheti": 557999.99,
+  "paguar": 446834.87,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52539",
+  "drejtoria": "Drejtoria e Administratës - 16306",
+  "emri": "Ndertimi i objektit te Arhives se Komunes",
+  "buxheti": 500000.0,
+  "paguar": 215238.86,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "49653",
+  "drejtoria": "Drejtoria e Administratës - 16306",
+  "emri": "Furnizimi me paisje te IT-se per nevojat e Komunes se Prishtines",
+  "buxheti": 201538.02,
+  "paguar": 50000.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51049",
+  "drejtoria": "Drejtoria e Administratës - 16306",
+  "emri": "Renovimi i godinës së Zjarrfiksëve te Kodra e Trimave",
+  "buxheti": 45000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": "kodratrimave",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52537",
+  "drejtoria": "Drejtoria e Administratës - 16306",
+  "emri": "Ndertimi i Objektit te Zjarrefikseve",
+  "buxheti": 100000.0,
+  "paguar": 8900.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52540",
+  "drejtoria": "Drejtoria e Administratës - 16306",
+  "emri": "Ndertimi i objekteve te bashkesive lokale - Mat 1 , Veterrnik, Lagjia Qendresa",
+  "buxheti": 200000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52541",
+  "drejtoria": "Drejtoria e Administratës - 16306",
+  "emri": "Blerja e vetures per Kryetarine",
+  "buxheti": 8200.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54454",
+  "drejtoria": "Drejtoria e Parqeve -18039 0",
+  "emri": "Ndertimi i parkut ne lagjen \"Kalabria\" faza III",
+  "buxheti": 300000.0,
+  "paguar": 150290.1,
+  "viti": 2024,
+  "lagjja": "kalabria",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54455",
+  "drejtoria": "Drejtoria e Parqeve -18039 0",
+  "emri": "Ndertimi i kendeve rekreative te Bregu i Diellit",
+  "buxheti": 300000.0,
+  "paguar": 99941.0,
+  "viti": 2024,
+  "lagjja": "bregu",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54458",
+  "drejtoria": "Drejtoria e Parqeve -18039 0",
+  "emri": "Ndertimi i parkut te kryqezimi i rrugeve \"Mic Sokoli\" dhe \"Jakup Ferri\"",
+  "buxheti": 100000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54462",
+  "drejtoria": "Drejtoria e Parqeve -18039 0",
+  "emri": "Ndertimi i parkut tek parku memorial ne lagjen \"Bregu i Diellit\"",
+  "buxheti": 100000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": "bregu",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54465",
+  "drejtoria": "Drejtoria e Parqeve -18039 0",
+  "emri": "Ndertimi i sistemit te ujitjes ne hapesira gjelberuese,hapja e puseve zona 1",
+  "buxheti": 200000.0,
+  "paguar": 27312.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52484",
+  "drejtoria": "Drejtoria e Parqeve -18039 0",
+  "emri": "NDERTIMI I PARQEVE DHE HAPESIRAVE TE REJA PUBLIKE REKREATIVE",
+  "buxheti": 1545133.09,
+  "paguar": 1510347.56,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54466",
+  "drejtoria": "Drejtoria e Parqeve -18039 0",
+  "emri": "Ndertimi i parkut me hapesira gjelberuese ne Zonat 1 & Zona 2",
+  "buxheti": 400000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "43194",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Rrethrotullimi Lakrishte - Rrethrotullimi Arberi",
+  "buxheti": 901685.06,
+  "paguar": 633463.04,
+  "viti": 2024,
+  "lagjja": "arberia",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "48038",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Vazhdimi i rruges \"B\"",
+  "buxheti": 250000.0,
+  "paguar": 250000.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "49746",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Rikonstruimi dhe ndertimi i rrugës \" Isa Kastrati\"",
+  "buxheti": 384448.5,
+  "paguar": 197150.9,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "49946",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Ndertimi i lapidarit në Prapashtic për deshmoret e vitit 1921.",
+  "buxheti": 86487.0,
+  "paguar": 76487.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "50175",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Ndertimi i kanalizimit LLukar-Marevc",
+  "buxheti": 71837.08,
+  "paguar": 65720.09,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "50763",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Rikonstruimi i Rrugës Malush Kosova",
+  "buxheti": 205161.86,
+  "paguar": 205161.86,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "50766",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Rikonstruimi i Rrugës Ilir Konushevci",
+  "buxheti": 169577.8,
+  "paguar": 50003.16,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "50769",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Rikonstruimi i rrugëve Gjergj Balsha dhe Toni Bler",
+  "buxheti": 67524.96,
+  "paguar": 67524.96,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "50817",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "rruga Zllash-Prapashtice",
+  "buxheti": 170488.13,
+  "paguar": 170488.13,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51052",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Rruga A kolektori dhe rruga",
+  "buxheti": 7678766.03,
+  "paguar": 4267349.53,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51346",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Ndertimi i rruges Svirca-Fshati Nishevc",
+  "buxheti": 1002.62,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51687",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Ndertimi i varrezave te shemoreve ne Viti te Marecit",
+  "buxheti": 365517.51,
+  "paguar": 353120.96,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51688",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Rikonstruimi i rrugës\" Nekibe Kelmendi\"",
+  "buxheti": 500000.0,
+  "paguar": 500000.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51692",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Ndertimi i rruges ne Shkabaj",
+  "buxheti": 196937.05,
+  "paguar": 194605.27,
+  "viti": 2024,
+  "lagjja": "shkabaj",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51693",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Ndertimi i rruges Rimanisht-Siqeve",
+  "buxheti": 48193.42,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51694",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Ndertimi i rruges ne Radashec",
+  "buxheti": 241266.0,
+  "paguar": 241266.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51696",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Ndertimi i rruges Skenderbeu",
+  "buxheti": 357.36,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51700",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040 0",
+  "emri": "Ndërtimi i rrugës nga Lagjja e Rrustemëve, \"Qafa\", \"Rexhë \"Cubi\" dhe \"Shijak\"",
+  "buxheti": 38947.5,
+  "paguar": 38947.5,
+  "viti": 2024,
+  "lagjja": "qendra",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51701",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rruges Prapashtice (nga Lagja Vrapca gjer te Lagja Latifi)",
+  "buxheti": 11494.92,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51704",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rruges \"Zeke Pacolli\" - Marec",
+  "buxheti": 103864.04,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51705",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rruges Suka-Keqekolle",
+  "buxheti": 23059.3,
+  "paguar": 16110.26,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51706",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rruges Zllash i Vogel-Borocet",
+  "buxheti": 8050.31,
+  "paguar": 7105.13,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51707",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rruges \"Rrahim dhe Shabi Gerbeshi\"",
+  "buxheti": 63181.6,
+  "paguar": 63181.6,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51708",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rruges ne Grashtice",
+  "buxheti": 350013.98,
+  "paguar": 119230.98,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51709",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rruges Brahim Beka",
+  "buxheti": 102025.0,
+  "paguar": 24188.53,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51710",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rruges Kacaket ne lagjen Govoret",
+  "buxheti": 14940.1,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51711",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Kanalizimi ne fshatrat Mramor,Bardhosh gjer ne Prugovc",
+  "buxheti": 533.09,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51712",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rruges \"Mihal Ciko\"",
+  "buxheti": 13790.15,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51713",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Rruga \"Hajdaraj\" ne Koliq dhe nje krahi rruges",
+  "buxheti": 21235.7,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51714",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i Kolektorit ne Hajvali",
+  "buxheti": 206325.0,
+  "paguar": 143228.51,
+  "viti": 2024,
+  "lagjja": "hajvali",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52254",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndërtimi I rrugës në Butovc",
+  "buxheti": 67138.86,
+  "paguar": 67138.86,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52256",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndërtimi I rrugës Shkëndija në Zllatar",
+  "buxheti": 726250.72,
+  "paguar": 574239.48,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52288",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i mureve mbrojtese dhe urave Rr.\"Berit Beker\",Rruga Trepca,Lagjia Kllokoqi,Marec,Grashtice-Stallove,L.Cervadiku dhe Sheshi i Arberit",
+  "buxheti": 41199.12,
+  "paguar": 41147.4,
+  "viti": 2024,
+  "lagjja": "arberia",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52555",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i urave ne pjesen perendimore te unazes qendore- Lakrishte-Arberi",
+  "buxheti": 3572861.36,
+  "paguar": 1263854.36,
+  "viti": 2024,
+  "lagjja": "arberia",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52558",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rrugeve ne Vranidoll-Lagjia Abdullahu,Beqiri,Miftari,Bekolli,Mehmeti,Jashanica,Kelani,Recica",
+  "buxheti": 35541.04,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52559",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi I rruges \"Abedin Dino\"- Kolovice",
+  "buxheti": 266195.64,
+  "paguar": 266195.64,
+  "viti": 2024,
+  "lagjja": "kolovice",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52560",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Asfaltimi i rruges \"Qendresa\"",
+  "buxheti": 8007.39,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52561",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi I kraheve te rruges Muharrem Fejza",
+  "buxheti": 107429.29,
+  "paguar": 107428.98,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52563",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi, rekonstruimi dhe sanimi I defekteve te kanalizimeve në Bardhosh,Barileva,Besia,Bërnice,Busia,Dabishevc,Drenoci,Gllogo vica,Hajkobilla,Grashtica,Hajvalia,Lebane,Llukar,Makoc,Mat",
+  "buxheti": 499214.65,
+  "paguar": 475194.87,
+  "viti": 2024,
+  "lagjja": "hajvali",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52567",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndërtimi i mbikalimit tek stacioni i trenit-Arberi",
+  "buxheti": 107998.97,
+  "paguar": 107998.97,
+  "viti": 2024,
+  "lagjja": "arberia",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52569",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rruges Barileve - Bardhosh-Prishtine",
+  "buxheti": 155974.35,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52570",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndërtimi i Rr. Xhavit Ahmeti",
+  "buxheti": 224883.0,
+  "paguar": 224883.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52571",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i strehimores -parkut te qeneve-Slivove",
+  "buxheti": 599621.39,
+  "paguar": 507292.32,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52573",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rruges Antigona Fazliu, Mbreti Bardhyl dhe rruga Maliq Pashë Gjinolli",
+  "buxheti": 203643.36,
+  "paguar": 203643.36,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52575",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Asfaltimi i rrugeve Qamil Hoxha,2 Korriku dhe Rexhep Luci",
+  "buxheti": 500000.0,
+  "paguar": 50006.45,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52578",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rrugeve ne Arbëri dhe Shkabaj",
+  "buxheti": 255045.34,
+  "paguar": 227662.91,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52579",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rrugeve ne fshatin Bardhosh",
+  "buxheti": 129107.0,
+  "paguar": 129107.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52580",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndërtimi I Nënkalimit për vetura në rrugën Agim Ramadani",
+  "buxheti": 4100000.0,
+  "paguar": 1737339.9,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52581",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi I rrugeve :Prugovc-Lebane-Barileve",
+  "buxheti": 164538.27,
+  "paguar": 143012.9,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52582",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rruges Aleks Caci",
+  "buxheti": 75581.82,
+  "paguar": 75581.82,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52584",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rrugeve ne Taslixhe- Rr.Rexhep Shema, Naser Hajrizi, Abdyl Ramaj,Uke Sadiku,Mehmet Akif Ersoy,Mbretnesha Teute dhe Shyqeri Kushevica",
+  "buxheti": 141329.24,
+  "paguar": 1684.06,
+  "viti": 2024,
+  "lagjja": "taslixhe",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52585",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i platforma nderlidhese mes Arberise me Pallatine e Rinise",
+  "buxheti": 100000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": "arberia",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52586",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rrugeve ne lagjen e Muhaxhereve- Rr. Qamile Jaka,Bedri Shala,Shaip Spahia,Demir Vitia,Selman Riza,Ali Kelmendi,Naim Frasheri,Lord Bajron,Jashar Salihu,Kacaniku,Sokol Sopi",
+  "buxheti": 50000.0,
+  "paguar": 50000.0,
+  "viti": 2024,
+  "lagjja": "muhaxheret",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52653",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rrugeve -Rr. Bashkim Fehmiu, Rr. Mine Pezai,Rr. Papa Gjon Pali, Rr. Shahin Kolonja",
+  "buxheti": 61643.42,
+  "paguar": 26965.39,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53507",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi dhe zgjerimi i urave ne fshatin Barieleve",
+  "buxheti": 250000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53520",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Asfaltimi i rrugeve -Arberi,Emshir,Tophane dhe Kodra e Trimave",
+  "buxheti": 45628.76,
+  "paguar": 45628.76,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53523",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Asfaltimi i rrugeve-Qender,Dardania,Ulpiana,Bregu i Diellit,Mat,Lagjia e Spitalit",
+  "buxheti": 726149.77,
+  "paguar": 65126.97,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53526",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Asfaltimi i rrugeve-Hajvali,Sofali,Kolovice,Vneshta",
+  "buxheti": 2026601.0,
+  "paguar": 2026600.43,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53531",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Asfaltimi i rrugeve ne fshatin Siqeve,Mramor,Sutes dhe Busi",
+  "buxheti": 152100.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53604",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndërtimi i Shtatorës\" Adem Jashari\"",
+  "buxheti": 100000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53925",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "NDERTIMI I TRI MBIKALIMEVE LAGJA AKTASH, LAKRISHTE DHE ARBER",
+  "buxheti": 373009.94,
+  "paguar": 153904.56,
+  "viti": 2024,
+  "lagjja": "aktash",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53926",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "RIKONSTRUIMI I RRUGS PARALELE ME RRUGEN B",
+  "buxheti": 30791.07,
+  "paguar": 30791.07,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53927",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "NDERTIMI I KANALIZIMEVE LLOT1: QENDRA, TOPHANE, DODONA, BREG",
+  "buxheti": 381100.27,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53928",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "NDERTIMI I KANALIZIMEVE LLOT 2; ZONA INDUSTRIALE, KALABRIA,",
+  "buxheti": 488735.2,
+  "paguar": 482908.3,
+  "viti": 2024,
+  "lagjja": "kalabria",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53929",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "RIKONSTRUIMI I KULMIT TE OBJEKTIT TE KOMUNES SE RE",
+  "buxheti": 582494.44,
+  "paguar": 582494.44,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53930",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rrugeve në Zonën I : Qendra- Tophane,Dodona,Bregu i Diellit,Ulpiana, Dardania, Lakrishte",
+  "buxheti": 1040653.15,
+  "paguar": 1040652.42,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53935",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rrugeve në Zonën VI:(Ballaban,Besia,Bernice,Busia,Dabishevci,Hajkobilla,Hajvalia, Lebane, Llukar,Makovc,MAtican,Mramor,Prugovc,Rimanisht, Sinidoll, Shashkovc,Prapashtice,Kecekoll,Koliq, Radashevc, Siqeve,Slivove",
+  "buxheti": 373001.32,
+  "paguar": 224919.9,
+  "viti": 2024,
+  "lagjja": "hajvali",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53936",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "ZGJERIMI DHE RREGULLIMI I TRASESE RRUGORE FAZA 1; BARDHOSH,",
+  "buxheti": 604779.23,
+  "paguar": 557455.91,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53937",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "ZGJERIMI DHE RREGULLIMI I TRASES RRUGORE FAZA 1: LLUKAR, MAK",
+  "buxheti": 4564.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53939",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "NDERTIMI I RR.\"BAJRAM BAHTIRI\"",
+  "buxheti": 219907.45,
+  "paguar": 219907.45,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53940",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "NDERTIMI I RRUGEVE: MIC SOKOLI, RRUGA 27 NENTORI, CETA E LLA",
+  "buxheti": 766610.35,
+  "paguar": 766610.35,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53941",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "NDERTIMI I RR. \"UKSHIN KOVAQICA\"",
+  "buxheti": 298527.09,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53942",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "NDERTIMI I RRUGES HILMI RAKOVICA",
+  "buxheti": 415282.56,
+  "paguar": 12766.13,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53983",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndërtimi i rrugës \"Dëshmorët e Ponoshecit\" dhe \"Sylejman Vuçitërna”",
+  "buxheti": 77534.78,
+  "paguar": 39463.83,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53984",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Regullimi i sheshit \"George Bush\"",
+  "buxheti": 2396875.44,
+  "paguar": 1722337.72,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54622",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i nenkalimit Kalabri-Dardani",
+  "buxheti": 300000.0,
+  "paguar": 110738.67,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54624",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i ishullit urban Arberi - Pallati i Rinise",
+  "buxheti": 3500000.0,
+  "paguar": 1156399.19,
+  "viti": 2024,
+  "lagjja": "arberia",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54625",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Rikonstruimi i platos ne lagjen Dardania, rruga\"Bill Klintoni\" (te santea)",
+  "buxheti": 500000.0,
+  "paguar": 390839.23,
+  "viti": 2024,
+  "lagjja": "dardania",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54627",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i tregjeve te gjelbra",
+  "buxheti": 1016869.45,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54631",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rrugeve në Zonën II: Kodra e Trimave,Bernice e Eperme,Kolovice,Velania,Taslixhe,Zona Prishtina e Vjeter,Llukare, Vneshta",
+  "buxheti": 400000.0,
+  "paguar": 365163.58,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54633",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndërtimi i rrugeve në Zonën III: Kodra e Trimave , Arberia, Z.K. Bernica e Poshtme, Z.K. Shkabaj, Prroi i Njelmt, Zona Industriale.",
+  "buxheti": 400000.0,
+  "paguar": 382145.73,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54634",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndërtimi rrugeve në Zonën IV : Zona Industriale, Kalabria, Veterrniku, Lagjia Qendresa, Z.K. Qagllavica dhe Lagjia e Spitalit.",
+  "buxheti": 400000.0,
+  "paguar": 399785.27,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54636",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndërtimi i rrugeve në Zonën V : Sofalia,Mati I II III, Prishtina e Re dhe Hajvalia",
+  "buxheti": 400000.0,
+  "paguar": 394721.36,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54638",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rrugeve ne lagjen Kodra e Trimave -",
+  "buxheti": 600000.0,
+  "paguar": 350000.0,
+  "viti": 2024,
+  "lagjja": "kodratrimave",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54639",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i ojektit te ndermarrjes \"Hortikultura\"",
+  "buxheti": 150000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54641",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i kolektorit ne fshtain Shkabaj",
+  "buxheti": 200000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": "shkabaj",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54643",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i mureve mbrojtese beton arme , ne rrugen Stallove- Zllashe",
+  "buxheti": 150000.0,
+  "paguar": 149120.65,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54644",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rrugeve ne fshatin Mramor",
+  "buxheti": 100000.0,
+  "paguar": 98920.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54647",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i rrugeve \"Qamil Hoxha\" dhe \"Sylejman Vokshi\"",
+  "buxheti": 200000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54648",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Ndertimi i unazes se qytetit,segmenti-lindje-jug-perendim (Prishtina e Re)",
+  "buxheti": 450000.0,
+  "paguar": 449469.68,
+  "viti": 2024,
+  "lagjja": "prishtinaere",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54650",
+  "drejtoria": "Drejtoria e Investimeve Kapitale - 18040",
+  "emri": "Rikonstruimi i hapesires publike ne rrugen \"Egnatia:,lagjia \"Ulpiana\"",
+  "buxheti": 200000.0,
+  "paguar": 199999.96,
+  "viti": 2024,
+  "lagjja": "ulpiana",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53591",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Zgjerimi dhe modernizimi i rrjetit të ndriçimit publik në Zona1: Qendra- Tophane,Dodona,Bregu i Diellit,Ulpiana, Dardania, Lakrishte dhe Zona 2:Kodra",
+  "buxheti": 616263.83,
+  "paguar": 616262.68,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53544",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Efiqenca e energjise ne ndertesat publike",
+  "buxheti": 1000000.0,
+  "paguar": 969980.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53593",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Ndertimi i semaforeve dhe modernizimi i paisjeve tjera per siguri ne komunikacion- Zona1: Qendra- Tophane,Dodona,Bregu i Diellit,Ulpiana, Dardania, Lakrisht dhe Zona 2:Kodra e Trimave,",
+  "buxheti": 397257.6,
+  "paguar": 397257.6,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52495",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Ndertimi i kontenjerve mbitoksor dhe nentokesor,furnizimi dhe zgjermi Zona1: Qendra- Tophane,Dodona,Bregu i Diellit,Ulpiana, Dardania, Lakrishte dhe Zona 2:Kodra e Trimave,Bernice e Epe",
+  "buxheti": 2300000.0,
+  "paguar": 2247308.62,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52526",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Ndertimi i fontanave dhe rregullimi i pompave per furnizim me uje- Zona1: Qendra- Tophane,Dodona,Bregu i Diellit,Ulpiana, Dardania, Lakrishte dhe Zona 2:Kodra e Trimave,Bernice e Eperme",
+  "buxheti": 113000.0,
+  "paguar": 108996.7,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53587",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Sinjalizimi horizontal dhe vertikal-Zona1: Qendra- Tophane,Dodona,Bregu i Diellit,Ulpiana, Dardania, Lakrishte dhe Zona 2:Kodra e Trimave,Bernice e Eperme, Kolovice, Velania, Taslixhe,",
+  "buxheti": 300007.0,
+  "paguar": 300006.27,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52509",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Ndertimi rrethojave per siguri ne komunikacion Zona1: Qendra- Tophane,Dodona,Bregu i Diellit,Ulpiana, Dardania, Lakrishte dhe Zona 2:Kodra e Trimave,Bernice e Eperme,Kolovice,Velania,Ta",
+  "buxheti": 186764.0,
+  "paguar": 186764.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54578",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Rregullimi i varrezave të martirëve dhe dëshmorëve në fshatin Makovc.",
+  "buxheti": 100000.0,
+  "paguar": 82212.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54580",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Ndërtimi i tualeteve publike në qytet- \"Qendra\", \"Tophane\", \"Dodona\", \"Bregu i Diellit\", \"Ulpiana\", \"Dardania\", \"Lakërishta, \"Aktashi\".",
+  "buxheti": 150000.0,
+  "paguar": 150000.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53589",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Mobileria urbane (shporta, ulëse, drita dekorative, kroje publike dhe elemente të tjera për rregullimin e hapësirave publike në zonën urbane të qytetit) - \"Qendra\", \"Tophane\", \"Dodona\", \"Bregu i Diellit\", \"Ulpiana\", \"Dardania\", \"Lakërishta\", \"Aktashi\".",
+  "buxheti": 1038385.75,
+  "paguar": 1037837.95,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52257",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Ndërtimi i strehimoreve për qenët endacak dhe trajtimi i tyre",
+  "buxheti": 119483.43,
+  "paguar": 119483.43,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52258",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Ndertimi dhe rekonstruimi i pritoreve te autobusave, bankave per pushimore, etj ne komunen e Prishtines",
+  "buxheti": 729342.08,
+  "paguar": 725306.08,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52271",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Blerja e bicikletave publike",
+  "buxheti": 320000.0,
+  "paguar": 319441.76,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52515",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Ndërtimi i qendrës së grumbullimit dhe trajtimit të mbeturinave ndërtimore -Zona Industriale",
+  "buxheti": 159934.61,
+  "paguar": 159517.39,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52530",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Ndërtimi i kiosqeve - Zona1: Qendra- Tophane,Dodona,Bregu i Diellit,Ulpiana, Dardania, Lakrishte",
+  "buxheti": 96949.56,
+  "paguar": 96949.56,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53579",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Ndertimi,rregulli dhe pastrimi i lumenjeve dhe kanalizimeve atmosferike Llukar, Makofc, lumi Barileve ,Lumi Llap, Shkabaj, Prishtina e Re, Mramor, Slivove, Marec, Prugoc, Bardhosh, Hajv",
+  "buxheti": 42227.0,
+  "paguar": 42207.04,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53582",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Shtyllat antiparking dhe pistonet lëvizëse- Zona1: Qendra- Tophane,Dodona,Bregu i Diellit,Ulpiana, Dardania, Lakrishte dhe Zona 2:Kodra e Trimave,Bernice e Eperme, Kolovice, Velania, Ta",
+  "buxheti": 949.0,
+  "paguar": 371.56,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53585",
+  "drejtoria": "Drejtoria e Infrastrukturë publike - 18166",
+  "emri": "Vendosja e kamerave te sigurise ne Zona1: Qendra- Tophane,Dodona,Bregu i Diellit,Ulpiana, Dardania, Lakrishte dhe Zona 2:Kodra e Trimave,Bernice e Eperme, Kolovice, Velani, Taslixhe, P",
+  "buxheti": 150000.0,
+  "paguar": 150000.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54546",
+  "drejtoria": "Drejtoria e Planifikimit - 48006",
+  "emri": "Rikonstruktimi i paneleve solare në fshatin Shkabaj",
+  "buxheti": 650000.0,
+  "paguar": 21937.5,
+  "viti": 2024,
+  "lagjja": "shkabaj",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54396",
+  "drejtoria": "Drejtoria e Sigurise dhe emergjencave - 18450 0",
+  "emri": "Pomp zhytese per objektin e zjarrefikesve ne BPZ ne Kalabri - rruga Tahir Zajmi",
+  "buxheti": 10000.0,
+  "paguar": 9984.0,
+  "viti": 2024,
+  "lagjja": "kalabria",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54397",
+  "drejtoria": "Drejtoria e Sigurise dhe emergjencave - 18450 0",
+  "emri": "Dyerte e garazhave te automjeteve ne objektin e zjarrefikseve ne BPZ ne Kalabri",
+  "buxheti": 24000.0,
+  "paguar": 23600.0,
+  "viti": 2024,
+  "lagjja": "kalabria",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54398",
+  "drejtoria": "Drejtoria e Sigurise dhe emergjencave - 18450 0",
+  "emri": "Ndertimi i shkalleve emergjente ne shkollat \"Asim Vokshi\" ,\"Emin Duraku\", \"Shkendija\" ,\" Elena Gjika\" ,\" Faik Konica\" dhe \" Zenel Hajdini \"",
+  "buxheti": 90000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54399",
+  "drejtoria": "Drejtoria e Sigurise dhe emergjencave - 18450 0",
+  "emri": "Blerja e Kamionit citerne per uje te pijshem per Kryeqytetin",
+  "buxheti": 100000.0,
+  "paguar": 99998.46,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53647",
+  "drejtoria": "Drejtoria e Shëndetësisë - 73350 0",
+  "emri": "Renovime te objekteve te QKMF dhe AMF-ve (QKMF 1,2,3,4,5,6,7,8,9) (AMF Bardhosh,Shkabaj,Hajvali,Besi)",
+  "buxheti": 379695.73,
+  "paguar": 379695.73,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52453",
+  "drejtoria": "Drejtoria e Shëndetësisë - 73350 0",
+  "emri": "Ndertimi i Punktit te ri per QMU dhe inventarizimi",
+  "buxheti": 541815.35,
+  "paguar": 9594.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "40423",
+  "drejtoria": "Drejtoria e Shëndetësisë - 73350 0",
+  "emri": "Paisje mjekesore per QKMF dhe QMU",
+  "buxheti": 216350.0,
+  "paguar": 190341.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52456",
+  "drejtoria": "Drejtoria e Shëndetësisë - 73350 0",
+  "emri": "Ndertimi i Spitalit te Prishtines",
+  "buxheti": 2800000.0,
+  "paguar": 1557294.02,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52449",
+  "drejtoria": "Drejtoria e Shëndetësisë - 73350 0",
+  "emri": "Blerja e automjeteve per QMU",
+  "buxheti": 100000.0,
+  "paguar": 68580.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "45576",
+  "drejtoria": "Drejtoria e Shëndetësisë - 73350 0",
+  "emri": "DIGJITALIZIMI I INSTITUCIONEVE SHËNDETËSORE DHE SOCIALE",
+  "buxheti": 500000.0,
+  "paguar": 500000.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "46611",
+  "drejtoria": "Drejtoria e Shëndetësisë - 73350 0",
+  "emri": "Ndërtimi i QKMF në Veternik",
+  "buxheti": 186184.55,
+  "paguar": 180518.84,
+  "viti": 2024,
+  "lagjja": "prishtinaere",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52451",
+  "drejtoria": "Drejtoria e Shëndetësisë - 73350 0",
+  "emri": "Paisje për sallen edukativo-arsimore(QMU)",
+  "buxheti": 1.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52454",
+  "drejtoria": "Drejtoria e Shëndetësisë - 73350 0",
+  "emri": "Renovimi i institucioneve të QKMF kryesore,QMF 1,2,4, QMF Veterrnik dhe QMU",
+  "buxheti": 17359.54,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52536",
+  "drejtoria": "Drejtoria e sherbimeve sociale - 75526-75527",
+  "emri": "Ndertimi i shtepise per persona te moshuar, aftesi te kufizuar dhe mbrojtje te femijeveGQ 0 33",
+  "buxheti": 500000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53910",
+  "drejtoria": "Drejtoria e sherbimeve sociale - 75526-75527",
+  "emri": "Renovimi i shtepise per te moshuarit ne Komunen e Prishtines",
+  "buxheti": 100000.0,
+  "paguar": 24226.35,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54432",
+  "drejtoria": "Drejtoria e sherbimeve sociale - 75526-75527",
+  "emri": "Ndertimi dhe renovimi i qendrave te ndryshme sociale ne lagjet: \"Kodra e Trimave\", \"Tophane\" ,\"Qafa\" ,\" Aktash\", \"Pejton\", \"Ulpiane\"",
+  "buxheti": 100000.0,
+  "paguar": 85576.47,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "49959",
+  "drejtoria": "Drejtoria e sherbimeve sociale - 75526-75527",
+  "emri": "Rikonstruimi dhe renovime të qendrave dhe hapësirave të ofrueseve të sherbimit social",
+  "buxheti": 42499.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "50824",
+  "drejtoria": "Drejtoria e sherbimeve sociale - 75526-75527",
+  "emri": "Ndertimi i qendres multifunksionale per Pune Sociale",
+  "buxheti": 401122.59,
+  "paguar": 9375.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "50834",
+  "drejtoria": "Drejtoria e sherbimeve sociale - 75526-75527",
+  "emri": "Renovimi I pushimores per te moshuar ne Istog (prone e Komunes se Prishtines)",
+  "buxheti": 22390.64,
+  "paguar": 9291.06,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51690",
+  "drejtoria": "Drejtoria e sherbimeve sociale - 75526-75527",
+  "emri": "ND.INVENTARIZIMI I QENDRES PER QENDRIM DITOR PER TE MOSHUAR",
+  "buxheti": 103083.17,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53985",
+  "drejtoria": "Drejtoria e Shërbimeve Kulturore-85006 0",
+  "emri": "Ndërtimi i Sallës Multifunksionale të Koncerteve tek tjegulltorja.",
+  "buxheti": 3300000.0,
+  "paguar": 2800000.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54444",
+  "drejtoria": "Drejtoria e Shërbimeve Kulturore-85006 0",
+  "emri": "Salla Koncetrale -Qendra multikulturore \"Evropa\"",
+  "buxheti": 2000000.0,
+  "paguar": 2000000.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52477",
+  "drejtoria": "Drejtoria e Shërbimeve Kulturore-85006 0",
+  "emri": "Rikonstruimi i pikes ikonike te Kryeqytetit \" Kurrizi\"",
+  "buxheti": 786356.0,
+  "paguar": 71323.09,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53444",
+  "drejtoria": "Drejtoria e Shërbimeve Kulturore-85006 0",
+  "emri": "Renovimi i Arkivit te qytetit,Teatrit Dodona,Biblotekes Hivzi Sylejamani,Strehimorja e Artit dhe ish nderteses se Klubit te Boksit",
+  "buxheti": 100678.0,
+  "paguar": 38014.92,
+  "viti": 2024,
+  "lagjja": "dodona",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "49762",
+  "drejtoria": "Drejtoria e Shërbimeve Kulturore-85006 0",
+  "emri": "Rikonstruimi dhe renovimi i objekteve të trashigimis kulturore.",
+  "buxheti": 58008.21,
+  "paguar": 4809.4,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "50864",
+  "drejtoria": "Drejtoria e Shërbimeve Kulturore-85006 0",
+  "emri": "Qendra Kulturore dhe Bibloteka në lagjen \"Kodra e Trimave\" (Inventarizimi dhe pajisjet) faza II",
+  "buxheti": 424257.61,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": "kodratrimave",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "40440",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Renovimi dhe rregullimi i hapesirave komunale per nevojat e komunitetit",
+  "buxheti": 195594.23,
+  "paguar": 50266.2,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "46343",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndertimi I kendeve te lodrave dhe fushave sportive ne Komunen e Prishtines",
+  "buxheti": 79290.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "49784",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndertimi i salles multifunksionale ne Komunen e Prishtines",
+  "buxheti": 3585000.0,
+  "paguar": 1450287.47,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "50804",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndertimi I fushes se Mini Golfit",
+  "buxheti": 39675.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "50815",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndertimi I Tribunes lindore ne Stadiumin e \"2 Korrikut\"",
+  "buxheti": 92460.68,
+  "paguar": 48011.4,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52482",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndërtimi i tribunës KF \"Ramiz Sadiku\"",
+  "buxheti": 76.68,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52486",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndertimi i shtegut për vrapim në Taukbahqe",
+  "buxheti": 15623.22,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52531",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndertimi i tualeteve dhe dhomave te zhveshjes ne fushat e futbollit te \"FC Prishtina\" dhe KF \" Kosova e Prishtines\" ne Bernice",
+  "buxheti": 120000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53489",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndërtimi i terreneve dhe hapësirave sportive Mat dhe Hajvali",
+  "buxheti": 352444.79,
+  "paguar": 260137.96,
+  "viti": 2024,
+  "lagjja": "hajvali",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53512",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndërtimi i terenit për motokros në Kodrën e Trimave",
+  "buxheti": 50000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": "kodratrimave",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53518",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndertimi i fushave të Futbollit në Bardhosh, Barilevë, Matiqan dhe Bërnicë",
+  "buxheti": 70680.4,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53986",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndertimi i tribunes \"Flamurtari\"",
+  "buxheti": 87425.99,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54436",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndertimi i tribunes lindore ne stadiumin \" 2 Korriku\" - vazhdim faza e III",
+  "buxheti": 120000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54439",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndërtimi i tribunës KF \"Ramiz Sadiku\" - vazhdim faza II",
+  "buxheti": 100000.0,
+  "paguar": 46471.78,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54441",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndertimi i terrenit sportin ne Hajvali faza II",
+  "buxheti": 100000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": "hajvali",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54442",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndertimi i fitneseve,natyra ne parqe dhe kende strategjike te Prishtines - Lagjia Kodra e Trimave",
+  "buxheti": 30000.0,
+  "paguar": 29872.0,
+  "viti": 2024,
+  "lagjja": "kodratrimave",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54443",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndertimi i terreneve dhe hapesirave sportive ne Komune e Prishtines - (Barileve dhe ne Qender + C202)",
+  "buxheti": 100000.0,
+  "paguar": 100000.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54451",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Ndertimi,renovimi dhe mirembajtja e hapesirave ekzistuese sportive (ne lagjet: \"Dardania\", \"Qendra\", \"Bregu i Diellit\" , \"Mat\" ,\"Germi\", \"Koliq\" \"Besi\" , \"Arberia\" , \"Emshiri\" , \"Lagjia",
+  "buxheti": 100000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54452",
+  "drejtoria": "Drejtoria e Sportit dhe rekreacionit - 85086 0",
+  "emri": "Qendra olimpike e Prishtines - ne Bernice",
+  "buxheti": 400000.0,
+  "paguar": 163750.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "49818",
+  "drejtoria": "Drejtoria e Bujqësisë - 47006",
+  "emri": "Ndertimi i therrtores publike dhe Tregu i kafsheve ne Prishtine",
+  "buxheti": 2100000.0,
+  "paguar": 771141.37,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54400",
+  "drejtoria": "Drejtoria e Bujqësisë - 47006",
+  "emri": "Ndertimi i kopshteve bujqesore publike tek Shkolla e Mesme Bujqesore",
+  "buxheti": 80000.0,
+  "paguar": 71793.14,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52480",
+  "drejtoria": "Drejtoria e Bujqësisë - 47006",
+  "emri": "Ndertimi i tregut mobil per prodhuesit vendor: Sheshi Zahir Pajazi, Adem Jashari dhe Bill Klinton",
+  "buxheti": 450.15,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52481",
+  "drejtoria": "Drejtoria e Bujqësisë - 47006",
+  "emri": "Ndertimi dhe zgjerimi i kapaciteteve per ujitjen e tokave bujqesore: Prugovc, Barileve, Besi, Lebanë dhe Bardhosh",
+  "buxheti": 100000.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "49679",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Ndërtimi i shkollës \"7 Shtatori\"",
+  "buxheti": 1864834.0,
+  "paguar": 1833268.83,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "49682",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Renovimi i shkolles Gjin Gazuli",
+  "buxheti": 136183.58,
+  "paguar": 100099.9,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "50181",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Rikonstruimi i shkolles së mesme Ahmet Gashi",
+  "buxheti": 700.0,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "50825",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Ndertimi i shkolles ne Vranidoll",
+  "buxheti": 256919.92,
+  "paguar": 256919.92,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "50971",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Ndërtimi i aneksit të shkollës \" Pavaresia\"",
+  "buxheti": 622457.32,
+  "paguar": 622457.32,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "51676",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Ndertimi i sallave te edukates fizike te SHF \"Gjergj Fishta\" dhe shkolles ekonomike",
+  "buxheti": 540820.01,
+  "paguar": 31650.01,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52657",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Ndërtimi i shkollës në lagjen \"Kalabria\"",
+  "buxheti": 925000.0,
+  "paguar": 925000.0,
+  "viti": 2024,
+  "lagjja": "kalabria",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "52717",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Liceu Artistik, afër ndërtesës së Rilindjes",
+  "buxheti": 1100000.0,
+  "paguar": 667776.64,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53157",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Renovimi i dyrve dhe dritareve ne shkollen fillore Xhemajl Mustafa dhe Avni Rrustemi",
+  "buxheti": 228422.5,
+  "paguar": 161567.5,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53174",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Renovimi i rrjetit të ujësjellsit dhe kanalizimit ne cerdhet Yllkat dhe Dielli,Shkolla Emin Duraku",
+  "buxheti": 94534.99,
+  "paguar": 15402.18,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53336",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Ndërtimi i çerdhes \"Lulevera\"",
+  "buxheti": 460000.0,
+  "paguar": 95621.15,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53351",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Ndërtimi i çerdhes \"Xixëllonjat\"",
+  "buxheti": 0.24,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53596",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Renovimi i shkolles Meto Bajraktari",
+  "buxheti": 46079.0,
+  "paguar": 41266.05,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53598",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Renovimi i shkollave te mesme: Sami Frasheri,Hoxhe Kadri Prishtina,Xhevdet Doda,28 Nentori,Eqrem Qabej",
+  "buxheti": 382848.0,
+  "paguar": 382848.68,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53600",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Renovimi i shkollave fillore : Asim Vokshi,Zenel Hajdini,Nazim Gafurri,Nexhmi Mustafa,Isa Boletini,Dituria",
+  "buxheti": 625894.0,
+  "paguar": 625789.79,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53601",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Rregullimi i oborreve dhe tereneve sportive ne Shkollen \"Gjergj Fishta dhe Ali Kelmendi\"",
+  "buxheti": 46192.13,
+  "paguar": 46192.13,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53602",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Blerja e paisjeve per bibliotekat shkollore në Ismail Qemali, Hasan Prishtina,Gjergj Fishta,Meto Bajraktar,Asim Voksh,Model",
+  "buxheti": 230076.0,
+  "paguar": 229914.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53605",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Pajisje (IT, shkencë) për kabinete në Hoxhe Kadri Prishtina,28 Nentori,Prenk Jakova,Ali Sokoli,7Shtatori,Gjin Gazulli,Abdyl Frasheri",
+  "buxheti": 394939.0,
+  "paguar": 344839.08,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53607",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "PAISJE REKUIZITA SPORTIVE DHE PAISJE TJERA ISMAIL QEMAJL,GJERGJ FISHTA,FAIK KONICA, DARDANI, ALI KELMEND",
+  "buxheti": 22679.8,
+  "paguar": 0.0,
+  "viti": 2024,
+  "lagjja": "dardania",
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53609",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Vendosja e kamerave të sigurisë Meto Bajraktari,Asim Vokshi,Zenel Hajdini,Nazim Gafurri,Nexhmi Mustafa,Isa Boletini,Dituria",
+  "buxheti": 125503.0,
+  "paguar": 91194.51,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53611",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Instalimi e elektrikës,gjeneratorëve,klima Meto Bajraktari,Asim Vokshi,Zenel Hajdini,Nazim Gafurri,Nexhmi Mustafa,Isa Boletini,Dituria",
+  "buxheti": 519890.0,
+  "paguar": 424304.43,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53637",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Instalimet dhe renovimet e ngrohjes qendrore në IEAA: \"Sami Frashëri\", \"Ismail Qemali\", \"Hasan Prishtina\", \"Asim Vokshi\", \"Zenel Hajdini\", \"Xhevdet Doda\", \"Nazim Gafurri\", \"Mitrush Kuteli\", \"Teuta\", \"Rilindja\", \"Ali Kelmendi\", \"Nexhmi Mustafa\" etj.",
+  "buxheti": 140045.57,
+  "paguar": 120123.52,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "53661",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Ndërtimi i aneksit të çerdhes Ardhmèria",
+  "buxheti": 154195.0,
+  "paguar": 154195.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54613",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Ndertimi,renovimi i shkoll. \"Sami Frashëri\", \"Ismail Qemali\", \"Hasan Prishtina\", \"Asim Vokshi\", \"Zenel Hajdini\", \"Xhevdet Doda\", \"Nazim Gafurri\" etj",
+  "buxheti": 1300000.0,
+  "paguar": 1259906.28,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54616",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Ndertimi i tereneve sportive dhe rregullimi i oborreve \"Sami Frashëri, \"Ismail Qemali\", \"Hasan Prishtina\", \"Asim Vokshi\", \"Zenel Hajdini\", etj.",
+  "buxheti": 250000.0,
+  "paguar": 150000.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ },
+ {
+  "kodi": "54619",
+  "drejtoria": "Drejtoria e Arsimit - 92030-94350 0",
+  "emri": "Ndërtimi i aneksit të çerdhes \"Dielli\"",
+  "buxheti": 100000.0,
+  "paguar": 100000.0,
+  "viti": 2024,
+  "lagjja": null,
+  "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2024"
+ }
+]

@@ -74,5 +74,8 @@ def capital(hood:str|None=None,year:int=2026):
     d=json.load(open(f,encoding='utf-8'))
     for x in d:x.setdefault('paguar_2026',x.get('paguar'))
     return [{**x,'statusi':'i verifikuar (dokument zyrtar)','shenim':'Realizim financiar, jo fizik.'} for x in d if not hood or x['lagjja']==hood]
+@app.get('/capital/official')
+def capital_official():
+    return json.load(open(ROOT/'data'/'kapitale_vjetore.json',encoding='utf-8'))
 @app.get('/outages')
 def outages():return rows('select * from outages order by fillimi desc limit 100')

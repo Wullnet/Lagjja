@@ -35,3 +35,9 @@ Poligonet u nxorën nga vektorët e PDF-së sipas ngjyrave të legjendës dhe u 
 112 projekte kapitale të vitit 2025 (buxheti €72,256,626; paguar €71,516,079) nga raporti vjetor
 `data/raporti_financiar_2025_vjetor.pdf`, me `tools/extract_capital_2025.py`. Pagesat përputhen me rreshtat TOTALI të
 të 12 drejtorive. Raportet e viteve 2024 e më herët nuk janë të publikuara në faqen e Komunës (raportet-financiare).
+
+# data/kapitale_vjetore.json, data/kapitale_2023.json, data/kapitale_2024.json (+2025 rifreskuar)
+Totalet zyrtare të pagesave kapitale 2020–2025, nga raportet financiare buxhetore vjetore (2022–2025, prishtina.rks-gov.net dhe
+prishtinaonline.com) dhe raporti TM-4 2021. Çdo raport përsërit 3 vitet e mëparshme me të njëjtat shifra.
+Listat e projekteve (`tools/extract_capital_annual.py`): 2024 dhe 2025 përputhen me totalin zyrtar; 2023 mbulon 94% të pagesave
+(një pjesë e tabelës së Arsimit nuk lexohet). Për 2020–2022 tabelat e PDF-ve nuk mund të pajtohen me totalet, ndaj ruhen vetëm totalet.

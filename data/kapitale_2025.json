@@ -5,8 +5,8 @@
   "emri": "Ndertimi i aneksit dhe renovimi i Komunes së Prishtinës",
   "buxheti": 650898.95,
   "paguar": 650191.12,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -15,8 +15,8 @@
   "emri": "Furnizim me paisje të TI-së për nevojat e Komunës së Prishtinës",
   "buxheti": 150000.0,
   "paguar": 150000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -25,8 +25,8 @@
   "emri": "Ndërtimi i objektit të arkivit të Komunës",
   "buxheti": 597256.2,
   "paguar": 596933.8,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -35,8 +35,8 @@
   "emri": "Ndërtimi i parkut në lagjen \"Kalabria\", faza III",
   "buxheti": 717532.0,
   "paguar": 717406.72,
-  "lagjja": "kalabria",
   "viti": 2025,
+  "lagjja": "kalabria",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -45,8 +45,8 @@
   "emri": "Ndërtimi i sistemit të ujitjes në hapësira gjelbëruese, hapja e puseve, zona 1",
   "buxheti": 327312.0,
   "paguar": 325636.64,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -55,8 +55,8 @@
   "emri": "Ndërtimi i parkut me hapësira gjelbëruese në zonat 1 dhe 2",
   "buxheti": 425548.0,
   "paguar": 425548.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -65,8 +65,8 @@
   "emri": "Ndërtimi i parqeve dhe hapësirave të reja publike rekreative",
   "buxheti": 221375.0,
   "paguar": 221338.75,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -75,8 +75,8 @@
   "emri": "Ndërtimi i parkut te Parku memorial, ne lagjen \"Bregu Diellit\" i",
   "buxheti": 200000.0,
   "paguar": 199847.53,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -85,8 +85,8 @@
   "emri": "Ndërtimi i këndeve rekreative te Bregu i Diellit",
   "buxheti": 300000.0,
   "paguar": 300000.0,
-  "lagjja": "bregu",
   "viti": 2025,
+  "lagjja": "bregu",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -95,18 +95,18 @@
   "emri": "Ndërtimi i parkut te kryqezimi i rrugeve \"Mic Sokoli\" dhe \"Jakup Ferri\"",
   "buxheti": 100000.0,
   "paguar": 99938.81,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
   "kodi": "54398",
   "drejtoria": "Drejtoria e Emergjencave-18450",
-  "emri": "Ndërtimi i shkallëve emergjente në shkollat \"Asim Vokshi\" ,\"Emin Duraku\", \"Shkendija\" ,\" Elena Gjika\" ,\" Faik Konica\" dhe \" Zenel Hajdini \"",
+  "emri": "Faik Konica\" dhe \" Zenel Hajdini \"",
   "buxheti": 174966.0,
   "paguar": 173847.35,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -115,8 +115,8 @@
   "emri": "Pompë zhytëse për objektin e zjarrefikësve në BPZ në Kalabri , rruga \"Tahir Zajmi\"",
   "buxheti": 10000.0,
   "paguar": 9901.2,
-  "lagjja": "kalabria",
   "viti": 2025,
+  "lagjja": "kalabria",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -125,8 +125,8 @@
   "emri": "Dyertë e garazhave të automjeteve në objektin e zjarrefikëseve në BPZ në laggjen \"Kalabria\"",
   "buxheti": 24000.0,
   "paguar": 23721.53,
-  "lagjja": "kalabria",
   "viti": 2025,
+  "lagjja": "kalabria",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -135,8 +135,8 @@
   "emri": "Blerja e kamionit cisternë për ujë të pijshëm për Kryeqytetin",
   "buxheti": 100000.0,
   "paguar": 99331.34,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -145,8 +145,8 @@
   "emri": "Ndërtimi I nënkalimit për vetura në rrugën \"Agim Ramadani\"",
   "buxheti": 4200000.0,
   "paguar": 4101717.07,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -155,8 +155,8 @@
   "emri": "Rruga A, kolektori dhe rruga",
   "buxheti": 11074236.82,
   "paguar": 11074236.82,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -165,8 +165,8 @@
   "emri": "Ndërtimi i rrugëve në Zonën II: \"Kodra e Trimave\",Bernice e Eperme, Kolovicë, \"Velania\",\"Taslixhe\",zona Prishtina e Vjetër, Llukar, rr. \"Vneshta\"",
   "buxheti": 400000.0,
   "paguar": 399921.34,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -175,8 +175,8 @@
   "emri": "Ndërtimi i rrugëve në Zonën III: \"Kodra e Trimave\", \"Arberia\", ZK Bernicë e Poshtme, ZK Shkabaj, Përroi i Njelmt, Zona Industriale.",
   "buxheti": 400000.0,
   "paguar": 400000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -185,8 +185,8 @@
   "emri": "Ndërtimi rrugëve në Zonën IV : Zona Industriale, Kalabria, Veterrniku, lagjia \"Qendresa\", ZK Qagllavica dhe Lagjja e Spitalit.",
   "buxheti": 400000.0,
   "paguar": 399587.73,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -195,8 +195,8 @@
   "emri": "Ndërtimi i rrugëve në Zonën V : Sofalia, Mati I II III, Prishtina e Re dhe Hajvalia",
   "buxheti": 400000.0,
   "paguar": 400000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -205,8 +205,8 @@
   "emri": "Ndërtimi i rrugëve në lagjen \"Kodra e Trimave \"",
   "buxheti": 800000.0,
   "paguar": 800000.0,
-  "lagjja": "kodratrimave",
   "viti": 2025,
+  "lagjja": "kodratrimave",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -215,8 +215,8 @@
   "emri": "Ndërtimi, rikonstruktimi dhe sanimi i defekteve të kanalizimeve në Bardhosh, Barilevë, Besi,Bërnicë, Busia, Dabishevc, Drenoc, Gllogovicë, Hajkobillë, Grashticë, Hajvali, Lebanë, lukar, Makoc, Mat",
   "buxheti": 622967.87,
   "paguar": 622671.5,
-  "lagjja": "hajvali",
   "viti": 2025,
+  "lagjja": "hajvali",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -225,8 +225,8 @@
   "emri": "Ndërtimi i kolektorit në fshtain Shkabaj",
   "buxheti": 200000.0,
   "paguar": 200000.0,
-  "lagjja": "shkabaj",
   "viti": 2025,
+  "lagjja": "shkabaj",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -235,8 +235,8 @@
   "emri": "Ndërtimi i rrugëve në fshatin Mramor",
   "buxheti": 100000.0,
   "paguar": 100000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -245,8 +245,8 @@
   "emri": "Ndërtimi i rrugëve në Zonën VI: (Ballaban, Besi, Bernicë, Busi, Dabishevc, Hajkobillë, Hajvali, Lebanë, Llukar, Makovc, Matiçan, Mramor, Prugovc, Rimanishtë, Sinidoll, Shashkovcë, Prapashticë, Keqekollë, Koliq, Radashevc, Siqevë, Slivovë",
   "buxheti": 300000.0,
   "paguar": 300000.0,
-  "lagjja": "hajvali",
   "viti": 2025,
+  "lagjja": "hajvali",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -255,8 +255,8 @@
   "emri": "Ndertimi i rrugeve në Zonën I : Qendra- \"Tophane\", \"Dodona\", \"Bregu i Diellit\", \"Ulpiana\", \"Dardania\", \"Lakërishta\".",
   "buxheti": 1011095.04,
   "paguar": 1010790.5,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -265,8 +265,8 @@
   "emri": "Ndertimi i urave në pjesën perëndimore të unazës qendore \"Lakrishte\" - \"Arberia\"",
   "buxheti": 4000378.92,
   "paguar": 3998998.34,
-  "lagjja": "arberia",
   "viti": 2025,
+  "lagjja": "arberia",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -275,8 +275,8 @@
   "emri": "Ndërtimi i ishullit urban \"Arbëri - Pallati i Rinis+B63\"",
   "buxheti": 4000000.0,
   "paguar": 3999672.74,
-  "lagjja": "arberia",
   "viti": 2025,
+  "lagjja": "arberia",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -285,8 +285,8 @@
   "emri": "Rikonstruktimi i platosë në lagjen \"Dardania\", rruga \"Bill Klintoni\" (te Santea)",
   "buxheti": 607988.07,
   "paguar": 508289.06,
-  "lagjja": "dardania",
   "viti": 2025,
+  "lagjja": "dardania",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -295,8 +295,8 @@
   "emri": "Ndërtimi i strehimores -Parkut të qenve-Slivovë",
   "buxheti": 539818.03,
   "paguar": 455294.64,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -305,8 +305,8 @@
   "emri": "Ndërtimi i tregjeve të gjelbra",
   "buxheti": 950000.0,
   "paguar": 844343.36,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -315,8 +315,8 @@
   "emri": "Rikonstruktimi i rrugës\" Nekibe Kelmendi\"",
   "buxheti": 500000.0,
   "paguar": 416850.27,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -325,8 +325,8 @@
   "emri": "Ndërtimi i nënkalimit \"Kalabri-Dardani\"",
   "buxheti": 300000.0,
   "paguar": 300000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -335,8 +335,8 @@
   "emri": "Ndërtimi i sheshit \"Xhorxh Bush\"",
   "buxheti": 1000000.0,
   "paguar": 999997.6,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -345,8 +345,8 @@
   "emri": "Asfaltimi i rrugëve: Hajvali, Sofali, Kolovicë,Vneshtat",
   "buxheti": 875302.47,
   "paguar": 875162.47,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -355,8 +355,8 @@
   "emri": "Ndërtimi i ojektit të ndërmarrjes \"Hortikultura\"",
   "buxheti": 150000.0,
   "paguar": 149602.19,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -365,8 +365,8 @@
   "emri": "Ndërtimi i mureve mbrojtëse beton arme, në rrugën Stallovë - Zllash",
   "buxheti": 150000.0,
   "paguar": 150000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -375,8 +375,8 @@
   "emri": "Ndërtimi i rrugëve \"Qamil Hoxha\" dhe \"Sylejman Vokshi\"",
   "buxheti": 200000.0,
   "paguar": 200000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -385,8 +385,8 @@
   "emri": "Ndërtimi i Unazës së qytetit, segmenti-lindje-jug-perendim (Prishtina e Re)",
   "buxheti": 900000.0,
   "paguar": 900000.0,
-  "lagjja": "prishtinaere",
   "viti": 2025,
+  "lagjja": "prishtinaere",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -395,8 +395,8 @@
   "emri": "Ndërtimi i kolektorit në Hajvali",
   "buxheti": 206325.0,
   "paguar": 206148.66,
-  "lagjja": "hajvali",
   "viti": 2025,
+  "lagjja": "hajvali",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -405,8 +405,8 @@
   "emri": "Rikonstruktimi i hapësirës publike në rrugën \"Egnatia\", lagjja \"Ulpiana\"",
   "buxheti": 200000.0,
   "paguar": 198779.58,
-  "lagjja": "ulpiana",
   "viti": 2025,
+  "lagjja": "ulpiana",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -415,8 +415,8 @@
   "emri": "Rrethrrotullimi Lakërishte - Rrethrrotullimi \"Arbëria\"",
   "buxheti": 465828.9,
   "paguar": 465087.74,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -425,8 +425,8 @@
   "emri": "Vazhdimi i rrugës B",
   "buxheti": 531648.8,
   "paguar": 530881.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -435,8 +435,8 @@
   "emri": "Rikonstruktimi dhe ndërtimi i rruges \"Isa Kastrati\"",
   "buxheti": 339567.69,
   "paguar": 339567.69,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -445,8 +445,8 @@
   "emri": "Ndërtimi i rrugës në lagjet \"Rrustemi\", \"Qafa\", \"Rexhep Cubi\" dhe \"Shijaku\"",
   "buxheti": 449502.68,
   "paguar": 449502.68,
-  "lagjja": "qendra",
   "viti": 2025,
+  "lagjja": "qendra",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -455,8 +455,8 @@
   "emri": "Ndërtimi i rrugës në Grashticë",
   "buxheti": 128769.52,
   "paguar": 127987.46,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -465,8 +465,8 @@
   "emri": "Ndërtimi i rruges \"Shkëndija\" në Zllatar",
   "buxheti": 502331.97,
   "paguar": 502331.97,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -475,8 +475,8 @@
   "emri": "Ndërtimi i rrugës \"Abedin Dino\", Kolovicë",
   "buxheti": 920635.9,
   "paguar": 920635.9,
-  "lagjja": "kolovice",
   "viti": 2025,
+  "lagjja": "kolovice",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -485,8 +485,8 @@
   "emri": "Ndërtimi i mbikalimit tek Stacioni i trenit - l. \"Arbëria\"",
   "buxheti": 418647.16,
   "paguar": 418647.16,
-  "lagjja": "arberia",
   "viti": 2025,
+  "lagjja": "arberia",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -495,8 +495,8 @@
   "emri": "Ndërtimi i rrugës Barilevë - Bardhosh, Prishtinë",
   "buxheti": 190715.95,
   "paguar": 190715.95,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -505,8 +505,8 @@
   "emri": "Ndërtimi i rr. \"Xhavit Ahmeti\"",
   "buxheti": 86353.38,
   "paguar": 83190.69,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -515,8 +515,8 @@
   "emri": "Asfaltimi i rrugëve \"Qamil Hoxha\", \"2 Korriku\" dhe \"Rexhep Luci\"",
   "buxheti": 788163.11,
   "paguar": 788163.11,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -525,8 +525,8 @@
   "emri": "Ndërtimi i rrugëve: \"Bashkim Fehmiu\", \"Mine Pezai\".",
   "buxheti": 200378.57,
   "paguar": 199799.33,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -535,8 +535,8 @@
   "emri": "Ndërtimi i shtatores \"Adem Jashari\"",
   "buxheti": 50000.0,
   "paguar": 49761.45,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -545,8 +545,8 @@
   "emri": "Ndërtimi i rr. \"Bajram Bahtiri\"",
   "buxheti": 2400000.0,
   "paguar": 2400000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -555,8 +555,8 @@
   "emri": "Rikonstruktimi i paneleve solare në fshatin Shkabaj",
   "buxheti": 650000.0,
   "paguar": 650000.0,
-  "lagjja": "shkabaj",
   "viti": 2025,
+  "lagjja": "shkabaj",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -565,8 +565,8 @@
   "emri": "Zgjerimi dhe modernizimi i rrjetit të ndriçimit publik në Zona1: Qendra: \"Tophane, \"Dodona\", \"Bregu i Diellit\", \"Ulpiana\", \"Dardania\", \"Lakërishta\" dhe Zona 2: \"Kodra",
   "buxheti": 600000.0,
   "paguar": 599882.38,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -575,8 +575,8 @@
   "emri": "Ndërtimi i kontejnerëve mbitokësor dhe nëntokësor, furnizimi dhe zgjermi Zona1- Qendra: \"Tophane\", \"Dodona\", \"Bregu i Diellit\", \"Ulpiana\", \"Dardania\", \"Lakërishta\" dhe Zona 2: \"Kodra e Trimave\", Bërnicë e Epërme.",
   "buxheti": 500000.0,
   "paguar": 500000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -585,8 +585,8 @@
   "emri": "Ndërtimi i fontanave dhe rregullimi i pompave për furnizim me ujë- Zona1- Qendra: Tophane, \"Dodona\", \"Bregu i Diellit\", \"Ulpiana\", \"Dardania\", \"Lakërishta\" dhe Zona 2: \"Kodra e Trimave\",Bernicë e Epërme.",
   "buxheti": 125000.0,
   "paguar": 124592.04,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -595,8 +595,8 @@
   "emri": "Sinjalizimi horizontal dhe vertikal-Zona1: Qendra: \"Tophane\", \"Dodona\", \"Bregu i Diellit\", \"Ulpiana\", \"Dardania\", \"Lakërishta\" dhe Zona 2: \"Kodra e Trimave\", Bernicë e Epërme, Kolovicë, \"Velania\", \"Taslixhe\",",
   "buxheti": 300000.0,
   "paguar": 300000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -605,8 +605,8 @@
   "emri": "Ndërtimi rrethojave për siguri në komunikacion, Zona1- Qendra: \"Tophane\", \"Dodona\", \"Bregu i Diellit\", \"Ulpiana\", \"Dardania\", \"Lakërishta\" dhe Zona 2: \"Kodra e Trimave\", Bërnicë e Epërme, Kolovicë,Velania,Ta",
   "buxheti": 100000.0,
   "paguar": 100000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -615,8 +615,8 @@
   "emri": "Mobileria urbane (shporta, ulëse, drita dekorative, kroje publike dhe elemente të tjera për rregullimin e hapësirave publike në zonën urbane të qytetit ) - \"Qendra\", \"Tophane\", \"Dodona\", \"Bregu i Diellit\", \"Ulpiana\", \"Dardania\", \"Lakërishta\", \"Aktashi\".",
   "buxheti": 582250.0,
   "paguar": 581837.75,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -625,8 +625,8 @@
   "emri": "Efiqienca e energjisë në ndërtesat publike në Prishtinë",
   "buxheti": 1000000.0,
   "paguar": 1000000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -635,8 +635,8 @@
   "emri": "Ndërtimi i semaforëve dhe modernizimi i paisjeve të tjera për siguri në komunikacion- Zona1- Qendra: \"Tophane\", \"Dodona\", \"Bregu i Diellit\", \"Ulpiana\", \"Dardania\", \"Lakërishta\" dhe Zona 2: \"Kodra e Trimave\",",
   "buxheti": 545000.0,
   "paguar": 543800.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -645,8 +645,8 @@
   "emri": "Rregullimi i varrezave të martirëve dhe dëshmorëve në fshatin Makovc.",
   "buxheti": 117750.0,
   "paguar": 117631.67,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -655,8 +655,8 @@
   "emri": "Ndërtimi i tualeteve publike në qytet- \"Qendra\": \"Tophane\", \"Dodona\", \"Bregu i Diellit\", \"Ulpiana\", \"Dardania\", \"Lakërishta, \"Aktashi\".",
   "buxheti": 150000.0,
   "paguar": 144032.81,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -665,8 +665,8 @@
   "emri": "Rikonstruktimi i pikës ikonike të kryeqytetit \" Kurrizi\"",
   "buxheti": 1179357.5,
   "paguar": 1176197.76,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -675,8 +675,8 @@
   "emri": "Rikonstruktimi dhe renovimi i objekteve të trashëgimisë kulturore",
   "buxheti": 29895.42,
   "paguar": 29478.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -685,8 +685,8 @@
   "emri": "Qendra kulturore dhe bibloteka në l. \"Kodren e Trimave\" (Inventari",
   "buxheti": 418000.0,
   "paguar": 418000.0,
-  "lagjja": "kodratrimave",
   "viti": 2025,
+  "lagjja": "kodratrimave",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -695,8 +695,8 @@
   "emri": "Renovimi i Arkivit të Qytetit, teatrit \"Dodona\", biblioteka \"Hivzi Sulejmani\"",
   "buxheti": 161985.08,
   "paguar": 161325.02,
-  "lagjja": "dodona",
   "viti": 2025,
+  "lagjja": "dodona",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -705,8 +705,8 @@
   "emri": "Ndërtimi i Sallës multifunksionale të koncerteve, te ish-Tjegullorja.",
   "buxheti": 2720000.0,
   "paguar": 2631507.5,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -715,8 +715,8 @@
   "emri": "Salla Koncetrale -Qendra multikulturore \"Evropa\"",
   "buxheti": 2000000.0,
   "paguar": 1999168.79,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -725,8 +725,8 @@
   "emri": "Ndërtimi i tribunës lindore në stadiumin \"2 Korriku\" - vazhdim faza e III",
   "buxheti": 120000.0,
   "paguar": 119998.8,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -735,8 +735,8 @@
   "emri": "Ndërtimi i fitneseve, natyra në parqe dhe kënde strategjike të Prishtinës - lagjja \"Kodra e Trimave\"",
   "buxheti": 30000.0,
   "paguar": 30000.0,
-  "lagjja": "kodratrimave",
   "viti": 2025,
+  "lagjja": "kodratrimave",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -745,8 +745,8 @@
   "emri": "Ndërtimi i terrenit sportiv në Hajvali, faza II",
   "buxheti": 100000.0,
   "paguar": 100000.0,
-  "lagjja": "hajvali",
   "viti": 2025,
+  "lagjja": "hajvali",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -755,8 +755,8 @@
   "emri": "Renovim, rregullim i hapesirave Komunale",
   "buxheti": 145565.0,
   "paguar": 145565.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -765,8 +765,8 @@
   "emri": "Ndërtimi i tribunës lindore në stadiumin \" 2 Korriku\"",
   "buxheti": 18694.0,
   "paguar": 18694.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -775,8 +775,8 @@
   "emri": "Ndërtimi i tualeteve dhe dhomave të zhveshjes në fushat e ..",
   "buxheti": 120000.0,
   "paguar": 118943.68,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -785,18 +785,18 @@
   "emri": "Ndërtimi i tribunes \"Flamurtari\"",
   "buxheti": 142733.0,
   "paguar": 142733.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
   "kodi": "54451",
   "drejtoria": "Drejtoria e Sportit-85086",
-  "emri": "Ndërtimi, renovimi i hapësirave sportive në lagjet: \"Dardania\", \"Qendra\", \"Bregu i Diellit\", Mat, Gërmi, Koliq, Besi, \"Arbëria\", \"Emshiri\", Lagjja e Univerisitetit",
+  "emri": "Univerisitetit",
   "buxheti": 150000.0,
   "paguar": 149330.64,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -805,8 +805,8 @@
   "emri": "Ndërtimi i terreneve dhe hapësirave sportive në komunë e Prishtines - (Barilevë dhe Qender + C202)",
   "buxheti": 100000.0,
   "paguar": 100000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -815,8 +815,8 @@
   "emri": "Ndërtimi i tribunës KF \"Ramiz Sadiku\" - vazhdim, faza II",
   "buxheti": 100000.0,
   "paguar": 100000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -825,8 +825,8 @@
   "emri": "Qendra olimpike e Prishtinës - në Bërnicë",
   "buxheti": 400000.0,
   "paguar": 400000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -835,18 +835,18 @@
   "emri": "Ndertimi i Sallës multifunksionale në komunën e Prishtinës",
   "buxheti": 2450000.0,
   "paguar": 2449565.17,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
   "kodi": "49818",
   "drejtoria": "Drejtoria e Bujqesise - 47006",
-  "emri": "Ndertimi i therrtores publike dhe tregu i kafsheve ne Prishtine",
+  "emri": "Ndërtimi i thertores publike dhe Tregu i kafsheve në Pri",
   "buxheti": 1500000.0,
   "paguar": 1415248.49,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -855,8 +855,8 @@
   "emri": "Ndertimi i kopshteve bujqesore publike tek Shkolla e Mesme Bujqesore",
   "buxheti": 80000.0,
   "paguar": 80000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -865,8 +865,8 @@
   "emri": "Renovime te objekteve te QKMF dhe AMF-ve (QKMF 1,2,3,4,5,6,7,8,9) (AMF Bardhosh,Shkabaj,Hajvali,Besi)",
   "buxheti": 110218.0,
   "paguar": 110042.59,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -875,8 +875,8 @@
   "emri": "Paisje mjekesore per QKMF dhe QMU",
   "buxheti": 200000.0,
   "paguar": 200000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -885,8 +885,8 @@
   "emri": "Ndertimi i Spitalit te Prishtines",
   "buxheti": 1500000.0,
   "paguar": 1499202.43,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -895,8 +895,8 @@
   "emri": "Blerja e automjeteve per QMU",
   "buxheti": 50000.0,
   "paguar": 49841.54,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -905,28 +905,28 @@
   "emri": "Ndertimi i punktit te ri per QMU dhe inventarizimi",
   "buxheti": 409700.0,
   "paguar": 409700.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
   "kodi": "54432",
   "drejtoria": "Drejtoria e Mireqenjes Sociale - 75526",
-  "emri": "Ndertimi dhe renovimi i qendrave te ndryshme sociale ne lagjet: \"Kodra e Trimave\", \"Tophane\" ,\"Qafa\" ,\" Aktash\", \"Pejton\", \"Ulpiane\" Ndertimi i shtepise per persona te moshuar, aftesi te kufizuar dhe mbrojtje te femijeve",
+  "emri": "Ndertimi dhe renovimi i qendrave te ndryshme sociale ne lagjet: \"Kodra e Trimave\", \"Tophane\" ,\"Qafa\" ,\" Aktash\", \"Pejton\", \"Ulpiane\"",
   "buxheti": 100000.0,
   "paguar": 99075.16,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
   "kodi": "52536",
   "drejtoria": "Drejtoria e Mireqenjes Sociale - 75526",
-  "emri": "GQ 0 33",
+  "emri": "Ndërtimi i shtëpisë për persona të moshuar, aftësi të kuf",
   "buxheti": 500000.0,
   "paguar": 500000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -935,8 +935,8 @@
   "emri": "Ndertimi i qendres Multifunksionale per pune sociale",
   "buxheti": 580000.0,
   "paguar": 580000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -945,8 +945,8 @@
   "emri": "Renovimi i shtepise per te moshuarit ne Komunen e Prishtines",
   "buxheti": 100000.0,
   "paguar": 50000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -955,8 +955,8 @@
   "emri": "Instalimet dhe renovimet e ngrohjes qendrore në IEAA: \"Sami Frashëri\", \"Ismail Qemali\", \"Hasan Prishtina\", \"Asim Vokshi\", \"Zenel Hajdini\", \"Xhevdet Doda\", \"Nazim Gafurri\", \"Mitrush Kuteli\", \"Teuta\", \"Rilindja\", \"Ali Kelmendi\", \"Nexhmi Mustafa\" etj.",
   "buxheti": 70000.0,
   "paguar": 70000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -965,8 +965,8 @@
   "emri": "Ndërtimi i shkollës në lagjen \"Kalabria\"",
   "buxheti": 698726.7,
   "paguar": 698726.7,
-  "lagjja": "kalabria",
   "viti": 2025,
+  "lagjja": "kalabria",
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -975,8 +975,8 @@
   "emri": "Ndërtimi i shkollës \"7 Shtatori\"",
   "buxheti": 749148.84,
   "paguar": 749148.84,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -985,8 +985,8 @@
   "emri": "Pajisje (IT, shkencë) për kabinete në shkollat \"Hoxhë Kadri Prishtina\", \"28 Nëntori\", \"Prenk Jakova\", \"Ali Sokoli\", \"7 Shtatori\", \"Gjin Gazulli\", \"Abdyl Frasheri\"",
   "buxheti": 110000.0,
   "paguar": 103594.61,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -995,8 +995,8 @@
   "emri": "Instalimi e elektrikës,gjeneratorëve,klima Meto Bajraktari,Asim Vokshi,Zenel Hajdini,Nazim Gafurri,Nexhmi Mustafa,Isa Boletini,Dituria",
   "buxheti": 100000.0,
   "paguar": 100000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -1005,8 +1005,8 @@
   "emri": "Liceu Artistik, afër ndërtesës së ish-Rilindjes",
   "buxheti": 700000.0,
   "paguar": 700000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -1015,8 +1015,8 @@
   "emri": "Renovimi i rrjetit të ujësjllësit dhe kanalizimit në çerdhet",
   "buxheti": 89282.11,
   "paguar": 89282.11,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -1025,8 +1025,8 @@
   "emri": "Ndërtimi i çerdhes \"Xixëllonjat\"",
   "buxheti": 36996.0,
   "paguar": 36996.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -1035,8 +1035,8 @@
   "emri": "Ndërtimi i aneksit të çerdhes \"Ardhmëria\"",
   "buxheti": 63196.87,
   "paguar": 62426.87,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -1045,8 +1045,8 @@
   "emri": "Ndërtimi i aneksit të shkollës \"Pavarësia",
   "buxheti": 125627.09,
   "paguar": 125627.09,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -1055,8 +1055,8 @@
   "emri": "Renovimi i shkollave: \"Asim Vokshi\", \"Zenel Hajdini\",",
   "buxheti": 924698.39,
   "paguar": 921779.79,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -1065,8 +1065,8 @@
   "emri": "Blerja e pajisjeve per bibliotekat shkollore në shkollën \"Ismail Qemali\"",
   "buxheti": 311200.0,
   "paguar": 311200.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -1075,8 +1075,8 @@
   "emri": "Pajisje, rekuizita sportuve dhe pajisje tjera \"Ismail Qemajli\",Gje",
   "buxheti": 22679.8,
   "paguar": 22679.78,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -1085,8 +1085,8 @@
   "emri": "Ndërtimi i terreneve sportive dhe rregullimi i oborreve të shkollave: \"Sami Frashëri, \"Ismail Qemali\", \"Hasan Prishtina\", \"Asim Vokshi\", \"Zenel Hajdini\", etj.",
   "buxheti": 379628.2,
   "paguar": 379628.2,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -1095,8 +1095,8 @@
   "emri": "Ndërtimi, renovimi i shkollave: \"Sami Frashëri\", \"Ismail Qemali\", \"Hasan Prishtina\", \"Asim Vokshi\", \"Zenel Hajdini\", \"Xhevdet Doda\", \"Nazim Gafurri\" etj.",
   "buxheti": 1379750.0,
   "paguar": 1377616.17,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -1105,8 +1105,8 @@
   "emri": "Ndërtimi i çerdhes \"Lulevera\"",
   "buxheti": 250000.0,
   "paguar": 250000.0,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  },
  {
@@ -1115,8 +1115,8 @@
   "emri": "Ndërtimi i aneksit të çerdhes \"Dielli\"",
   "buxheti": 100000.0,
   "paguar": 99999.94,
-  "lagjja": null,
   "viti": 2025,
+  "lagjja": null,
   "burimi": "Komuna e Prishtinës, Raporti financiar buxhetor janar–dhjetor 2025"
  }
 ]
