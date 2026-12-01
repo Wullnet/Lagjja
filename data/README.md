@@ -96,3 +96,7 @@ Propozim-buxheti i Komunës për 2027 (shtator 2026, prishtina.rks-gov.net). `to
 kapitale (€56.6 mln); 25 përmendin lagje (projektet për disa lagje shfaqen te secila; projektet në fshatra mbeten në nivel qyteti).
 # data/degjime/
 Listat e debateve publike 2024–2026 (Prishtina Online) dhe datat e diskutimeve për buxhetin 2027 (20–24.07.2026).
+
+# Buxheti i vitit të ardhshëm
+`sh tools/update_budget.sh <viti> <url-e Excel-it> "<përshkrimi i burimit>"` shkarkon buxhetin (Excel nga prishtina.rks-gov.net/buxheti/),
+nxjerr projektet kapitale sipas lagjeve (`tools/extract_budget.py`) dhe përditëson aplikacionin (viti shfaqet vetë: PLAN_YEAR).

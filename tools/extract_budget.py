@@ -1,9 +1,11 @@
-"""Projektet kapitale të propozuara në buxhetin 2027 (data/buxheti_2027.xlsx, Komuna e Prishtinës, shtator 2026).
+"""Projektet kapitale të buxhetit të vitit të ardhshëm (Excel i Komunës së Prishtinës) -> data/plan_<viti>.json dhe www/index.html.
+Përdorim: python3 -I tools/extract_budget.py <viti> <skedari.xlsx> "<përshkrimi i burimit>"
 Lagjja: emri i lagjes ose rruga (lista zyrtare BL / OSM) në emrin e projektit. Rezultati: data/plan_2027.json"""
 import openpyxl,re,json,sys,os
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import geo
 H=json.load(open('data/hoods.json',encoding='utf-8'));GR=geo.load()
-ws=openpyxl.load_workbook('data/buxheti_2027.xlsx',read_only=True,data_only=True)['Sheet1']
+Y=int(sys.argv[1]) if len(sys.argv)>1 else 2027;F=sys.argv[2] if len(sys.argv)>2 else f'data/buxheti_{Y}.xlsx';SRC=sys.argv[3] if len(sys.argv)>3 else f'Buxheti {Y} i Komunës së Prishtinës'
+wb=openpyxl.load_workbook(F,read_only=True,data_only=True);ws=wb[wb.sheetnames[0]]
 out=[];sec=None;dr=''
 for r in ws.iter_rows(values_only=True):
     c=[x for x in r if x is not None]
@@ -20,6 +22,11 @@ for r in ws.iter_rows(values_only=True):
         lo=geo.locate(name,*GR);L=geo.official(name,GR[2],lo) or lo
         if L and L.get('hood'):hs=[L['hood']]
     out.append({'e':name[:140],'b':round(tot),'d':dr.title()[:60],'hs':sorted(set(hs))})
-json.dump(out,open('data/plan_2027.json','w',encoding='utf-8'),ensure_ascii=False,indent=0)
+json.dump(out,open(f'data/plan_{Y}.json','w',encoding='utf-8'),ensure_ascii=False,indent=0)
+s=open('www/index.html',encoding='utf-8').read()
+s=re.sub(r'const PLAN27=.*?;\n','const PLAN27='+json.dumps([[x['e'],x['b'],x['hs'],x['d']] for x in out],ensure_ascii=False,separators=(',',':'))+';\n',s,count=1,flags=re.S)
+s=re.sub(r'const PLAN_YEAR=\d+;','const PLAN_YEAR=%d;'%Y,s,count=1)
+s=re.sub(r'const P27SRC=".*?";','const P27SRC='+json.dumps(SRC,ensure_ascii=False)+';',s,count=1)
+open('www/index.html','w',encoding='utf-8').write(s)
 print(len(out),'projekte kapitale 2027 | gjithsej €',round(sum(x['b'] for x in out)),'| me lagje',sum(1 for x in out if x['hs']))
 for x in [x for x in out if x['hs']][:14]:print('  ',x['hs'],'|',x['e'][:70],'|',x['b'])
