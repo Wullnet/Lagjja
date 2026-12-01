@@ -57,3 +57,9 @@ Tenderët e anuluar nuk llogariten në totalet e investimeve.
 Vlerësim i popullsisë sipas lagjeve nga ASK 2024 (vendbanimet) + vëllimi i ndërtesave të banimit në OSM (`tools/estimate_population.py`).
 Nuk e kalon kontrollin: Dardania del ~5,400, ndërsa studimi i Komunës (Plani Rregullues "Dardania", 2007) numëron 13,381.
 Shkaku: në OSM mungojnë katet/blloqet e banimit në qendër. Duhet burim tjetër (p.sh. votuesit sipas qendrave të votimit, KQZ).
+
+# Statusi i projekteve (v1.020)
+- `tools/group_projects.py`: procedurat e të njëjtit projekt (titull i njëjtë, e njëjta lagje dhe fazë) bashkohen;
+  pagesat 2021–2022 kërkohen në tekstin e raporteve (pranohet vetëm rreshti ku Buxheti = Paguar + Mbetja);
+  "Me gjasë i përfunduar" = kontratë e nënshkruar (B52), afati kaloi para >2 vjetësh, pa anulim (B10/B11).
+- Pipeline: build_projects -> build_capital -> link_payments -> group_projects (shih tools/update_data.sh).
