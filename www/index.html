@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-title" content="Lagjja">
 <meta name="format-detection" content="telephone=no">
 <meta name="description" content="Lagjja: investimet publike, harta, raportimet dhe komuniteti i lagjes tënde në Prishtinë.">
-<title>Lagjja v1.004 · Prishtina</title>
+<title>Lagjja v1.005 · Prishtina</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%232448D8'/%3E%3Cg stroke-linejoin='round' stroke-width='3'%3E%3Cpath d='M14 17 33 12 35 30 16 36Z' fill='%23fff' stroke='%23fff'/%3E%3Cpath d='M39 13 52 21 50 36 40 31Z' fill='%23A6B6F2' stroke='%23A6B6F2'/%3E%3Cpath d='M19 41 37 35 50 41 45 52 22 52Z' fill='%23F2B33D' stroke='%23F2B33D'/%3E%3C/g%3E%3C/svg%3E">
 <style>
 /* ============ Tokens ============ */
@@ -795,19 +795,20 @@ const ic=(n,s=22)=>`<svg class="ic" width="${s}" height="${s}" viewBox="0 0 24 2
 const LOGO=`<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#2448D8"/><g stroke-linejoin="round" stroke-width="3"><path d="M14 17 33 12 35 30 16 36Z" fill="#fff" stroke="#fff"/><path d="M39 13 52 21 50 36 40 31Z" fill="#A6B6F2" stroke="#A6B6F2"/><path d="M19 41 37 35 50 41 45 52 22 52Z" fill="#F2B33D" stroke="#F2B33D"/></g></svg>`;
 
 /* ================= Data (illustrative, per concept) ================= */
+const CITY_POP=227466,CITY_HH=58710,CITY_POP_SRC="ASK, regjistrimi 2024 (vendbanimi Prishtinë)";
 const HOODS=[
- {id:"dardania",name:"Dardania",x:390,y:700,pop:18500,area:1.2,inv26:820000,inv10:6200000,active:4,done:32,rep:86,res:54,members:1240,green:4.1,schools:3,kinder:2,lines:6,days:12},
- {id:"ulpiana",name:"Ulpiana",x:250,y:630,pop:14200,area:1.0,inv26:540000,inv10:4100000,active:3,done:25,rep:64,res:47,members:860,green:5.3,schools:2,kinder:2,lines:5,days:10},
- {id:"qendra",name:"Qendra",x:480,y:400,pop:21000,area:1.6,inv26:1350000,inv10:11800000,active:6,done:48,rep:142,res:101,members:1530,green:3.2,schools:3,kinder:2,lines:11,days:9},
- {id:"pejton",name:"Pejton",x:510,y:545,pop:9800,area:0.7,inv26:410000,inv10:3600000,active:2,done:19,rep:51,res:40,members:610,green:2.6,schools:1,kinder:1,lines:8,days:8},
- {id:"arberia",name:"Arbëria",x:310,y:250,pop:16400,area:2.1,inv26:690000,inv10:4900000,active:3,done:22,rep:77,res:41,members:920,green:7.8,schools:2,kinder:1,lines:3,days:15},
- {id:"kalabria",name:"Kalabria",x:520,y:190,pop:12100,area:1.3,inv26:480000,inv10:3300000,active:2,done:17,rep:58,res:33,members:540,green:3.9,schools:2,kinder:1,lines:4,days:14},
- {id:"tophane",name:"Tophane",x:730,y:270,pop:8700,area:0.9,inv26:260000,inv10:2100000,active:1,done:12,rep:39,res:22,members:310,green:6.4,schools:1,kinder:0,lines:2,days:18},
- {id:"mati1",name:"Mati 1",x:205,y:430,pop:10300,area:1.1,inv26:350000,inv10:2700000,active:2,done:14,rep:47,res:30,members:420,green:4.6,schools:1,kinder:1,lines:3,days:13},
- {id:"velania",name:"Velania",x:775,y:455,pop:15600,area:1.8,inv26:930000,inv10:5200000,active:4,done:21,rep:69,res:38,members:780,green:5.9,schools:2,kinder:1,lines:3,days:16},
- {id:"lakrishte",name:"Lakrishte",x:640,y:620,pop:11900,area:1.0,inv26:470000,inv10:3500000,active:2,done:16,rep:55,res:37,members:590,green:3.4,schools:1,kinder:1,lines:5,days:11},
- {id:"kodra",name:"Kodra e Diellit",x:560,y:800,pop:19800,area:1.5,inv26:760000,inv10:5600000,active:3,done:27,rep:81,res:60,members:1100,green:4.8,schools:3,kinder:2,lines:4,days:10},
- {id:"bregu",name:"Bregu i Diellit",x:790,y:680,pop:17300,area:1.4,inv26:880000,inv10:6000000,active:4,done:29,rep:92,res:63,members:990,green:4.3,schools:2,kinder:2,lines:5,days:11},
+ {id:"dardania",name:"Dardania",x:390,y:700,inv26:820000,inv10:6200000,active:4,done:32},
+ {id:"ulpiana",name:"Ulpiana",x:250,y:630,inv26:540000,inv10:4100000,active:3,done:25},
+ {id:"qendra",name:"Qendra",x:480,y:400,inv26:1350000,inv10:11800000,active:6,done:48},
+ {id:"pejton",name:"Pejton",x:510,y:545,inv26:410000,inv10:3600000,active:2,done:19},
+ {id:"arberia",name:"Arbëria",x:310,y:250,inv26:690000,inv10:4900000,active:3,done:22},
+ {id:"kalabria",name:"Kalabria",x:520,y:190,inv26:480000,inv10:3300000,active:2,done:17},
+ {id:"tophane",name:"Tophane",x:730,y:270,inv26:260000,inv10:2100000,active:1,done:12},
+ {id:"mati1",name:"Mati 1",x:205,y:430,inv26:350000,inv10:2700000,active:2,done:14},
+ {id:"velania",name:"Velania",x:775,y:455,inv26:930000,inv10:5200000,active:4,done:21},
+ {id:"lakrishte",name:"Lakrishte",x:640,y:620,inv26:470000,inv10:3500000,active:2,done:16},
+ {id:"kodra",name:"Kodra e Diellit",x:560,y:800,inv26:760000,inv10:5600000,active:3,done:27},
+ {id:"bregu",name:"Bregu i Diellit",x:790,y:680,inv26:880000,inv10:6000000,active:4,done:29},
 ];
 const CATS={rruge:{l:"Rrugë & trotuare",i:"road",c:"blue"},arsim:{l:"Arsim",i:"book",c:"violet"},gjelber:{l:"Gjelbërim",i:"tree",c:"green"},uje:{l:"Ujë & kanalizim",i:"drop",c:"sky"},ndricim:{l:"Ndriçim",i:"bulb",c:"gold"},sport:{l:"Sport",i:"ball",c:"violet"},shendet:{l:"Shëndetësi",i:"cross",c:"rose"}};
 const ST=["Planifikuar","Në tender","Kontraktuar","Në realizim","Përfunduar"], ST_C=["grey","violet","sky","gold","green"];
@@ -862,15 +863,7 @@ HOODS.forEach(h=>{const ps=PROJECTS.filter(p=>p.h===h.id);h.inv10=ps.reduce((a,p
 const RCATS={rruge:{l:"Rrugë & gropa",i:"road",c:"blue"},ndricim:{l:"Ndriçim",i:"bulb",c:"gold"},mbeturina:{l:"Mbeturina",i:"trash",c:"green"},kanalizim:{l:"Ujë & kanalizim",i:"drop",c:"sky"},gjelber:{l:"Gjelbërim",i:"tree",c:"green"},tjeter:{l:"Tjetër",i:"alert",c:"coral"}};
 const RST=["Raportuar","Verifikuar","Përcjellë te institucioni","Në trajtim","Zgjidhur"];
 const RST_D=["Nga një banor i lagjes","Moderatorët e konfirmuan problemin","Dërguar te shërbimi komunal përgjegjës","Ekipi është në terren","Problemi u mbyll me foto"];
-const REPORTS=[
- {id:"r4",t:"Puseta pa kapak te vendkalimi",c:"kanalizim",h:null,st:2,n:21,ago:"1 ditë"},
- {id:"r1",t:"Gropë e thellë në rrugë",c:"rruge",h:null,st:3,n:14,ago:"2 ditë"},
- {id:"r2",t:"Llamba e rrugës nuk ndizet",c:"ndricim",h:null,st:1,n:6,ago:"5 orë"},
- {id:"r3",t:"Kontejneri i mbeturinave i dëmtuar",c:"mbeturina",h:null,st:4,n:9,ago:"1 javë"},
- {id:"r5",t:"Trotuari i bllokuar nga veturat",c:"rruge",h:"ulpiana",st:0,n:3,ago:"30 min"},
- {id:"r6",t:"Pemë e rrëzuar në park",c:"gjelber",h:"kodra",st:4,n:5,ago:"3 ditë"},
- {id:"r7",t:"Ujë që rrjedh nga hidranti",c:"kanalizim",h:"qendra",st:3,n:11,ago:"4 ditë"},
-];
+const REPORTS=[];
 const FREQ=[["rruge",34],["ndricim",21],["mbeturina",18],["kanalizim",15],["tjeter",12]];
 const PCAT={njoftim:{l:"Njoftim",c:"blue"},humbur:{l:"Sende të humbura",c:"gold"},kafshe:{l:"Kafshë të humbura",c:"coral"},vullnet:{l:"Vullnetarizëm",c:"green"},ndihme:{l:"Ndihmë",c:"violet"},ngjarje:{l:"Ngjarje",c:"sky"},infra:{l:"Infrastrukturë",c:"grey"}};
 const POSTS=[
@@ -889,21 +882,11 @@ const PROPS=[
  {id:"q3",t:"Çezma me ujë të pijshëm në parqe",d:"Dy çezma në parkun e lagjes dhe një te fusha sportive.",pro:205,con:18,days:5,by:"Këshilli i Lagjes"},
  {id:"q4",t:"Parkim vetëm për banorët gjatë natës",d:"Nga ora 20:00 deri në 07:00, me leje falas për banorët e lagjes.",pro:260,con:244,days:9,by:"Blerim H."},
 ];
-const NOTIFS=[
- {id:"n1",k:"uje",t:"Ndërprerje e ujit sot",d:"Nga ora 09:00 deri në 14:00 në pjesën veriore të lagjes, për shkak të riparimit të gypit.",when:"Sot, 07:30",g:"Sot",short:"09:00–14:00, pjesa veriore e lagjes"},
- {id:"n2",k:"rryme",t:"Ndërprerje e planifikuar e rrymës",d:"Nesër nga ora 10:00 deri në 12:00 te blloqet A dhe B.",when:"Sot, 06:10",g:"Sot",short:"Nesër 10:00–12:00, blloqet A dhe B"},
- {id:"n3",k:"punime",t:"Punime në trotuare",d:"Rehabilitimi i trotuareve vazhdon këtë javë. Kaloni me kujdes.",when:"Dje",g:"Këtë javë",ref:"p1"},
- {id:"n4",k:"ngjarje",t:"Aksion pastrimi të shtunën",d:"Ora 10:00 te parku i lagjes. Doreza dhe thasë sigurohen.",when:"2 ditë më parë",g:"Këtë javë"},
- {id:"n5",k:"projekt",t:"Projekti përfundoi",d:"Ndriçimi LED i rrugëve të brendshme përfundoi dhe u pranua teknikisht.",when:"5 ditë më parë",g:"Këtë javë",ref:"p2"},
-];
+const NOTIFS=[];
 const NK={uje:{i:"drop",c:"sky"},rryme:{i:"bolt",c:"gold"},punime:{i:"cone",c:"coral"},ngjarje:{i:"calendar",c:"green"},projekt:{i:"check",c:"blue"}};
 const LAYERS=[{id:"investime",l:"Investimet",i:"invest",c:"gold"},{id:"probleme",l:"Problemet",i:"alert",c:"coral"},{id:"arsim",l:"Arsimi",i:"book",c:"violet"},{id:"shendet",l:"Shëndetësia",i:"cross",c:"rose"},{id:"gjelber",l:"Gjelbërimi",i:"tree",c:"green"},{id:"transport",l:"Transporti",i:"bus",c:"sky"},{id:"sport",l:"Sporti",i:"ball",c:"blue"}];
 const METRICS={
- inv:{l:"Investime për banor",f:h=>h.inv10/h.pop,fmt:v=>"€"+Math.round(v),hint:"Investimet e 10 viteve të fundit, të ndara me numrin e banorëve. Projektet që u shërbejnë disa lagjeve ndahen sipas popullsisë."},
- green:{l:"Hapësira të gjelbra",f:h=>h.green,fmt:v=>v.toFixed(1)+" m²",hint:"Metra katrorë hapësirë e gjelbër publike për çdo banor."},
- edu:{l:"Shkolla dhe çerdhe",f:h=>(h.schools+h.kinder)/h.pop*10000,fmt:v=>v.toFixed(1),hint:"Numri i shkollave dhe çerdheve publike për 10,000 banorë."},
- transit:{l:"Transporti publik",f:h=>h.lines,fmt:v=>v+" linja",hint:"Linjat e autobusit urban që kalojnë nëpër lagje."},
- open:{l:"Probleme të hapura",f:h=>(h.rep-h.res)/h.pop*1000,fmt:v=>v.toFixed(1),asc:true,hint:"Probleme të pazgjidhura për 1,000 banorë. Më pak është më mirë, prandaj renditja fillon nga më e ulëta."},
+ inv:{l:"Investime sipas tenderëve",f:h=>h.inv10,fmt:v=>"€"+compact(v),hint:"Vlera e tenderëve të Komunës së Prishtinës 2018–2025 me lagje të identifikuar në titull (KRPP). Popullsia sipas lagjeve nuk publikohet nga ASK, ndaj nuk ka krahasim për banor."},
 };
 const AIQ=["Sa është investuar në lagjen time që nga viti 2018?","Cilat projekte janë planifikuar, por ende nuk janë realizuar?","Çfarë investimesh janë bërë në shkollat e lagjes sime?","Ku është parku më i afërt për fëmijë?"];
 
@@ -941,15 +924,6 @@ function geom(){
   CPATH=CELLS.map(p=>rpath(p,24));CENT=CELLS.map(centroid);
   PROJECTS.forEach(p=>{const pt=randIn(hidx(p.h),rng(hash(p.id)));p.mx=pt[0];p.my=pt[1]});
   const out=[];
-  HOODS.forEach((h,i)=>{const r=rng(hash(h.id+"poi"));const add=(layer,name,sub)=>{const pt=randIn(i,r);out.push({id:layer+"-"+out.length,layer,h:h.id,name,sub,x:pt[0],y:pt[1]})};
-    for(let k=0;k<h.schools;k++)add("arsim",k===0?"Shkolla fillore e lagjes":"Shkolla e mesme e ulët","Arsim publik parauniversitar");
-    for(let k=0;k<h.kinder;k++)add("arsim","Çerdhja publike","Fëmijë 0 deri 6 vjeç");
-    if(i%3!==2)add("shendet",h.pop>15000?"QMF "+h.name:"Ambulanca e lagjes","Kujdesi shëndetësor parësor");
-    add("gjelber","Parku i lagjes","Hapësirë e gjelbër publike");
-    if(h.green>5)add("gjelber","Hapësirë rekreative","Shtigje dhe ulëse");
-    const st=Math.min(3,Math.ceil(h.lines/3));for(let k=0;k<st;k++)add("transport","Stacioni i autobusit","Linjat "+(1+(hash(h.id+k)%6))+" dhe "+(7+(hash(k+h.id)%5)));
-    add("sport",h.schools>2?"Salla sportive":"Fusha sportive","Hapësirë publike për sport");
-  });
   STATIC_POIS=out;
 }
 const RPOS={};
@@ -1020,7 +994,7 @@ function renderHome(anim=false){
   <div class="vwrap">
    <section class="hero">
     <button class="hero-map" data-act="tab:map" aria-label="Hap hartën e lagjeve">${mosaic({hl:h.id,dot:true})}</button>
-    <div><p class="greet">${greeting()}${S.name?", "+esc(S.name.split(" ")[0]):""}</p><h1 class="hero-name">${h.name}</h1><button class="hood-switch" data-act="hoodpick">${fmtN(h.pop)} banorë, ${h.area} km²${ic("down",16)}</button></div>
+    <div><p class="greet">${greeting()}${S.name?", "+esc(S.name.split(" ")[0]):""}</p><h1 class="hero-name">${h.name}</h1><button class="hood-switch" data-act="hoodpick">Prishtinë: ${fmtN(CITY_POP)} banorë (ASK 2024)${ic("down",16)}</button></div>
    </section>
    ${al?`<button class="alert ${anim?"in":""}" data-act="notifs"><span class="alert-ic">${ic(NK[al.k].i,20)}</span><span><b>${al.t}</b><small>${al.short}</small></span>${ic("chev",18)}</button>`:""}
    <div class="quick">
@@ -1034,8 +1008,8 @@ function renderHome(anim=false){
       <div class="spark" aria-hidden="true">${ser.map((x,i)=>`<i style="--h:${(x/max).toFixed(3)};--i:${i}" class="${i===9?"now":""}"></i>`).join("")}</div>
       <div class="spark-x"><span>2017</span><span>€${compact(h.inv10)} në 10 vite</span><span>2026</span></div>
      </button>
-     <div class="card stats3"><div><b data-count="${h.active}">${h.active}</b><span>Projekte aktive</span></div><div><b>—</b><span>Të përfunduara (s'ka të dhëna)</span></div><div><b data-count="${h.members}">${fmtN(h.members)}</b><span>Anëtarë</span></div></div>
-     <button class="card prob-card" data-act="reports">${ring(h.res/h.rep)}<div><b><span data-count="${h.res}">${h.res}</span> nga ${h.rep}</b> probleme të zgjidhura<small>Koha mesatare e zgjidhjes: ${h.days} ditë</small></div>${ic("chev",18)}</button>
+     <div class="card stats3"><div><b data-count="${h.active}">${h.active}</b><span>Projekte aktive</span></div><div><b>—</b><span>Të përfunduara (s'ka të dhëna)</span></div><div><b>${CITY.length}</b><span>Tenderë në nivel qyteti</span></div></div>
+     <button class="card prob-card" data-act="reports"><div><b>${S.myReports.length}</b> raportime të tuat<small>Raportimet e qytetarëve ende nuk lidhen me institucionet</small></div>${ic("chev",18)}</button>
     </div>
     <div class="col">
      <div class="sec"><h2>Projektet në lagje</h2><button data-act="tab:invest">Të gjitha</button></div>
@@ -1066,7 +1040,7 @@ function renderInvest(anim=true){
    <button class="hood-chip" data-act="hoodpick:invest">${ic("pin",17)}${h.name}${ic("down",15)}</button>
    <div class="inv-grid">
     <div class="card chart-card">
-     <div class="cc-top"><div><small>Investime sipas tenderëve (KRPP), 2018–2025</small><div class="big">€${compact(h.inv10)}</div></div><div class="pcap"><small>Për banor</small><b>€${fmtN(h.inv10/h.pop)}</b></div></div>
+     <div class="cc-top"><div><small>Investime sipas tenderëve (KRPP), 2018–2025</small><div class="big">€${compact(h.inv10)}</div></div></div>
      <div class="bars ${I.year!=="all"?"sel":""}">${ser.map((x,i)=>`<button class="bar ${I.year==2017+i?"on":""}" data-act="ybar:${2017+i}" style="--h:${(x/max).toFixed(3)};--i:${i}" aria-label="${2017+i}: ${eur(x)}"><span class="tip">€${compact(x)}</span><i></i></button>`).join("")}</div>
      <div class="bars-x">${ser.map((_,i)=>`<span>${String(2017+i).slice(2)}</span>`).join("")}</div>
     </div>
@@ -1109,7 +1083,7 @@ function renderTabbar(){$("#tabbar").innerHTML=`<span class="tab-pill" id="tabPi
   <button class="tab" data-act="tab:invest" data-tab="invest">${ic("invest")}<span>Investimet</span></button>
   <button class="tab" data-act="tab:community" data-tab="community">${ic("users")}<span>Komuniteti</span></button>`}
 function movePill(){const b=$(".tabbar .tab.on"),p=$("#tabPill");if(b&&p)p.style.transform=`translateX(${b.offsetLeft+b.offsetWidth/2-29}px)`}
-function renderRail(){const unread=NOTIFS.filter(n=>!S.read[n.id]).length;$("#rail").innerHTML=`<div class="brand">${LOGO}<span>Lagjja <sup class="ver">v1.004</sup></span></div>
+function renderRail(){const unread=NOTIFS.filter(n=>!S.read[n.id]).length;$("#rail").innerHTML=`<div class="brand">${LOGO}<span>Lagjja <sup class="ver">v1.005</sup></span></div>
   ${[["home","home","Ballina"],["map","map","Harta"],["invest","invest","Investimet"],["community","users","Komuniteti"]].map(([t,i,l])=>`<button class="rlink ${TAB===t?"on":""}" data-act="tab:${t}" data-tab="${t}">${ic(i,20)}${l}</button>`).join("")}
   <div class="rsep"></div>
   <button class="rlink" data-act="reports">${ic("clock",20)}Raportimet</button>
@@ -1194,7 +1168,7 @@ function mapRefresh(first=false){
 function mapTap(t){const poi=t.closest&&t.closest(".poi");if(poi){openPoi(poi.dataset.poi);return}const cell=t.closest&&t.closest(".mcell");selectHood(cell?cell.dataset.hood:null)}
 function selectHood(id){SEL=id;$$("#mCells .mcell").forEach(c=>c.classList.toggle("sel",c.dataset.hood===id&&id!==S.hood));$$("#mLabels .mlab").forEach((g,i)=>g.classList.toggle("sel",HOODS[i]&&HOODS[i].id===id&&id!==S.hood));const card=$("#mapCard");
   if(!id){card.classList.remove("on");return}const h=hood(id);haptic(6);
-  card.innerHTML=`<div class="mc-head"><div><small>${id===S.hood?"Lagjja jote":"Lagje"}</small><h3>${h.name}</h3></div><button class="ibtn ghost" data-act="mcclose" aria-label="Mbyll">${ic("x",18)}</button></div><div class="mc-stats"><div><b>${fmtN(h.pop)}</b><span>Banorë</span></div><div><b>€${compact(h.inv26)}</b><span>Investime 2026</span></div><div><b>${h.rep-h.res}</b><span>Probleme të hapura</span></div></div><div class="mc-act">${id!==S.hood?`<button class="btn ghost sm" data-act="sethood:${id}">Bëje lagjen time</button>`:""}<button class="btn primary sm" data-act="investhood:${id}">Shiko investimet</button></div>`;
+  card.innerHTML=`<div class="mc-head"><div><small>${id===S.hood?"Lagjja jote":"Lagje"}</small><h3>${h.name}</h3></div><button class="ibtn ghost" data-act="mcclose" aria-label="Mbyll">${ic("x",18)}</button></div><div class="mc-stats"><div><b>${h.active}</b><span>Projekte 2025</span></div><div><b>€${compact(h.inv26)}</b><span>Tenderuar 2025</span></div><div><b>${PROJECTS.filter(p=>p.h===h.id).length}</b><span>Projekte 2018–2025</span></div></div><div class="mc-act">${id!==S.hood?`<button class="btn ghost sm" data-act="sethood:${id}">Bëje lagjen time</button>`:""}<button class="btn primary sm" data-act="investhood:${id}">Shiko investimet</button></div>`;
   card.classList.add("on")}
 function openPoi(pid){
   if(pid.startsWith("i-")){const p=proj(pid.slice(2)),c=CATS[p.c];openSheet(`<div class="rd-head"><span class="cat-ic lg" style="${tone(c.c)}">${ic(c.i,24)}</span><div><h2 class="sh-title sm">${p.t}</h2><p class="sh-sub" style="margin:0">${hoodName(p.h)}, ${p.y}</p></div></div><div style="margin:14px 0">${stPill(p.st)}</div><div class="fn-row"><span>Kontrata</span><b>${p.con?eur(p.con):"ende jo"}</b></div><div class="fn-row"><span>Realizimi fizik</span><b>${p.prog}%</b><div class="fn-bar"><i style="--w:${p.prog/100};--c:var(--green)"></i></div></div><button class="btn primary block" data-act="poiproj:${p.id}">Hap projektin</button>`);return}
@@ -1244,7 +1218,7 @@ function confirmInner(r,variant){const conf=!!S.confirms[r.id],n=r.n+(conf?1:0);
 let RT="lagje";
 function rlistHTML(hl){const list=RT==="mine"?S.myReports:allReports().filter(r=>(r.h||S.hood)===S.hood);return list.length?list.map(r=>rcardHTML(r,hl)).join(""):`<div class="card empty">${ic("alert",28)}<p>Ende nuk ke raportuar asnjë problem.</p><button class="btn primary sm" data-act="report">Raporto një problem</button></div>`}
 function openReports(tab="lagje",hl){RT=tab;const h=hood();openScreen({title:"Raportimet",body:`
-  <div class="card stats3 rstats"><div><b>${h.rep+S.myReports.length}</b><span>Raportuar</span></div><div><b>${h.res}</b><span>Zgjidhur</span></div><div><b>${h.days} ditë</b><span>Koha mesatare</span></div></div>
+  <div class="card stats3 rstats"><div><b>${S.myReports.length}</b><span>Raportuar nga ty</span></div></div>
   <div class="sec"><h2>Më të shpeshtat</h2></div>
   <div class="card freq" style="margin:0 16px">${FREQ.map(([k,p])=>`<div class="fq"><span>${RCATS[k].l}</span><span class="fbar"><i style="width:${p*2.4}%;--c:var(--${RCATS[k].c})"></i></span><b>${p}%</b></div>`).join("")}</div>
   <div class="sec"><h2>Lista</h2></div>
@@ -1285,7 +1259,7 @@ function openProfile(){const h=hood();openScreen({title:"Profili",body:`
   const ni=$("#nameIn");ni.addEventListener("change",()=>{S.name=ni.value.trim().slice(0,40);save();renderHome(false);renderRail();toast("Emri u ruajt")});ni.addEventListener("keydown",e=>{if(e.key==="Enter")ni.blur()})}
 
 function openHoodPicker(ctx=""){const cur=ctx==="invest"?(I.hood||S.hood):S.hood;
-  const items=q=>HOODS.map((h,i)=>[h,i]).filter(([h])=>!q||norm(h.name).includes(norm(q))).map(([h,i])=>`<button class="hitem ${h.id===cur?"on":""}" data-act="pickhood:${h.id}|${ctx}">${shapeSVG(i)}<span><b>${h.name}</b><small>${fmtN(h.pop)} banorë, €${compact(h.inv26)} investime në 2026</small></span>${h.id===cur?ic("check",20):""}</button>`).join("")||`<p class="muted" style="padding:16px 4px">Asnjë lagje me këtë emër.</p>`;
+  const items=q=>HOODS.map((h,i)=>[h,i]).filter(([h])=>!q||norm(h.name).includes(norm(q))).map(([h,i])=>`<button class="hitem ${h.id===cur?"on":""}" data-act="pickhood:${h.id}|${ctx}">${shapeSVG(i)}<span><b>${h.name}</b><small>€${compact(h.inv26)} tenderuar në 2025</small></span>${h.id===cur?ic("check",20):""}</button>`).join("")||`<p class="muted" style="padding:16px 4px">Asnjë lagje me këtë emër.</p>`;
   openSheet(`<h2 class="sh-title">${ctx==="invest"?"Investimet e cilës lagje?":"Zgjidh lagjen tënde"}</h2><input class="input" id="hoodQ" type="search" placeholder="Kërko lagjen" autocomplete="off" aria-label="Kërko lagjen"><div class="hlist" id="hlist">${items("")}</div>`);
   $("#hoodQ").addEventListener("input",e=>$("#hlist").innerHTML=items(e.target.value))}
 
@@ -1318,17 +1292,17 @@ function aiAnswer(q){const h=hood(),n=norm(q),mine=PROJECTS.filter(p=>p.h===h.id
   if(/kontraktor|kompani|fitu/.test(n)){const w={};(/qytet/.test(n)?PROJECTS:mine).forEach(p=>{if(p.con&&p.ctr)w[p.ctr]=(w[p.ctr]||0)+p.con});const t=Object.entries(w).sort((a,b)=>b[1]-a[1]).slice(0,3);
     return{text:t.length?`Kontratat më të mëdha në ${/qytet/.test(n)?"projektet me lagje të identifikuar":h.name} (vlera e dhënies, KRPP):\n`+t.map(([k,v])=>`• ${k}: ${eur(v)}`).join("\n"):`Për ${h.name} nuk ka kontrata të dhëna me lagje të identifikuar në titull.`,src:[["KRPP / e-Prokurimi","Njoftimet për dhënien e kontratave"]]}}
   const oth=HOODS.find(x=>x.id!==h.id&&n.includes(norm(x.name)));
-  if(/krahas|kundrejt|ndaj/.test(n)&&oth){const f=x=>`${x.name}: ${eur(x.inv10)} në 2018–2025, ${eur(x.inv10/x.pop)} për banor`;return{text:`${f(h)}\n${f(oth)}\nPopullsia është ilustruese; vlerat e investimeve vijnë nga tenderët me lagje të identifikuar në titull.`,src:[["KRPP / e-Prokurimi","Tenderët e Komunës së Prishtinës"]]}}
+  if(/krahas|kundrejt|ndaj/.test(n)&&oth){const f=x=>`${x.name}: ${eur(x.inv10)} në 2018–2025`;return{text:`${f(h)}\n${f(oth)}\nVlerat e investimeve vijnë nga tenderët me lagje të identifikuar në titull.`,src:[["KRPP / e-Prokurimi","Tenderët e Komunës së Prishtinës"]]}}
   if(/qytet|gjithsej|total/.test(n)&&/invest|para|shpenz|tender/.test(n)){const t=CITY.reduce((a,c)=>a+c.v,0);return{text:`${CITY.length} tenderë infrastrukturorë pa lagje të identifikuar kanë vlerë tenderi rreth ${eur(t)} (2018–2025). Kjo është vlera e tenderëve, jo shuma e shpenzuar.`,src:[["KRPP / e-Prokurimi","Tenderët e Komunës së Prishtinës"]]}}
   if(/shkoll|cerdh|arsim/.test(n)){const ps=mine.filter(p=>p.c==="arsim"),other=PROJECTS.filter(p=>p.c==="arsim"&&p.h!==h.id);
     return{text:ps.length?`Në ${h.name} është listuar ${ps.length===1?"1 projekt":ps.length+" projekte"} në arsim:\n`+ps.map(p=>`• ${p.t} (${p.y}): kontrata ${p.con?eur(p.con):"ende jo"}.`).join("\n"):`Për ${h.name} nuk ka projekte arsimore të listuara. Në Prishtinë: `+other.map(p=>`${p.t} në ${hoodName(p.h)}`).join(", ")+".",src:[["KRPP / e-Prokurimi","Tenderët dhe kontratat për objektet arsimore"]]}}
   if(/planifik|realizuar|ende|pa realiz/.test(n)){const ps=mine.filter(p=>p.prog<100);return{text:ps.length?`Këto projekte në ${h.name} nuk janë realizuar ende plotësisht:\n`+ps.map(p=>`• ${p.t}: ${ST[p.st].toLowerCase()}.`).join("\n"):`Të gjitha projektet e listuara në ${h.name} janë përfunduar.`,src:[["KRPP / e-Prokurimi","Statusi i tenderëve dhe kontratave; realizimi fizik nuk publikohet"]]}}
   if(/invest|para|shpenz|buxhet/.test(n)){const m=n.match(/20(1[7-9]|2[0-6])/),y=m?+m[0]:2018,ser=series(h),sum=ser.slice(y-2017).reduce((a,b)=>a+b,0),mi=ser.indexOf(Math.max(...ser));
-    return{text:`Nga viti ${y} deri në 2025, në ${h.name} janë tenderuar projekte me lagje të identifikuar prej rreth ${eur(sum)}, afërsisht ${eur(sum/h.pop)} për banor (popullsia është ilustruese). Investimet pa lagje të identifikuar shfaqen te "Investime në nivel qyteti".\nViti me investimet më të mëdha ishte ${2017+mi}, me ${eur(ser[mi])}.`,src:[["KRPP / e-Prokurimi","Tenderët sipas viteve, vlera e tenderit"]]}}
+    return{text:`Nga viti ${y} deri në 2025, në ${h.name} janë tenderuar projekte me lagje të identifikuar prej rreth ${eur(sum)}. Investimet pa lagje të identifikuar shfaqen te "Investime në nivel qyteti".\nViti me investimet më të mëdha ishte ${2017+mi}, me ${eur(ser[mi])}.`,src:[["KRPP / e-Prokurimi","Tenderët sipas viteve, vlera e tenderit"]]}}
   if(/park|loj|femij|gjelb/.test(n)){const i=hidx(h.id),c=CENT[i];let best=null,bd=1e9;STATIC_POIS.filter(p=>p.layer==="gjelber").forEach(p=>{const d=Math.hypot(p.x-c[0],p.y-c[1]);if(d<bd){bd=d;best=p}});
     return{text:`Më afër qendrës së lagjes është "${best.name}" në ${hoodName(best.h)}, rreth ${Math.max(100,Math.round(bd*8/50)*50)} m në këmbë.`,src:[["OpenStreetMap","Parqet dhe hapësirat rekreative (shembull)"]],act:`<button class="btn sm primary" data-act="parkmap:${best.id}">${ic("map",16)}Shiko në hartë</button>`}}
-  if(/problem|raport|grop/.test(n))return{text:`(Të dhëna ilustruese.) Në ${h.name} janë raportuar ${h.rep} probleme dhe ${h.res} janë zgjidhur (${Math.round(h.res/h.rep*100)}%). Koha mesatare e zgjidhjes është ${h.days} ditë.`,src:[["Raportimet e qytetarëve","Të dhënat e aplikacionit Lagjja"]]};
-  if(/uj|rrym|nderpre/.test(n))return{text:"(Njoftime ilustruese, jo reale.)\n"+NOTIFS.filter(x=>x.k==="uje"||x.k==="rryme").map(x=>`• ${x.t}: ${x.d}`).join("\n"),src:[["Njoftimet e ndërmarrjeve publike","Ujësjellësi dhe operatori i rrymës"]]};
+  if(/problem|raport|grop/.test(n))return{text:"Raportimet e qytetarëve ende nuk lidhen me institucionet, ndaj nuk kam të dhëna reale për probleme të zgjidhura.",src:[]};
+  if(/uj|rrym|nderpre/.test(n))return{text:NOTIFS.length?NOTIFS.map(x=>`• ${x.t}: ${x.d}`).join("\n"):"Nuk ka njoftime reale për ndërprerje: KEDS aktualisht nuk ka punime të planifikuara dhe KRU nuk publikon të dhëna të lexueshme automatikisht. Shiko burimet zyrtare.",src:[["Njoftimet e ndërmarrjeve publike","Ujësjellësi dhe operatori i rrymës"]]};
   return{text:"Për këtë pyetje nuk kam ende të dhëna. Provo të pyesësh për investimet, kontraktorët, krahasimin me një lagje tjetër, projektet e pa realizuara, shkollat, parqet ose problemet në lagjen tënde.",src:[]}}
 function askAI(q){if(aiBusy)return;const chat=$("#chat");if(!chat)return;aiBusy=true;const sb=chat.closest(".sbody");const sg=$("#sugg");if(sg)sg.remove();
   chat.insertAdjacentHTML("beforeend",`<div class="msg me">${esc(q)}</div><div class="msg ai" id="aiTyping"><span class="typing"><i></i><i></i><i></i></span></div>`);sb.scrollTo({top:sb.scrollHeight,behavior:"smooth"});
@@ -1425,7 +1399,7 @@ function setupPWA(){try{const icon=size=>{const c=document.createElement("canvas
   if(location.protocol.startsWith("http")){const m={name:"Lagjja",short_name:"Lagjja",description:"Lagjja jote, transparente.",start_url:location.href.split("#")[0],scope:location.href.split("#")[0].replace(/[^/]*$/,""),display:"standalone",orientation:"portrait",background_color:"#2448D8",theme_color:"#2448D8",lang:"sq",icons:[{src:i192,sizes:"192x192",type:"image/png"},{src:i512,sizes:"512x512",type:"image/png",purpose:"any maskable"}]};const l=document.createElement("link");l.rel="manifest";l.href=URL.createObjectURL(new Blob([JSON.stringify(m)],{type:"application/manifest+json"}));document.head.appendChild(l)}}catch(e){}}
 
 /* ================= Splash & onboarding ================= */
-function splash(){return new Promise(res=>{const sp=$("#splash");sp.innerHTML=`${mosaic({hl:S.onboarded?S.hood:"qendra",cls:"splash-mo",delays:true})}<div class="wordmark">Lagjja<small>Prishtina · v1.004</small></div>`;setTimeout(()=>{sp.classList.add("out");applyTheme();res();setTimeout(()=>sp.remove(),650)},RM?300:2050)})}
+function splash(){return new Promise(res=>{const sp=$("#splash");sp.innerHTML=`${mosaic({hl:S.onboarded?S.hood:"qendra",cls:"splash-mo",delays:true})}<div class="wordmark">Lagjja<small>Prishtina · v1.005</small></div>`;setTimeout(()=>{sp.classList.add("out");applyTheme();res();setTimeout(()=>sp.remove(),650)},RM?300:2050)})}
 const SLIDES=[
  {t:"Shiko ku shkojnë paratë publike",d:"Çdo investim në lagjen tënde, nga plani te realizimi, me dokumentet origjinale.",art:`<svg viewBox="0 0 280 230" aria-hidden="true"><g class="ob-doc"><rect x="22" y="18" width="120" height="74" rx="14" fill="var(--surface)" stroke="var(--line)"/><rect x="38" y="36" width="64" height="8" rx="4" fill="var(--ink-3)" opacity=".5"/><rect x="38" y="52" width="88" height="6" rx="3" fill="var(--ink-3)" opacity=".25"/><rect x="38" y="64" width="72" height="6" rx="3" fill="var(--ink-3)" opacity=".25"/><circle cx="128" cy="24" r="12" fill="var(--green)"/><path d="M122 24l4 4 7-8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>${[60,96,78,128,158].map((h,i)=>`<rect class="ob-bar" style="--i:${i}" x="${34+i*46}" y="${206-h}" width="34" height="${h}" rx="9" fill="var(--blue)" opacity="${.3+i*.17}"/>`).join("")}<rect x="18" y="206" width="244" height="4" rx="2" fill="var(--dash)"/><g class="ob-coin"><circle cx="236" cy="40" r="28" fill="var(--gold)"/><text x="236" y="41" text-anchor="middle" dominant-baseline="middle" font-size="28" font-weight="800" fill="#fff" font-family="var(--display)">€</text></g></svg>`},
  {t:"Raporto problemin, ndiq zgjidhjen",d:"Fotografo, shëno vendin dhe shiko çdo hap derisa problemi të mbyllet.",art:`<svg viewBox="0 0 280 230" aria-hidden="true"><g stroke="var(--bg)" stroke-width="7" stroke-linejoin="round"><path d="M30 34 128 20 138 104 44 120Z" fill="var(--t1)"/><path d="M146 20 250 40 240 114 152 104Z" fill="var(--t2)"/><path d="M44 128 138 112 148 170 58 180Z" fill="var(--t3)"/><path d="M154 112 238 122 230 176 160 174Z" fill="var(--coral-soft)"/></g><g class="ob-pin"><path transform="translate(196 150)" d="M0 0C-4 -8 -18 -15 -18 -30a18 18 0 1 1 36 0C18 -15 4 -8 0 0z" fill="var(--coral)" stroke="#fff" stroke-width="3"/><circle cx="196" cy="120" r="7" fill="#fff"/></g><line x1="40" y1="208" x2="240" y2="208" stroke="var(--dash)" stroke-width="4" stroke-linecap="round"/><line class="ob-line" x1="40" y1="208" x2="240" y2="208" stroke-linecap="round"/>${[0,1,2,3,4].map(i=>`<circle class="ob-dot" style="--i:${i}" cx="${40+i*50}" cy="208" r="9"/>`).join("")}</svg>`},
