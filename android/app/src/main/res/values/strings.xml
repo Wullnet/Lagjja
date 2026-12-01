@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Lagjja</string>
+    <string name="title_activity_main">Lagjja</string>
+    <string name="package_name">com.lagjja.app</string>
+    <string name="custom_url_scheme">com.lagjja.app</string>
+</resources>

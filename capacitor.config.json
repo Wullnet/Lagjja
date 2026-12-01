@@ -1,0 +1,13 @@
+{
+  "appId": "com.lagjja.app",
+  "appName": "Lagjja",
+  "webDir": "www",
+  "backgroundColor": "#2448D8",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#2448D8"
+  },
+  "android": {
+    "backgroundColor": "#2448D8"
+  }
+}

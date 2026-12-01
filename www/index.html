@@ -1,0 +1,1419 @@
+<!DOCTYPE html>
+<html lang="sq" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" id="themeColor" content="#2448D8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Lagjja">
+<meta name="format-detection" content="telephone=no">
+<meta name="description" content="Lagjja: investimet publike, harta, raportimet dhe komuniteti i lagjes tënde në Prishtinë.">
+<title>Lagjja · Prishtina</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%232448D8'/%3E%3Cg stroke-linejoin='round' stroke-width='3'%3E%3Cpath d='M14 17 33 12 35 30 16 36Z' fill='%23fff' stroke='%23fff'/%3E%3Cpath d='M39 13 52 21 50 36 40 31Z' fill='%23A6B6F2' stroke='%23A6B6F2'/%3E%3Cpath d='M19 41 37 35 50 41 45 52 22 52Z' fill='%23F2B33D' stroke='%23F2B33D'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+/* ============ Tokens ============ */
+:root{
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Noto Sans",system-ui,sans-serif;
+  --display:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,system-ui,sans-serif;
+  --sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);
+  --tabh:62px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --spring:cubic-bezier(.34,1.56,.64,1);
+  --brand:#2448D8;
+}
+html[data-theme=light]{
+  color-scheme:light;
+  --bg:#EDF0F4;--bar:rgba(237,240,244,.86);--surface:#fff;--surface-2:#F2F4F8;--rail:#F5F7FA;--seg-pill:#fff;
+  --ink:#14213D;--ink-2:#4A5672;--ink-3:#7E89A0;--line:rgba(20,33,61,.1);--dash:rgba(20,33,61,.22);
+  --blue:#2448D8;--blue-soft:#E2E8FF;--blue-ink:#1D3BB3;
+  --gold:#F2B33D;--gold-soft:#FFF0CF;--gold-ink:#875800;
+  --green:#1E9E6A;--green-soft:#DCF3E8;--green-ink:#127349;
+  --coral:#EF5B36;--coral-soft:#FFE3DA;--coral-ink:#B83A1A;
+  --sky:#2BA3E8;--sky-soft:#DCF0FC;--sky-ink:#0D6FA6;
+  --violet:#7357F6;--violet-soft:#ECE8FF;--violet-ink:#5638D6;
+  --rose:#E0457B;--rose-soft:#FDE2EC;--rose-ink:#B32A5C;
+  --grey:#8590A6;--grey-soft:#E8ECF2;--grey-ink:#4A5672;
+  --map-bg:#E3E7ED;--road:rgba(255,255,255,.95);
+  --t1:#D6DEEC;--t2:#D1E1E6;--t3:#DCD8EC;--t4:#D6E5DA;--t5:#E7DFD1;--t6:#D3D9E6;
+  --shadow:0 12px 32px -14px rgba(20,33,61,.35);
+}
+html[data-theme=dark]{
+  color-scheme:dark;
+  --bg:#0D1321;--bar:rgba(13,19,33,.86);--surface:#161E30;--surface-2:#1E283C;--rail:#111827;--seg-pill:#2B3650;
+  --ink:#E8ECF5;--ink-2:#AEB7CB;--ink-3:#76829A;--line:rgba(232,236,245,.09);--dash:rgba(232,236,245,.25);
+  --blue:#5C7CFF;--blue-soft:rgba(92,124,255,.17);--blue-ink:#A3B4FF;
+  --gold:#F5BE52;--gold-soft:rgba(245,190,82,.15);--gold-ink:#F7C96E;
+  --green:#33C08A;--green-soft:rgba(51,192,138,.15);--green-ink:#62D8A8;
+  --coral:#FF7452;--coral-soft:rgba(255,116,82,.16);--coral-ink:#FF9A80;
+  --sky:#4CB8F5;--sky-soft:rgba(76,184,245,.15);--sky-ink:#80CDF9;
+  --violet:#9682FF;--violet-soft:rgba(150,130,255,.17);--violet-ink:#B8ABFF;
+  --rose:#FF6E9C;--rose-soft:rgba(255,110,156,.15);--rose-ink:#FF9DBC;
+  --grey:#7E8AA2;--grey-soft:rgba(126,138,162,.17);--grey-ink:#B3BCCD;
+  --map-bg:#0E1525;--road:rgba(255,255,255,.07);
+  --t1:#1B2641;--t2:#182A33;--t3:#221F3B;--t4:#1A2B26;--t5:#2A2620;--t6:#1E2435;
+  --shadow:0 16px 40px -14px rgba(0,0,0,.7);
+}
+.t1{--tile:var(--t1)}.t2{--tile:var(--t2)}.t3{--tile:var(--t3)}.t4{--tile:var(--t4)}.t5{--tile:var(--t5)}.t6{--tile:var(--t6)}
+
+/* ============ Base ============ */
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+body{position:fixed;inset:0;overflow:hidden;overscroll-behavior:none;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea{-webkit-user-select:text;user-select:text}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:inherit}
+h1,h2,h3,p{margin:0}
+:focus{outline:none}
+:focus-visible{outline:2.5px solid var(--blue);outline-offset:2px;border-radius:10px}
+.ic{flex:none;display:block}
+.muted{color:var(--ink-3)}
+.num{font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ============ Shell ============ */
+.app{position:fixed;inset:0;display:flex}
+.rail{display:none}
+.main{position:relative;flex:1;min-width:0;height:100%;transition:transform .42s var(--ease)}
+.view{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;padding-bottom:calc(var(--tabh) + var(--sab) + 28px);display:none}
+.view.on{display:block;animation:viewIn .28s var(--ease)}
+@keyframes viewIn{from{opacity:0}}
+.vwrap{width:100%}
+.vbar{position:sticky;top:0;z-index:8;display:flex;align-items:center;gap:8px;padding:calc(var(--sat) + 6px) 14px 6px;min-height:calc(var(--sat) + 56px);transition:background .2s,box-shadow .2s}
+.vbar-l,.vbar-r{min-width:40px;display:flex;gap:8px}
+.vbar-r{justify-content:flex-end}
+.vbar-title{flex:1;text-align:center;font-weight:650;font-size:17px;opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.view.scrolled .vbar{background:var(--bar);-webkit-backdrop-filter:saturate(1.6) blur(18px);backdrop-filter:saturate(1.6) blur(18px);box-shadow:0 1px 0 var(--line)}
+.view.scrolled .vbar-title{opacity:1;transform:none}
+.ltitle{font-family:var(--display);font-size:34px;font-weight:800;letter-spacing:-.022em;line-height:1.08;margin:0 20px 14px}
+.ltitle.s{font-size:28px;margin-top:6px}
+.sec{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:26px 20px 10px}
+.sec h2{font-size:20px;font-weight:700;letter-spacing:-.012em}
+.sec button{color:var(--blue);font-weight:600;font-size:15px}
+.hint{margin:4px 20px 12px;color:var(--ink-2);font-size:14.5px;max-width:62ch}
+.foot{margin:28px 20px 8px;color:var(--ink-3);font-size:13px;max-width:60ch}
+.note{margin:10px 20px 0;color:var(--ink-3);font-size:13px}
+.pad{padding:0 16px}
+
+/* ============ Controls ============ */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px}
+button.card{display:block;width:100%;text-align:left;transition:transform .18s var(--ease)}
+button.card:active{transform:scale(.985)}
+.ibtn{position:relative;width:40px;height:40px;border-radius:14px;display:grid;place-items:center;background:var(--surface);border:1px solid var(--line);transition:transform .15s var(--ease)}
+.ibtn:active{transform:scale(.9)}
+.ibtn.ghost{background:transparent;border-color:transparent}
+.badge{position:absolute;top:-4px;right:-4px;min-width:19px;height:19px;padding:0 5px;border-radius:10px;background:var(--coral);color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center;border:2px solid var(--bg);animation:pop .5s var(--spring) both}
+@keyframes pop{from{transform:scale(0)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 20px;border-radius:15px;font-weight:650;font-size:16px;transition:transform .15s var(--ease),background .2s,color .2s,opacity .2s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn.primary{background:var(--blue);color:#fff}
+.btn.ghost{background:var(--surface-2);color:var(--ink)}
+.btn.danger{background:var(--coral);color:#fff}
+.btn.sm{height:38px;padding:0 14px;font-size:14px;border-radius:12px}
+.btn.block{width:100%}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.btn .spin{width:16px;height:16px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 20px 6px;scrollbar-width:none}
+.chips::-webkit-scrollbar,.hscroll::-webkit-scrollbar,.quick::-webkit-scrollbar,.ob-slides::-webkit-scrollbar{display:none}
+.chip{flex:none;height:36px;padding:0 14px;border-radius:18px;background:var(--surface);border:1px solid var(--line);font-size:14px;font-weight:600;color:var(--ink-2);display:inline-flex;align-items:center;gap:6px;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .15s var(--ease)}
+.chip:active{transform:scale(.94)}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.layer .ic{color:var(--c);transition:color .2s}
+.chip.layer.on{background:var(--c);border-color:var(--c);color:#fff}
+.chip.layer.on .ic{color:#fff}
+.seg{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--surface-2);border:1px solid var(--line);border-radius:13px;padding:3px;margin:0 20px}
+.seg button{position:relative;z-index:1;height:34px;font-size:14px;font-weight:600;color:var(--ink-2);text-align:center;transition:color .2s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 6px}
+.seg button.on{color:var(--ink)}
+.seg-pill{position:absolute;top:3px;bottom:3px;left:3px;width:calc((100% - 6px)/var(--n));border-radius:10px;background:var(--seg-pill);box-shadow:0 1px 3px rgba(0,0,0,.14);transform:translateX(calc(var(--i)*100%));transition:transform .34s var(--spring)}
+.tag,.pill{display:inline-flex;align-items:center;gap:6px;height:25px;padding:0 10px;border-radius:13px;font-size:12.5px;font-weight:650;background:var(--cs);color:var(--ci);white-space:nowrap;flex:none}
+.pill::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--c)}
+.cat-ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--cs);color:var(--ci);flex:none}
+.cat-ic.lg{width:52px;height:52px;border-radius:17px}
+.avatar{width:40px;height:40px;border-radius:14px;flex:none;display:grid;place-items:center;font-weight:700;font-size:14px;background:hsl(var(--h,220) 62% 89%);color:hsl(var(--h,220) 45% 28%);letter-spacing:.01em}
+html[data-theme=dark] .avatar{background:hsl(var(--h,220) 30% 26%);color:hsl(var(--h,220) 70% 84%)}
+.avatar.official{background:var(--blue)!important;color:#fff!important}
+.avatar.sm{width:38px;height:38px;border-radius:13px;font-size:13px}
+.avatar.xl{width:92px;height:92px;border-radius:32px;font-size:32px}
+.switch{width:51px;height:31px;border-radius:16px;background:var(--surface-2);border:1px solid var(--line);position:relative;transition:background .25s;flex:none}
+.switch::after{content:"";position:absolute;top:1px;left:1px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.22);transition:transform .32s var(--spring)}
+.switch.on{background:var(--green)}
+.switch.on::after{transform:translateX(20px)}
+.input,.field textarea,.field input{width:100%;border:1px solid var(--line);background:var(--surface-2);border-radius:14px;padding:12px 14px;font:inherit;font-size:16px;color:var(--ink);resize:none;outline:none;transition:border-color .2s,box-shadow .2s}
+.input:focus,.field textarea:focus,.field input:focus{border-color:var(--blue);box-shadow:0 0 0 4px var(--blue-soft)}
+.field{display:block;margin-bottom:14px}
+.field>span{display:block;font-size:13px;font-weight:650;color:var(--ink-2);margin:0 0 7px 2px}
+.shake{animation:shake .42s}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+
+/* ============ Tab bar ============ */
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:20;height:calc(var(--tabh) + var(--sab));padding:0 6px var(--sab);display:grid;grid-template-columns:repeat(5,1fr);background:var(--bar);-webkit-backdrop-filter:saturate(1.6) blur(20px);backdrop-filter:saturate(1.6) blur(20px);border-top:1px solid var(--line)}
+.tab{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:9px;gap:3px;font-size:11px;font-weight:600;color:var(--ink-3);height:var(--tabh);transition:color .2s}
+.tab .ic{transition:transform .3s var(--spring)}
+.tab.on{color:var(--blue)}
+.tab.on .ic{transform:scale(1.06)}
+.tab-pill{position:absolute;top:6px;left:0;width:58px;height:30px;border-radius:15px;background:var(--blue-soft);transition:transform .4s var(--spring);z-index:0}
+.tab-c{display:grid;place-items:center}
+.fab{width:54px;height:54px;border-radius:19px;background:var(--blue);color:#fff;display:grid;place-items:center;transform:translateY(-12px);box-shadow:0 10px 22px -8px rgba(36,72,216,.75);transition:transform .25s var(--spring)}
+.fab:active{transform:translateY(-12px) scale(.92)}
+.fab .ic{transition:transform .35s var(--spring)}
+body.reporting .fab .ic{transform:rotate(45deg)}
+
+/* ============ Home ============ */
+.hero{display:flex;align-items:center;gap:16px;padding:2px 20px 16px}
+.hero-map{width:118px;height:118px;flex:none;border-radius:30px;background:var(--surface);border:1px solid var(--line);padding:7px;display:block;transition:transform .2s var(--ease)}
+.hero-map:active{transform:scale(.96)}
+.hero-map svg{width:100%;height:100%;display:block}
+.hero-map .mosaic{--gap:var(--surface)}
+.greet{color:var(--ink-2);font-size:15px}
+.hero-name{font-family:var(--display);font-size:clamp(34px,9.5vw,50px);font-weight:800;letter-spacing:-.028em;line-height:1;margin:3px 0 8px;overflow-wrap:anywhere}
+.hood-switch{display:inline-flex;align-items:center;gap:4px;color:var(--ink-2);font-size:14px;font-weight:500;min-height:32px}
+.hood-switch .ic{color:var(--blue)}
+.alert{display:flex;align-items:center;gap:12px;width:calc(100% - 32px);margin:0 16px;padding:12px 14px;border-radius:18px;background:var(--sky-soft);text-align:left}
+.alert.in{animation:alertIn .7s var(--spring) both .15s}
+@keyframes alertIn{from{opacity:0;transform:translateY(-12px) scale(.96)}}
+.alert-ic{width:38px;height:38px;border-radius:12px;background:var(--sky);color:#fff;display:grid;place-items:center;flex:none}
+.alert>span:nth-child(2){flex:1;min-width:0}
+.alert b{display:block;font-size:15px}
+.alert small{display:block;font-size:13px;color:var(--ink-2)}
+.alert>.ic{color:var(--sky-ink)}
+.quick{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:16px 10px 4px}
+.qa{min-width:0;display:flex;flex-direction:column;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--ink-2);text-align:center;line-height:1.2}
+.qa>span{width:58px;height:58px;border-radius:20px;display:grid;place-items:center;background:var(--cs);color:var(--ci);transition:transform .25s var(--spring)}
+.qa:active>span{transform:scale(.88)}
+.home-grid{display:grid;gap:12px;padding:14px 16px 0}
+.col{display:flex;flex-direction:column;gap:12px;min-width:0}
+.col .sec{margin:16px 4px 0}
+.col .hscroll{margin:0 -16px;padding:2px 16px 6px}
+.inv-card{padding:18px 18px 14px}
+.inv-top{display:flex;justify-content:space-between;align-items:center}
+.big{font-family:var(--display);font-size:40px;font-weight:800;letter-spacing:-.025em;line-height:1.05;margin:14px 0 12px;font-variant-numeric:tabular-nums}
+.spark{display:flex;align-items:flex-end;gap:5px;height:56px}
+.spark i{flex:1;height:calc(var(--h)*100%);min-height:4px;border-radius:5px 5px 2px 2px;background:var(--gold);opacity:.32;transform-origin:bottom}
+.spark i.now{opacity:1}
+.animate .spark i{animation:grow .8s var(--ease) both;animation-delay:calc(var(--i)*45ms)}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes growX{from{transform:scaleX(0)}}
+.spark-x{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-3);margin-top:7px}
+.stats3{display:grid;grid-template-columns:repeat(3,1fr);padding:16px 4px}
+.stats3>div{display:flex;flex-direction:column;align-items:center;gap:1px;text-align:center;padding:0 4px}
+.stats3>div+div{border-left:1px solid var(--line)}
+.stats3 b{font-family:var(--display);font-size:26px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stats3 span{font-size:12.5px;color:var(--ink-2);line-height:1.25}
+.prob-card{display:flex!important;align-items:center;gap:14px;padding:14px 16px}
+.prob-card>div{flex:1;font-size:15px;color:var(--ink-2)}
+.prob-card b{color:var(--ink);font-size:17px}
+.prob-card small{display:block;color:var(--ink-3);font-size:13px;margin-top:2px}
+.prob-card>.ic{color:var(--ink-3)}
+.ring{flex:none;display:block}
+.ring text{font-family:var(--display);font-weight:800;fill:var(--ink);font-size:15px}
+.ring-bg{stroke:var(--surface-2)}
+.animate .ring-fg{animation:ringIn 1.2s var(--ease) both .2s}
+@keyframes ringIn{from{stroke-dashoffset:var(--c)}}
+.hscroll{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-padding:0 16px}
+.hscroll .pcard{flex:none;width:252px;scroll-snap-align:start;padding:14px;display:flex!important;flex-direction:column;gap:11px}
+.pcard h3{font-size:16px;line-height:1.3;font-weight:650;min-height:2.6em}
+.pcard-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.pcard-f{display:flex;justify-content:space-between;font-size:13px;color:var(--ink-2)}
+.pcard-f b{color:var(--ink)}
+.pcard .where{font-size:12.5px;color:var(--ink-3);margin-top:-6px}
+.prog{height:7px;border-radius:4px;background:var(--surface-2);overflow:hidden}
+.prog i{display:block;height:100%;width:calc(var(--p)*100%);background:var(--blue);border-radius:4px;transform-origin:left}
+.animate .prog i{animation:growX 1s var(--ease) both .2s}
+
+/* ============ Posts ============ */
+.feed{display:flex;flex-direction:column;gap:10px;padding:12px 16px 0}
+.post{padding:14px 16px 4px}
+.feed .post{animation:postIn .4s var(--ease) both;animation-delay:calc(var(--i,0)*35ms)}
+@keyframes postIn{from{opacity:0;transform:translateY(10px)}}
+.post.new{animation:newPost .7s var(--spring) both}
+@keyframes newPost{from{opacity:0;transform:scale(.9) translateY(-14px)}}
+.post header{display:flex;align-items:center;gap:10px}
+.post header>div{flex:1;min-width:0}
+.post header b{display:flex;align-items:center;gap:5px;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.post header small{display:block;font-size:12.5px;color:var(--ink-3)}
+.ptag{margin-top:12px}
+.post p{margin:8px 0 4px;font-size:15.5px;line-height:1.5;max-width:64ch}
+.post footer{display:flex;gap:2px;margin:0 -8px}
+.post footer button{display:inline-flex;align-items:center;gap:6px;height:42px;padding:0 10px;border-radius:12px;color:var(--ink-2);font-size:14px;font-weight:600}
+.post footer button:last-child{margin-left:auto}
+.act-like{position:relative}
+.act-like.on{color:var(--coral)}
+.act-like.on .ic path{fill:currentColor}
+.act-like.pop .ic{animation:heartPop .5s var(--spring)}
+@keyframes heartPop{35%{transform:scale(1.4)}}
+.verified{width:16px;height:16px;border-radius:50%;background:var(--blue);color:#fff;display:inline-grid;place-items:center;flex:none}
+.dotfx{position:fixed;width:7px;height:7px;border-radius:50%;z-index:160;pointer-events:none}
+.conf{position:fixed;width:8px;height:12px;border-radius:2px;z-index:160;pointer-events:none}
+.fab-write{position:fixed;right:16px;bottom:calc(var(--tabh) + var(--sab) + 16px);z-index:6;height:52px;padding:0 20px 0 16px;border-radius:18px;background:var(--ink);color:var(--bg);display:flex;align-items:center;gap:8px;font-weight:700;box-shadow:var(--shadow);transition:transform .25s var(--spring)}
+.fab-write:active{transform:scale(.94)}
+.empty{text-align:center;padding:36px 24px;color:var(--ink-2)}
+.empty .ic{margin:0 auto 10px;color:var(--ink-3)}
+.empty .btn{margin-top:14px}
+
+/* ============ Investments ============ */
+.hood-chip{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 12px 0 10px;border-radius:13px;background:var(--surface);border:1px solid var(--line);font-weight:650;font-size:15px;margin:0 16px 12px}
+.hood-chip .ic:first-child{color:var(--blue)}
+.inv-grid{display:grid;gap:12px;padding:0 16px}
+.chart-card{padding:18px 16px 12px}
+.cc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.cc-top small{color:var(--ink-2);font-size:13px;display:block}
+.cc-top .big{margin:4px 0 0;font-size:34px}
+.pcap{text-align:right;flex:none}
+.pcap b{display:block;font-family:var(--display);font-size:21px;font-weight:800}
+.bars{display:flex;align-items:flex-end;gap:6px;height:150px;margin-top:30px}
+.bar{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.bar i{display:block;height:calc(var(--h)*100%);min-height:4px;border-radius:8px 8px 3px 3px;background:var(--blue);transform-origin:bottom;transition:opacity .25s}
+.bar i{opacity:.8}
+.bar:last-child i{opacity:1}
+.bars.sel .bar i{opacity:.25}
+.bars.sel .bar.on i{opacity:1}
+.animate .bar i{animation:grow .8s var(--ease) both;animation-delay:calc(var(--i)*50ms)}
+.tip{position:absolute;left:50%;bottom:calc(var(--h)*100% + 7px);transform:translate(-50%,5px);font-size:11.5px;font-weight:700;white-space:nowrap;background:var(--ink);color:var(--bg);padding:3px 7px;border-radius:7px;opacity:0;transition:opacity .2s,transform .25s var(--spring);pointer-events:none;z-index:2}
+.bar.on .tip{opacity:1;transform:translate(-50%,0)}
+.bar:first-child .tip{left:0;transform:translate(0,5px)}
+.bar:first-child.on .tip{transform:none}
+.bar:last-child .tip{left:auto;right:0;transform:translate(0,5px)}
+.bar:last-child.on .tip{transform:none}
+.bars-x{display:flex;gap:6px;margin-top:7px}
+.bars-x span{flex:1;text-align:center;font-size:11.5px;color:var(--ink-3)}
+.funnel{padding:16px 16px 6px}
+.funnel h3{font-size:16px;margin:0 0 4px}
+.funnel>p{font-size:13px;color:var(--ink-3);margin:0 0 14px}
+.fn-row{display:grid;grid-template-columns:1fr auto;gap:5px 10px;margin-bottom:13px}
+.fn-row span{font-size:14px;color:var(--ink-2)}
+.fn-row b{font-size:14px;font-variant-numeric:tabular-nums}
+.fn-bar{grid-column:1/-1;height:10px;border-radius:5px;background:var(--surface-2);overflow:hidden}
+.fn-bar i{display:block;height:100%;border-radius:5px;background:var(--c);width:calc(var(--w)*100%);transform-origin:left}
+.animate .fn-bar i{animation:growX .9s var(--ease) both;animation-delay:calc(var(--i,0)*90ms + 100ms)}
+.filters{margin-top:18px}
+.filters .chips+.chips{margin-top:2px}
+.plist{display:grid;gap:10px;padding:12px 16px 0}
+.prow{padding:14px 16px}
+.prow-top{display:flex;gap:12px;align-items:flex-start}
+.prow-top>div{flex:1;min-width:0}
+.prow h3{font-size:16px;font-weight:650;line-height:1.3;margin-bottom:3px}
+.prow small{color:var(--ink-3);font-size:13px}
+.nest{position:relative;height:10px;border-radius:5px;background:var(--surface-2);margin:14px 0 9px;overflow:hidden}
+.nest i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;transform-origin:left;background:var(--blue)}
+.nest .n-con{opacity:.3}
+.animate .nest i{animation:growX .8s var(--ease) both .15s}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:9px;height:9px;border-radius:3px;background:var(--blue)}
+.legend i.l{opacity:.3}
+.legend b{color:var(--ink);font-weight:650}
+
+/* ============ Map ============ */
+.view.map-view{overflow:hidden;padding:0;background:var(--map-bg)}
+.map-wrap{position:absolute;inset:0}
+#mapSvg{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#mapSvg.grabbing{cursor:grabbing}
+.mcell{fill:var(--tile);stroke:var(--map-bg);stroke-width:8;stroke-linejoin:round;transition:fill .35s var(--ease)}
+.mcell.me{fill:var(--blue)}
+.mcell.sel{fill:var(--gold)}
+.mcell.pulse{animation:cellPulse 1s var(--ease) 2}
+@keyframes cellPulse{50%{opacity:.55}}
+.road{fill:none;stroke:var(--road);stroke-width:7;stroke-linecap:round;pointer-events:none}
+.road.draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:drawRoad 1.6s var(--ease) forwards}
+@keyframes drawRoad{to{stroke-dashoffset:0}}
+.park{fill:var(--green);opacity:.2;pointer-events:none}
+.mlab{pointer-events:none}
+.mlab text{font-size:11.5px;font-weight:700;fill:var(--ink-2);text-anchor:middle;font-family:var(--font)}
+.mlab.me text{fill:#fff}
+.mlab.sel text{fill:#14213D}
+.mlab.park-l text{fill:var(--green-ink);font-weight:600;font-style:italic}
+.poi{cursor:pointer}
+.poi-in{transform-box:fill-box;transform-origin:50% 100%;animation:pinDrop .6s var(--spring) both}
+.poi-body{fill:var(--c);stroke:#fff;stroke-width:2}
+.poi-sh{fill:rgba(0,0,0,.22)}
+.poi.out .poi-in{animation:pinOut .22s ease-in forwards}
+.poi.focus .poi-in{animation:pinBounce .7s var(--spring) 3}
+@keyframes pinDrop{0%{transform:translateY(-36px) scale(.3);opacity:0}55%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes pinOut{to{transform:scale(0);opacity:0}}
+@keyframes pinBounce{40%{transform:translateY(-12px) scale(1.15)}}
+.map-top{position:absolute;left:0;right:0;top:0;padding:calc(var(--sat) + 10px) 0 18px;background:linear-gradient(var(--map-bg) 62%,transparent);pointer-events:none}
+.map-top>*{pointer-events:auto}
+.map-title{display:flex;align-items:baseline;gap:10px;padding:0 20px 8px}
+.map-title h1{font-family:var(--display);font-size:30px;font-weight:800;letter-spacing:-.02em}
+.map-title span{color:var(--ink-3);font-weight:600}
+.map-ctrl{position:absolute;right:12px;top:calc(var(--sat) + 128px);display:flex;flex-direction:column;gap:8px}
+.map-ctrl button{width:44px;height:44px;border-radius:15px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);display:grid;place-items:center;transition:transform .15s}
+.map-ctrl button:active{transform:scale(.9)}
+.map-card{position:absolute;left:12px;right:12px;bottom:calc(var(--tabh) + var(--sab) + 12px);padding:14px 16px 16px;transform:translateY(calc(100% + 140px));transition:transform .5s var(--spring);box-shadow:var(--shadow);z-index:3}
+.map-card.on{transform:none}
+.mc-head{display:flex;justify-content:space-between;align-items:flex-start}
+.mc-head small{color:var(--ink-3);font-size:13px;font-weight:600}
+.mc-head h3{font-family:var(--display);font-size:24px;font-weight:800;letter-spacing:-.02em}
+.mc-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 14px}
+.mc-stats b{display:block;font-size:17px;font-variant-numeric:tabular-nums}
+.mc-stats span{font-size:12px;color:var(--ink-2)}
+.mc-act{display:flex;gap:8px}
+.mc-act .btn{flex:1}
+.map-note{position:absolute;left:16px;bottom:calc(var(--tabh) + var(--sab) + 12px);font-size:11.5px;color:var(--ink-3);pointer-events:none;transition:opacity .2s}
+.map-card.on~.map-note{opacity:0}
+
+/* ============ Overlays ============ */
+#stack{position:fixed;inset:0;z-index:40;pointer-events:none}
+.stack-bd{position:absolute;inset:0;background:rgba(6,10,22,.34);opacity:0;transition:opacity .4s;pointer-events:none}
+.stack-bd.on{opacity:1;pointer-events:auto}
+.screen{position:absolute;inset:0;background:var(--bg);display:flex;flex-direction:column;transform:translateX(100%);transition:transform .42s var(--ease);pointer-events:auto;will-change:transform}
+.screen.on{transform:none}
+.screen.on.behind{transform:translateX(-24%)}
+.main.behind{transform:translateX(-24%)}
+.sbar{display:flex;align-items:center;gap:6px;padding:calc(var(--sat) + 6px) 10px 6px;min-height:calc(var(--sat) + 56px);transition:box-shadow .2s,background .2s;z-index:2}
+.screen.scrolled .sbar{box-shadow:0 1px 0 var(--line);background:var(--bar)}
+.sbar-title{flex:1;text-align:center;font-weight:650;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sbar-r{min-width:40px;display:flex;justify-content:flex-end;gap:6px}
+.sbody{flex:1;overflow-y:auto;overscroll-behavior:contain;padding-bottom:calc(var(--sab) + 32px);-webkit-overflow-scrolling:touch}
+.sfoot{padding:10px 12px calc(var(--sab) + 10px);border-top:1px solid var(--line);background:var(--bar);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.sheet-layer{position:fixed;inset:0;z-index:100;pointer-events:none}
+.sheet-bd{position:absolute;inset:0;background:rgba(6,10,22,.42);opacity:0;transition:opacity .32s}
+.sheet{position:absolute;left:0;right:0;bottom:0;max-height:calc(100% - var(--sat) - 24px);background:var(--surface);border-radius:28px 28px 0 0;transform:translateY(105%);transition:transform .45s var(--ease);display:flex;flex-direction:column;box-shadow:var(--shadow);padding-bottom:var(--sab)}
+.sheet.drag{transition:none}
+.sheet-layer.on{pointer-events:auto}
+.sheet-layer.on .sheet-bd{opacity:1}
+.sheet-layer.on .sheet{transform:none}
+.grab{width:42px;height:5px;border-radius:3px;background:var(--dash);margin:9px auto 4px;flex:none}
+.sheet-body{overflow-y:auto;padding:6px 20px 22px;overscroll-behavior:contain}
+.sheet .chips{padding:2px 20px 6px;margin:0 -20px}
+.sheet .seg{margin:0}
+.step-in{animation:stepIn .38s var(--ease)}
+@keyframes stepIn{from{opacity:0;transform:translateX(26px)}}
+.sh-title{font-family:var(--display);font-size:26px;font-weight:800;letter-spacing:-.018em;line-height:1.15;margin:6px 0 6px}
+.sh-title.sm{font-size:21px;margin:0 0 2px}
+.sh-sub{color:var(--ink-2);margin:0 0 18px;font-size:15px}
+#toasts{position:fixed;left:0;right:0;bottom:calc(var(--tabh) + var(--sab) + 14px);z-index:200;display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none}
+.toast{display:flex;align-items:center;gap:10px;max-width:calc(100% - 32px);padding:12px 16px;border-radius:16px;background:var(--ink);color:var(--bg);font-size:14.5px;font-weight:600;box-shadow:var(--shadow);animation:toastIn .5s var(--spring)}
+.toast.out{animation:toastOut .25s ease-in forwards}
+@keyframes toastIn{from{opacity:0;transform:translateY(18px) scale(.94)}}
+@keyframes toastOut{to{opacity:0;transform:translateY(10px)}}
+
+/* ============ Report flow ============ */
+.flow-head{display:flex;align-items:center;justify-content:space-between;min-height:40px}
+.steps{display:flex;gap:6px}
+.steps i{width:22px;height:5px;border-radius:3px;background:var(--surface-2);transition:width .4s var(--spring),background .3s}
+.steps i.on{background:var(--coral);width:36px}
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cat-tile{display:flex;flex-direction:column;align-items:center;gap:9px;padding:16px 6px 14px;border-radius:20px;background:var(--surface-2);font-size:13.5px;font-weight:600;text-align:center;line-height:1.25;transition:transform .22s var(--spring)}
+.cat-tile>span{width:52px;height:52px;border-radius:17px;display:grid;place-items:center;background:var(--cs);color:var(--ci)}
+.cat-tile:active{transform:scale(.93)}
+.photo-drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:148px;border-radius:20px;border:2px dashed var(--dash);background:var(--surface-2);color:var(--ink-2);font-weight:600;font-size:15px;cursor:pointer;overflow:hidden;position:relative;margin-bottom:14px}
+.photo-drop img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:pop .4s var(--ease)}
+.photo-drop .retake{position:absolute;right:10px;bottom:10px;background:rgba(10,15,30,.6);color:#fff;font-size:12.5px;padding:5px 10px;border-radius:10px}
+.loc-row{display:flex;align-items:center;gap:12px;padding:12px 12px 12px 14px;border-radius:18px;background:var(--surface-2);margin-bottom:10px}
+.loc-row>.ic{color:var(--coral)}
+.loc-row>div{flex:1;min-width:0}
+.loc-row b{display:block;font-size:15px}
+.loc-row small{color:var(--ink-3);font-size:12.5px}
+.loc-row .btn{background:var(--surface);border:1px solid var(--line)}
+.privacy{display:flex;gap:7px;align-items:center;font-size:12.5px;color:var(--ink-3);margin:0 0 16px}
+.dup{padding:14px;margin-bottom:16px;border-radius:18px;background:var(--gold-soft);animation:alertIn .6s var(--spring) both .1s}
+.dup-head{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:var(--gold-ink);margin-bottom:8px}
+.dup-item{display:flex;align-items:center;gap:10px}
+.dup-item>div{flex:1;min-width:0}
+.dup-item b{display:block;font-size:15px}
+.dup-item small{color:var(--ink-2);font-size:12.5px}
+.done{text-align:center;padding:4px 0 2px}
+.done-check{width:92px;height:92px;margin:4px auto 8px;display:block}
+.done-check circle{fill:var(--green-soft);stroke:var(--green);stroke-width:4;stroke-dasharray:227;stroke-dashoffset:227;animation:dash .6s var(--ease) forwards}
+.done-check path{fill:none;stroke:var(--green);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60;animation:dash .45s var(--ease) .45s forwards}
+@keyframes dash{to{stroke-dashoffset:0}}
+.done p{color:var(--ink-2);margin:4px auto 4px;max-width:34ch}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.track{position:relative;display:flex;justify-content:space-between;margin:16px 4px 6px}
+.track::before,.track::after{content:"";position:absolute;left:0;top:50%;height:3px;margin-top:-1.5px;border-radius:2px}
+.track::before{right:0;background:var(--surface-2)}
+.track::after{width:calc(var(--p)*100%);background:var(--green);transition:width .8s var(--ease)}
+.track i{position:relative;z-index:1;width:13px;height:13px;border-radius:50%;background:var(--surface);border:3px solid var(--surface-2)}
+.track i.on{border-color:var(--green);background:var(--green)}
+.track i.cur{box-shadow:0 0 0 5px var(--green-soft)}
+.animate .track::after{animation:growX 1s var(--ease) both .2s;transform-origin:left}
+.track-l{display:flex;justify-content:space-between;font-size:11.5px;color:var(--ink-3)}
+
+/* ============ Screens: reports, project, etc ============ */
+.rlist{display:grid;gap:10px;padding:12px 16px 0}
+.rcard{padding:14px 16px;cursor:pointer}
+.rcard.new{animation:newPost .7s var(--spring) both;border-color:var(--coral)}
+.rc-top{display:flex;gap:12px;align-items:center}
+.rc-top>div{flex:1;min-width:0}
+.rc-top b{display:block;font-size:15.5px;line-height:1.3}
+.rc-top small{color:var(--ink-3);font-size:12.5px}
+.rc-f{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:4px}
+.rc-f .st{font-size:13px;font-weight:650;color:var(--ink-2)}
+.cbtn{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border-radius:12px;background:var(--surface-2);font-size:13.5px;font-weight:650;transition:background .2s,color .2s,transform .15s}
+.cbtn:active{transform:scale(.94)}
+.cbtn b{font-variant-numeric:tabular-nums}
+.cbtn.on{background:var(--green);color:#fff}
+.mine-tag{font-size:12.5px;font-weight:650;color:var(--coral-ink)}
+.freq{padding:12px 16px}
+.fq{display:grid;grid-template-columns:112px 1fr 40px;align-items:center;gap:10px;padding:6px 0;font-size:13.5px}
+.fq span:first-child{color:var(--ink-2)}
+.fbar{height:8px;border-radius:4px;background:var(--surface-2);overflow:hidden}
+.fbar i{display:block;height:100%;border-radius:4px;background:var(--c);transform-origin:left}
+.animate .fbar i{animation:growX .9s var(--ease) both .15s}
+.fq b{text-align:right;font-variant-numeric:tabular-nums}
+.rstats{margin:4px 16px 0}
+.vtl{list-style:none;margin:14px 0 18px;padding:0}
+.vtl li{position:relative;padding:0 0 18px 36px}
+.vtl li::before{content:"";position:absolute;left:10px;top:24px;bottom:2px;width:2px;background:var(--surface-2);border-radius:1px}
+.vtl li:last-child::before{display:none}
+.vtl li.line::before{background:var(--green)}
+.vtl .dot{position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--surface-2);display:grid;place-items:center;color:#fff}
+.vtl li.done .dot{background:var(--green)}
+.vtl li.cur .dot{box-shadow:0 0 0 6px var(--green-soft)}
+.vtl b{display:block;font-size:15px}
+.vtl li:not(.done) b{color:var(--ink-3)}
+.vtl small{color:var(--ink-3);font-size:13px}
+.rd-head{display:flex;gap:14px;align-items:center;margin:6px 0 0}
+.p-hero{position:relative;overflow:hidden;margin:4px 16px 0;padding:22px 20px 20px;border-radius:28px;background:var(--cs)}
+.p-hero .big-ic{position:relative;width:56px;height:56px;border-radius:19px;background:var(--c);color:#fff;display:grid;place-items:center}
+.p-hero h1{position:relative;font-family:var(--display);font-size:28px;line-height:1.12;letter-spacing:-.018em;margin:16px 0 6px;max-width:16ch}
+.p-hero p{position:relative;color:var(--ink-2)}
+.p-hero .mosaic{position:absolute;right:-60px;top:-50px;width:240px}
+.p-hero .mosaic .cell{fill:var(--c);fill-opacity:.16;stroke:var(--cs);stroke-width:16}
+.stepper{display:grid;grid-template-columns:repeat(5,1fr);margin:20px 10px 0}
+.stepper>div{position:relative;display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;font-size:11px;line-height:1.2;color:var(--ink-3);font-weight:600}
+.stepper>div::before{content:"";position:absolute;top:10px;right:50%;width:100%;height:3px;background:var(--surface-2)}
+.stepper>div:first-child::before{display:none}
+.stepper>div.on::before{background:var(--blue)}
+.stepper i{position:relative;z-index:1;width:23px;height:23px;border-radius:50%;background:var(--surface-2);display:grid;place-items:center;color:#fff}
+.stepper .on i{background:var(--blue)}
+.stepper .cur{color:var(--ink)}
+.stepper .cur i{box-shadow:0 0 0 6px var(--blue-soft)}
+.animate .stepper .on i{animation:pop .45s var(--spring) both;animation-delay:calc(var(--i)*110ms + 150ms)}
+.money{margin:0 16px;padding:16px 16px 4px}
+.pdesc{margin:0 20px 12px;font-size:15.5px;line-height:1.55;max-width:62ch}
+.ilist{margin:0 16px;padding:2px 16px}
+.ilist>div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;font-size:15px}
+.ilist>div+div{border-top:1px solid var(--line)}
+.ilist span{color:var(--ink-2);flex:none}
+.ilist b{font-weight:600;text-align:right}
+.docs{margin:0 16px;padding:2px 6px}
+.docrow{display:flex;align-items:center;gap:12px;width:100%;padding:10px;border-radius:14px;text-align:left}
+.docrow+.docrow{border-top:1px solid var(--line);border-radius:0}
+.docrow>span{flex:1;min-width:0}
+.docrow b{display:block;font-size:15px;font-weight:600}
+.docrow small{color:var(--ink-3);font-size:12.5px}
+.docrow>.ic:last-child{color:var(--ink-3)}
+.ba{position:relative;margin:0 16px;height:212px;border-radius:22px;overflow:hidden;touch-action:pan-y;cursor:ew-resize;--x:50%}
+.ba:focus-within{outline:2.5px solid var(--blue);outline-offset:2px}
+.ba-img{position:absolute;inset:0}
+.ba-img svg{width:100%;height:100%;display:block}
+.ba-before{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.ba-line{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.ba-line span{position:absolute;top:50%;left:50%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;background:#fff;color:#14213D;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.ba-lab{position:absolute;top:10px;padding:4px 10px;border-radius:10px;background:rgba(10,15,30,.55);color:#fff;font-size:12px;font-weight:700;pointer-events:none}
+.ba-lab.l{left:10px}.ba-lab.r{right:10px}
+.ba-cap{position:absolute;bottom:8px;left:10px;font-size:11px;color:rgba(255,255,255,.9);text-shadow:0 1px 3px rgba(0,0,0,.4);pointer-events:none}
+.ba-range{position:absolute;left:0;bottom:0;width:100%;opacity:0;height:1px;pointer-events:none}
+.ph-empty{margin:0 16px;padding:22px;display:flex;align-items:center;gap:14px;color:var(--ink-2);font-size:14.5px}
+.ph-empty .ic{color:var(--ink-3)}
+.loc-card{margin:0 16px;width:calc(100% - 32px)!important;overflow:hidden;padding:0}
+.loc-card>svg{display:block;width:100%;height:150px}
+.loc-card>span{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;font-weight:650;color:var(--blue)}
+.loc-card .mosaic{--gap:var(--surface)}
+.p-actions{padding:18px 16px 0}
+.prop{padding:16px}
+.prop h3{font-size:17px;line-height:1.3;margin-bottom:6px}
+.prop>p{color:var(--ink-2);font-size:14.5px;margin-bottom:14px}
+.prop small.by{display:block;color:var(--ink-3);font-size:12.5px;margin:-8px 0 12px}
+.vbar2{display:flex;height:10px;border-radius:5px;overflow:hidden;gap:3px;transform-origin:left}
+.vbar2 i{display:block;border-radius:5px;flex-basis:0;transition:flex-grow .7s var(--ease)}
+.vbar2 .pro{background:var(--green)}
+.vbar2 .con{background:var(--coral)}
+.animate .vbar2{animation:growX .9s var(--ease) both .15s}
+.vmeta{display:flex;justify-content:space-between;font-size:13px;color:var(--ink-2);margin:9px 0 12px}
+.vmeta b{color:var(--ink)}
+.vbtns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.vbtn{height:44px;border-radius:13px;background:var(--surface-2);font-weight:650;display:flex;align-items:center;justify-content:center;gap:7px;transition:background .2s,color .2s,transform .15s}
+.vbtn:active{transform:scale(.95)}
+.vbtn.con .ic{transform:rotate(180deg)}
+.vbtn.pro.on{background:var(--green);color:#fff}
+.vbtn.con.on{background:var(--coral);color:#fff}
+.plist2{display:grid;gap:10px;padding:14px 16px 0}
+.cmp-list{margin:4px 16px 0;padding:6px}
+.cmp-row{display:grid;grid-template-columns:22px 118px 1fr 70px;align-items:center;gap:10px;padding:9px 10px;border-radius:13px;font-size:14px}
+.cmp-row.me{background:var(--blue-soft)}
+.cmp-row.me .nm{font-weight:700;color:var(--blue-ink)}
+.cmp-row .rk{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums}
+.cmp-row .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cbar{height:10px;border-radius:5px;background:var(--surface-2);overflow:hidden}
+.cbar i{display:block;height:100%;width:0;border-radius:5px;background:var(--sky);transition:width .7s var(--ease)}
+.cmp-row.me .cbar i{background:var(--blue)}
+.cmp-row .vl{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;font-size:13.5px}
+.chat{display:flex;flex-direction:column;gap:10px;padding:10px 16px}
+.msg{max-width:88%;padding:11px 14px;border-radius:20px;font-size:15.5px;line-height:1.48;white-space:pre-line;animation:msgIn .4s var(--spring)}
+@keyframes msgIn{from{opacity:0;transform:translateY(8px) scale(.96)}}
+.msg.me{align-self:flex-end;background:var(--blue);color:#fff;border-bottom-right-radius:7px}
+.msg.ai{align-self:flex-start;background:var(--surface);border:1px solid var(--line);border-bottom-left-radius:7px}
+.typing{display:inline-flex;gap:5px;padding:4px 2px}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--ink-3);animation:blink 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes blink{0%,100%{opacity:.25;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
+.srcs{display:flex;flex-direction:column;gap:6px;margin-top:10px;white-space:normal}
+.src{display:flex;gap:10px;align-items:flex-start;padding:9px 11px;border-radius:13px;background:var(--surface-2);text-align:left;font-size:13px;width:100%;animation:msgIn .4s var(--ease) both}
+.src .ic{color:var(--blue);margin-top:1px}
+.src b{display:block;font-size:13.5px}
+.src small{color:var(--ink-3)}
+.msg .btn{margin-top:10px}
+.sugg{display:flex;flex-wrap:wrap;gap:8px;padding:2px 16px 8px}
+.sugg button{padding:9px 13px;border-radius:15px;background:var(--blue-soft);color:var(--blue-ink);font-size:14px;font-weight:600;text-align:left;line-height:1.3;transition:transform .15s}
+.sugg button:active{transform:scale(.96)}
+.ai-note{font-size:12.5px;color:var(--ink-3);padding:4px 18px 0}
+.composer{display:flex;gap:8px;align-items:center}
+.composer input{flex:1;min-width:0;height:48px;border-radius:24px;border:1px solid var(--line);background:var(--surface);padding:0 18px;font:inherit;font-size:16px;color:var(--ink);outline:none}
+.composer input:focus{border-color:var(--blue)}
+.send{width:48px;height:48px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;flex:none;transition:transform .15s}
+.send:active{transform:scale(.9)}
+.ngroup{margin:14px 20px 8px;font-size:14px;font-weight:700;color:var(--ink-2)}
+.nrow{position:relative;display:flex!important;gap:12px;align-items:flex-start;width:calc(100% - 32px)!important;margin:0 16px 8px;padding:14px 34px 14px 14px}
+.nrow b{display:block;font-size:15px}
+.nrow p{margin:2px 0 4px;font-size:14px;color:var(--ink-2)}
+.nrow small{color:var(--ink-3);font-size:12.5px}
+.nrow.unread::after{content:"";position:absolute;top:19px;right:16px;width:9px;height:9px;border-radius:50%;background:var(--blue)}
+.prof-head{display:flex;flex-direction:column;align-items:center;gap:8px;padding:8px 20px 4px;text-align:center}
+.name-in{font-family:var(--display);font-size:26px;font-weight:800;text-align:center;border:0;background:transparent;color:var(--ink);width:100%;max-width:320px;outline:none;border-radius:12px;padding:4px}
+.name-in:focus{background:var(--surface)}
+.group{margin:14px 16px 0;padding:0 16px}
+.gitem{display:flex;align-items:center;gap:12px;padding:12px 0;min-height:54px;width:100%;text-align:left;font-size:15.5px}
+.gitem+.gitem,.group>.gseg{border-top:1px solid var(--line)}
+.gitem>span:first-of-type{flex:1}
+.gitem>.ic:first-child{color:var(--ink-2)}
+.gitem b{font-weight:600;color:var(--ink-2)}
+.gitem.danger{color:var(--coral-ink)}
+.gitem.danger>.ic:first-child{color:var(--coral)}
+.gseg{padding:12px 0}
+.hlist{display:flex;flex-direction:column;gap:2px;margin-top:12px}
+.hitem{display:flex;align-items:center;gap:12px;padding:9px 10px;border-radius:15px;text-align:left;width:100%;transition:background .2s}
+.hitem.on{background:var(--blue-soft)}
+.hitem>span:nth-child(2){flex:1}
+.hitem b{display:block;font-size:15.5px}
+.hitem small{display:block;color:var(--ink-3);font-size:13px}
+.hitem>.ic{color:var(--blue)}
+.hshape{width:42px;height:42px;flex:none}
+.hshape path{fill:var(--t1)}
+.hitem.on .hshape path{fill:var(--blue)}
+.inst{display:grid;gap:10px;margin:6px 0 16px}
+.inst>div{display:flex;gap:12px;padding:14px;border-radius:16px;background:var(--surface-2);font-size:14.5px}
+.inst b{display:block;margin-bottom:2px}
+.cm{display:flex;gap:10px;padding:10px 0}
+.cm+.cm{border-top:1px solid var(--line)}
+.cm b{font-size:14px}
+.cm p{font-size:14.5px;color:var(--ink-2)}
+.clist{margin-bottom:14px}
+
+/* ============ Mosaic (brand) ============ */
+.mosaic .cell{fill:var(--tile);stroke:var(--gap,var(--bg));stroke-width:12;stroke-linejoin:round}
+.mosaic .cell.me{fill:var(--blue)}
+.mosaic .me-dot{fill:#fff}
+.mosaic .me-pulse{fill:none;stroke:#fff;stroke-width:6;transform-box:fill-box;transform-origin:center;animation:mePulse 2.4s var(--ease) infinite}
+@keyframes mePulse{0%{transform:scale(.8);opacity:.9}100%{transform:scale(3.2);opacity:0}}
+.mlbl{font-family:var(--font);font-weight:700;fill:var(--ink-2);pointer-events:none;transition:fill .25s}
+.mlbl.me{fill:#fff}
+
+/* ============ Splash & onboarding ============ */
+#splash{position:fixed;inset:0;z-index:300;background:#2448D8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;transition:opacity .5s ease,transform .6s var(--ease)}
+#splash.out{opacity:0;transform:scale(1.06);pointer-events:none}
+.splash-mo{width:min(58vw,250px);overflow:visible}
+.splash-mo .cell{fill:rgba(255,255,255,.16);stroke:#2448D8;stroke-width:14;transform-box:fill-box;transform-origin:center;animation:cellIn .65s var(--spring) both;animation-delay:var(--d)}
+.splash-mo .cell.t2{fill:rgba(255,255,255,.26)}.splash-mo .cell.t3{fill:rgba(255,255,255,.11)}.splash-mo .cell.t4{fill:rgba(255,255,255,.21)}.splash-mo .cell.t5{fill:rgba(255,255,255,.3)}.splash-mo .cell.t6{fill:rgba(255,255,255,.14)}
+.splash-mo .cell.me{fill:rgba(255,255,255,.3);animation:cellIn .65s var(--spring) var(--d) both,goldOn .5s ease 1s forwards}
+@keyframes cellIn{from{transform:scale(0);opacity:0}}
+@keyframes goldOn{to{fill:#F2B33D}}
+.wordmark{color:#fff;font-family:var(--display);font-size:46px;font-weight:800;letter-spacing:-.035em;line-height:1;text-align:center;animation:wmIn .7s var(--ease) both 1.05s}
+.wordmark small{display:block;font-family:var(--font);font-size:14px;font-weight:600;letter-spacing:.02em;opacity:.72;margin-top:8px}
+@keyframes wmIn{from{opacity:0;transform:translateY(14px)}}
+#onboard{position:fixed;inset:0;z-index:250;background:var(--bg);display:flex;transition:opacity .45s ease,transform .5s var(--ease)}
+#onboard.out{opacity:0;transform:scale(.98);pointer-events:none}
+.ob-card{flex:1;display:flex;flex-direction:column;padding:var(--sat) 0 var(--sab);min-width:0}
+.ob-top{display:flex;justify-content:flex-end;padding:10px 16px 0;min-height:50px}
+.ob-skip{font-weight:600;color:var(--ink-2);padding:8px 10px;border-radius:10px}
+.ob-slides{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.ob-slide{flex:none;width:100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;flex-direction:column;justify-content:center;padding:0 28px;overflow-y:auto}
+.ob-art{height:min(40vh,290px);display:grid;place-items:center;margin-bottom:8px}
+.ob-art svg{height:100%;max-width:100%;overflow:visible}
+.ob-slide h2{font-family:var(--display);font-size:clamp(28px,8vw,36px);font-weight:800;letter-spacing:-.024em;line-height:1.08;margin:18px 0 10px;max-width:15ch}
+.ob-slide p{color:var(--ink-2);font-size:17px;max-width:34ch}
+.ob-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px 22px}
+.ob-foot .btn{min-width:150px}
+.dots{display:flex;gap:6px}
+.dots i{width:8px;height:8px;border-radius:4px;background:var(--dash);transition:width .35s var(--spring),background .3s}
+.dots i.on{width:26px;background:var(--blue)}
+.ob-pick{justify-content:flex-start;padding-top:6px}
+.ob-pick h2{margin-top:4px}
+.ob-pick>p{margin-bottom:12px}
+.pick-wrap{width:100%;max-width:330px;margin:0 auto 14px}
+.pick-mo{width:100%;display:block;--gap:var(--bg)}
+.pick-mo .cell{cursor:pointer;transform-box:fill-box;transform-origin:center;transition:fill .3s var(--ease),transform .4s var(--spring)}
+.pick-mo .cell.me{transform:scale(1.05)}
+.ob-bar{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0)}
+.play .ob-bar{animation:growUp .8s var(--ease) forwards;animation-delay:calc(var(--i)*110ms + 150ms)}
+@keyframes growUp{to{transform:scaleY(1)}}
+.ob-coin{transform-box:fill-box;transform-origin:center;opacity:0}
+.play .ob-coin{animation:coin .8s var(--spring) forwards .8s}
+@keyframes coin{from{opacity:0;transform:translateY(-30px) scale(.4)}to{opacity:1;transform:none}}
+.ob-doc{opacity:0}
+.play .ob-doc{animation:wmIn .6s var(--ease) forwards .1s}
+.ob-pin{transform-box:fill-box;transform-origin:50% 100%;opacity:0}
+.play .ob-pin{animation:pinDrop .8s var(--spring) forwards .3s}
+.ob-dot{fill:var(--surface);stroke:var(--dash);stroke-width:3;transition:fill .3s}
+.play .ob-dot{animation:dotOn .3s ease forwards;animation-delay:calc(var(--i)*260ms + 900ms)}
+@keyframes dotOn{to{fill:var(--green);stroke:var(--green)}}
+.ob-line{stroke:var(--green);stroke-width:4;stroke-dasharray:200;stroke-dashoffset:200}
+.play .ob-line{animation:dash 1.3s linear forwards .9s}
+.ob-b{transform-box:fill-box;transform-origin:center;opacity:0}
+.play .ob-b{animation:bIn .55s var(--spring) forwards;animation-delay:calc(var(--i)*280ms + 150ms)}
+@keyframes bIn{from{opacity:0;transform:translateY(14px) scale(.85)}to{opacity:1;transform:none}}
+
+/* ============ Desktop / web ============ */
+@media (min-width:900px){
+  .rail{display:flex;flex-direction:column;width:248px;flex:none;padding:22px 14px 16px;border-right:1px solid var(--line);background:var(--rail);gap:2px;overflow-y:auto;z-index:21}
+  .brand{display:flex;align-items:center;gap:10px;padding:0 10px 22px;font-family:var(--display);font-size:23px;font-weight:800;letter-spacing:-.025em}
+  .brand svg{width:34px;height:34px}
+  .rlink{display:flex;align-items:center;gap:12px;height:44px;padding:0 12px;border-radius:13px;color:var(--ink-2);font-weight:600;font-size:15px;width:100%;transition:background .2s,color .2s}
+  .rlink:hover{background:var(--surface-2)}
+  .rlink.on{background:var(--blue-soft);color:var(--blue-ink)}
+  .rcount{margin-left:auto;min-width:22px;height:22px;border-radius:11px;background:var(--coral);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center;padding:0 6px}
+  .rsep{height:1px;background:var(--line);margin:10px 8px}
+  .rail>.btn{margin:16px 0 8px}
+  .rme{margin-top:auto;display:flex;align-items:center;gap:10px;padding:10px;border-radius:15px;text-align:left;width:100%}
+  .rme:hover{background:var(--surface-2)}
+  .rme b{display:block;font-size:14.5px}
+  .rme small{display:block;color:var(--ink-3);font-size:12.5px}
+  .tabbar{display:none}
+  .view{padding-bottom:48px}
+  .vwrap{max-width:1080px;margin:0 auto;padding:0 12px}
+  .vbar{padding-left:24px;padding-right:24px}
+  .vbar .vbar-l .avatar{display:none}
+  .home-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:start}
+  .col .hscroll{margin:0;padding:2px 0 6px}
+  .quick{display:flex;gap:10px;padding:16px 16px 4px}
+  .qa{width:84px}
+  .hero-map{width:150px;height:150px;border-radius:36px}
+  .inv-grid{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:start}
+  .plist{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .feed,.v-comm-head{max-width:680px}
+  .fab-write{bottom:32px;right:40px}
+  .map-card{left:24px;right:auto;width:390px;bottom:24px}
+  .map-note{bottom:24px;left:auto;right:76px}
+  .map-ctrl{top:auto;bottom:24px;right:20px}
+  #toasts{bottom:30px}
+  .screen{left:auto;width:min(560px,100vw);border-left:1px solid var(--line);box-shadow:var(--shadow)}
+  .screen.on.behind{transform:none}
+  .main.behind{transform:none}
+  .sheet{left:50%;right:auto;bottom:auto;top:50%;width:min(540px,92vw);max-height:88vh;border-radius:28px;transform:translate(-50%,-46%) scale(.96);opacity:0;transition:transform .35s var(--ease),opacity .25s;padding-bottom:0}
+  .sheet-layer.on .sheet{transform:translate(-50%,-50%);opacity:1}
+  .grab{display:none}
+  .sheet-body{padding-top:22px}
+  #onboard{background:rgba(6,10,22,.55);align-items:center;justify-content:center}
+  .ob-card{flex:none;width:460px;height:min(780px,94vh);background:var(--bg);border-radius:34px;overflow:hidden;box-shadow:var(--shadow);padding:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="rail" id="rail" aria-label="Navigimi"></aside>
+  <main class="main" id="main">
+    <section class="view on" id="v-home" aria-label="Ballina"></section>
+    <section class="view map-view" id="v-map" aria-label="Harta"></section>
+    <section class="view" id="v-invest" aria-label="Investimet"></section>
+    <section class="view" id="v-community" aria-label="Komuniteti"></section>
+  </main>
+  <nav class="tabbar" id="tabbar" aria-label="Navigimi kryesor"></nav>
+</div>
+<div id="stack"><div class="stack-bd" id="stackBd" data-act="back"></div></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="splash" aria-hidden="true"></div>
+<noscript><p style="padding:24px;font-family:sans-serif">Lagjja ka nevojë për JavaScript për të funksionuar.</p></noscript>
+
+<script>
+"use strict";
+/* ================= Utilities ================= */
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const isDesk=()=>innerWidth>=900;
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtN=n=>Math.round(n).toLocaleString("en-US");
+const compact=n=>n>=1e6?(n/1e6).toFixed(1).replace(/\.0$/,"")+" mln":n>=1e3?Math.round(n/1e3)+"k":String(Math.round(n));
+const eur=n=>"€"+fmtN(n);
+const norm=s=>String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+function hash(s){let h=2166136261;for(const ch of String(s)){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const hue=s=>hash(s||"ti")%360;
+const initials=s=>{const w=String(s||"").trim().split(/\s+/).filter(Boolean);const l=w.filter(x=>x.length>2);return (l.length>=2?l:w).slice(0,2).map(x=>x[0]).join("").toUpperCase()};
+const haptic=(ms=8)=>{try{navigator.vibrate&&navigator.vibrate(ms)}catch(e){}};
+const tone=c=>`--c:var(--${c});--cs:var(--${c}-soft);--ci:var(--${c}-ink)`;
+
+/* ================= Icons ================= */
+const ICONS={
+home:"M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z",
+map:"M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14",
+plus:"M12 5v14M5 12h14",minus:"M5 12h14",
+invest:"M4 20V11M10 20V5M16 20v-8M21 20H3",
+users:"M16 20v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM22 20v-1.5a4 4 0 0 0-3-3.85M16 4.15a3.5 3.5 0 0 1 0 6.7",
+bell:"M6 9a6 6 0 1 1 12 0c0 6 2.5 8 2.5 8h-17S6 15 6 9M10 20.5a2 2 0 0 0 4 0",
+search:"M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4",
+back:"M15 18l-6-6 6-6",chev:"M9 18l6-6-6-6",down:"M6 9l6 6 6-6",x:"M18 6 6 18M6 6l12 12",
+spark:"M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 15.5l.8 1.7 1.7.8-1.7.8-.8 1.7-.8-1.7-1.7-.8 1.7-.8z",
+vote:"M7 11v10M7 11l4-8a2 2 0 0 1 3.4 1.6L13.5 9H19a2 2 0 0 1 2 2.3l-1.3 7.5A2.5 2.5 0 0 1 17.2 21H7M3 11h4v10H3z",
+heart:"M12 20s-7.5-4.6-9.3-9.2A5 5 0 0 1 12 6.5a5 5 0 0 1 9.3 4.3C19.5 15.4 12 20 12 20z",
+comment:"M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.4-4.8A8.5 8.5 0 1 1 21 11.5z",
+share:"M12 3v12M7.5 7.5 12 3l4.5 4.5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6",
+camera:"M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1zM12 17a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z",
+pin:"M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z",
+check:"M5 12.5l4.5 4.5L19 7",
+locate:"M12 19a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM12 14.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM12 2v3M12 19v3M2 12h3M19 12h3",
+compare:"M4 6h11M4 12h16M4 18h7",
+drag:"M9 7l-5 5 5 5M15 7l5 5-5 5",
+doc:"M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8zM14 3v5h5M9 13h6M9 17h4",
+tree:"M12 21v-5M12 3 6.5 10H9l-4 6h14l-4-6h2.5z",
+bus:"M6 17V6a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v11zM6 11h12M6 17v3M18 17v3M9 14h.01M15 14h.01",
+cross:"M9.5 3.5h5v6h6v5h-6v6h-5v-6h-6v-5h6z",
+book:"M5 4.5A1.5 1.5 0 0 1 6.5 3H19v14H6.5A1.5 1.5 0 0 0 5 18.5zM5 18.5A1.5 1.5 0 0 0 6.5 20H19v-3M9 7h6",
+alert:"M12 3.5 2.5 20h19zM12 10v4.5M12 17.5h.01",
+drop:"M12 3s6 6.4 6 11a6 6 0 0 1-12 0c0-4.6 6-11 6-11z",
+bolt:"M13 2 4.5 14H11l-1 8 8.5-12H12z",
+calendar:"M4 6.5A1.5 1.5 0 0 1 5.5 5h13A1.5 1.5 0 0 1 20 6.5v13a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19.5zM4 10h16M8.5 3v4M15.5 3v4",
+user:"M19.5 21a7.5 7.5 0 0 0-15 0M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9z",
+cone:"M10 3h4l5 17H5zM8 10h8M6.6 15h10.8M3 20h18",
+road:"M8 3 4 21M16 3l4 18M12 4v3M12 11v3M12 18v2",
+bulb:"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.8 10.6c.6.5.8 1.3.8 2.1V16h6v-.3c0-.8.2-1.6.8-2.1A6 6 0 0 0 12 3z",
+ball:"M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM5.6 5.6a12 12 0 0 1 0 12.8M18.4 5.6a12 12 0 0 0 0 12.8M3 12h18",
+trash:"M4 7h16M10 11v6M14 11v6M5.5 7l1 13a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1l1-13M9 7V4h6v3",
+sun:"M12 16.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zM12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4",
+send:"M21 3 10.5 13.5M21 3l-6.5 18-4-7.5-7.5-4z",
+download:"M12 3v12M7 10.5l5 5 5-5M5 20h14",
+refresh:"M20 11a8 8 0 0 0-14.3-4.9L4 8M4 3.5V8h4.5M4 13a8 8 0 0 0 14.3 4.9L20 16M20 20.5V16h-4.5",
+clock:"M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7.5V12l3 2",
+};
+const ic=(n,s=22)=>`<svg class="ic" width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${ICONS[n]}"/></svg>`;
+const LOGO=`<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#2448D8"/><g stroke-linejoin="round" stroke-width="3"><path d="M14 17 33 12 35 30 16 36Z" fill="#fff" stroke="#fff"/><path d="M39 13 52 21 50 36 40 31Z" fill="#A6B6F2" stroke="#A6B6F2"/><path d="M19 41 37 35 50 41 45 52 22 52Z" fill="#F2B33D" stroke="#F2B33D"/></g></svg>`;
+
+/* ================= Data (illustrative, per concept) ================= */
+const HOODS=[
+ {id:"dardania",name:"Dardania",x:390,y:700,pop:18500,area:1.2,inv26:820000,inv10:6200000,active:4,done:32,rep:86,res:54,members:1240,green:4.1,schools:3,kinder:2,lines:6,days:12},
+ {id:"ulpiana",name:"Ulpiana",x:250,y:630,pop:14200,area:1.0,inv26:540000,inv10:4100000,active:3,done:25,rep:64,res:47,members:860,green:5.3,schools:2,kinder:2,lines:5,days:10},
+ {id:"qendra",name:"Qendra",x:480,y:400,pop:21000,area:1.6,inv26:1350000,inv10:11800000,active:6,done:48,rep:142,res:101,members:1530,green:3.2,schools:3,kinder:2,lines:11,days:9},
+ {id:"pejton",name:"Pejton",x:510,y:545,pop:9800,area:0.7,inv26:410000,inv10:3600000,active:2,done:19,rep:51,res:40,members:610,green:2.6,schools:1,kinder:1,lines:8,days:8},
+ {id:"arberia",name:"Arbëria",x:310,y:250,pop:16400,area:2.1,inv26:690000,inv10:4900000,active:3,done:22,rep:77,res:41,members:920,green:7.8,schools:2,kinder:1,lines:3,days:15},
+ {id:"kalabria",name:"Kalabria",x:520,y:190,pop:12100,area:1.3,inv26:480000,inv10:3300000,active:2,done:17,rep:58,res:33,members:540,green:3.9,schools:2,kinder:1,lines:4,days:14},
+ {id:"tophane",name:"Tophane",x:730,y:270,pop:8700,area:0.9,inv26:260000,inv10:2100000,active:1,done:12,rep:39,res:22,members:310,green:6.4,schools:1,kinder:0,lines:2,days:18},
+ {id:"mati1",name:"Mati 1",x:205,y:430,pop:10300,area:1.1,inv26:350000,inv10:2700000,active:2,done:14,rep:47,res:30,members:420,green:4.6,schools:1,kinder:1,lines:3,days:13},
+ {id:"velania",name:"Velania",x:775,y:455,pop:15600,area:1.8,inv26:930000,inv10:5200000,active:4,done:21,rep:69,res:38,members:780,green:5.9,schools:2,kinder:1,lines:3,days:16},
+ {id:"lakrishte",name:"Lakrishte",x:640,y:620,pop:11900,area:1.0,inv26:470000,inv10:3500000,active:2,done:16,rep:55,res:37,members:590,green:3.4,schools:1,kinder:1,lines:5,days:11},
+ {id:"kodra",name:"Kodra e Diellit",x:560,y:800,pop:19800,area:1.5,inv26:760000,inv10:5600000,active:3,done:27,rep:81,res:60,members:1100,green:4.8,schools:3,kinder:2,lines:4,days:10},
+ {id:"bregu",name:"Bregu i Diellit",x:790,y:680,pop:17300,area:1.4,inv26:880000,inv10:6000000,active:4,done:29,rep:92,res:63,members:990,green:4.3,schools:2,kinder:2,lines:5,days:11},
+];
+const CATS={rruge:{l:"Rrugë & trotuare",i:"road",c:"blue"},arsim:{l:"Arsim",i:"book",c:"violet"},gjelber:{l:"Gjelbërim",i:"tree",c:"green"},uje:{l:"Ujë & kanalizim",i:"drop",c:"sky"},ndricim:{l:"Ndriçim",i:"bulb",c:"gold"},sport:{l:"Sport",i:"ball",c:"violet"},shendet:{l:"Shëndetësi",i:"cross",c:"rose"}};
+const ST=["Planifikuar","Në tender","Kontraktuar","Në realizim","Përfunduar"], ST_C=["grey","violet","sky","gold","green"];
+const PROJECTS=[
+ {id:"p1",t:"Rehabilitimi i trotuareve",h:"dardania",c:"rruge",y:2026,plan:150000,con:142000,paid:98000,prog:65,st:3,ctr:"Kontraktori A sh.p.k.",d:"Shtrimi i trotuareve me pllaka të reja dhe ulja e bordurave te vendkalimet, që të kalohet lehtë me karrocë."},
+ {id:"p2",t:"Ndriçimi LED i rrugëve të brendshme",h:"dardania",c:"ndricim",y:2026,plan:90000,con:84500,paid:84500,prog:100,st:4,ctr:"Kontraktori B sh.p.k.",d:"Zëvendësimi i 140 llambave të vjetra me ndriçim LED që harxhon më pak rrymë."},
+ {id:"p3",t:"Renovimi i palestrës së shkollës",h:"dardania",c:"arsim",y:2026,plan:210000,con:198000,paid:40000,prog:25,st:3,ctr:"Kontraktori C sh.p.k.",d:"Dysheme e re sportive, izolim termik dhe ndërrim i dritareve të palestrës."},
+ {id:"p4",t:"Këndi i lojërave te blloku B",h:"dardania",c:"gjelber",y:2026,plan:60000,con:0,paid:0,prog:0,st:1,ctr:"Në proces tenderimi",d:"Kënd lojërash për fëmijë 3 deri 12 vjeç, me dysheme të butë dhe ulëse për prindërit."},
+ {id:"p6",t:"Rregullimi i parkingut publik",h:"dardania",c:"rruge",y:2026,plan:180000,con:171000,paid:0,prog:0,st:2,ctr:"Kontraktori D sh.p.k.",d:"Vijëzimi, ndriçimi dhe drenazhimi i parkingut publik pranë tregut të lagjes."},
+ {id:"p13",t:"Fasada dhe rampa e QMF-së",h:"dardania",c:"shendet",y:2026,plan:130000,con:0,paid:0,prog:0,st:0,ctr:"Ende pa kontraktor",d:"Izolimi i fasadës së qendrës shëndetësore dhe rampë e re për qasje pa barriera."},
+ {id:"p14",t:"Rikonstruimi i rrjetit të ujësjellësit",h:"dardania",c:"uje",y:2027,plan:260000,con:0,paid:0,prog:0,st:0,ctr:"Ende pa kontraktor",d:"Ndërrimi i gypave të vjetër të ujit në rrugët e brendshme të lagjes."},
+ {id:"p5",t:"Ndërrimi i rrjetit të kanalizimit",h:"dardania",c:"uje",y:2025,plan:320000,con:305000,paid:305000,prog:100,st:4,ctr:"Kontraktori E sh.p.k.",d:"Ndërrimi i 1.8 km kolektorëve dhe 46 pusetave në pjesën veriore të lagjes."},
+ {id:"p7",t:"Shtigjet e këmbësorëve në park",h:"ulpiana",c:"gjelber",y:2026,plan:75000,con:71000,paid:30000,prog:45,st:3,ctr:"Kontraktori F sh.p.k.",d:"Shtigje të reja me ndriçim të ulët dhe ulëse përgjatë parkut."},
+ {id:"p8",t:"Fusha sportive me bar artificial",h:"kodra",c:"sport",y:2026,plan:130000,con:124000,paid:124000,prog:100,st:4,ctr:"Kontraktori G sh.p.k.",d:"Fushë e re për futboll të vogël, me rrethojë dhe ndriçim."},
+ {id:"p9",t:"Renovimi i ambulancës",h:"qendra",c:"shendet",y:2026,plan:240000,con:232000,paid:110000,prog:50,st:3,ctr:"Kontraktori H sh.p.k.",d:"Ngrohje e re, ndërrim i instalimeve dhe hapësira më të mëdha pritjeje."},
+ {id:"p10",t:"Asfaltimi i rrugës kryesore",h:"bregu",c:"rruge",y:2025,plan:400000,con:388000,paid:350000,prog:90,st:3,ctr:"Kontraktori I sh.p.k.",d:"Asfaltim, kanalizim atmosferik dhe vendkalime të ngritura për këmbësorë."},
+ {id:"p11",t:"Çerdhe e re publike",h:"velania",c:"arsim",y:2026,plan:650000,con:0,paid:0,prog:0,st:1,ctr:"Në proces tenderimi",d:"Çerdhe për 120 fëmijë me oborr të gjelbër."},
+ {id:"p12",t:"Gjelbërimi i bulevardit",h:"pejton",c:"gjelber",y:2026,plan:55000,con:52000,paid:52000,prog:100,st:4,ctr:"Kontraktori J sh.p.k.",d:"Mbjellja e 80 pemëve dhe sistem ujitjeje me pika."},
+];
+const RCATS={rruge:{l:"Rrugë & gropa",i:"road",c:"blue"},ndricim:{l:"Ndriçim",i:"bulb",c:"gold"},mbeturina:{l:"Mbeturina",i:"trash",c:"green"},kanalizim:{l:"Ujë & kanalizim",i:"drop",c:"sky"},gjelber:{l:"Gjelbërim",i:"tree",c:"green"},tjeter:{l:"Tjetër",i:"alert",c:"coral"}};
+const RST=["Raportuar","Verifikuar","Përcjellë te institucioni","Në trajtim","Zgjidhur"];
+const RST_D=["Nga një banor i lagjes","Moderatorët e konfirmuan problemin","Dërguar te shërbimi komunal përgjegjës","Ekipi është në terren","Problemi u mbyll me foto"];
+const REPORTS=[
+ {id:"r4",t:"Puseta pa kapak te vendkalimi",c:"kanalizim",h:null,st:2,n:21,ago:"1 ditë"},
+ {id:"r1",t:"Gropë e thellë në rrugë",c:"rruge",h:null,st:3,n:14,ago:"2 ditë"},
+ {id:"r2",t:"Llamba e rrugës nuk ndizet",c:"ndricim",h:null,st:1,n:6,ago:"5 orë"},
+ {id:"r3",t:"Kontejneri i mbeturinave i dëmtuar",c:"mbeturina",h:null,st:4,n:9,ago:"1 javë"},
+ {id:"r5",t:"Trotuari i bllokuar nga veturat",c:"rruge",h:"ulpiana",st:0,n:3,ago:"30 min"},
+ {id:"r6",t:"Pemë e rrëzuar në park",c:"gjelber",h:"kodra",st:4,n:5,ago:"3 ditë"},
+ {id:"r7",t:"Ujë që rrjedh nga hidranti",c:"kanalizim",h:"qendra",st:3,n:11,ago:"4 ditë"},
+];
+const FREQ=[["rruge",34],["ndricim",21],["mbeturina",18],["kanalizim",15],["tjeter",12]];
+const PCAT={njoftim:{l:"Njoftim",c:"blue"},humbur:{l:"Sende të humbura",c:"gold"},kafshe:{l:"Kafshë të humbura",c:"coral"},vullnet:{l:"Vullnetarizëm",c:"green"},ndihme:{l:"Ndihmë",c:"violet"},ngjarje:{l:"Ngjarje",c:"sky"},infra:{l:"Infrastrukturë",c:"grey"}};
+const POSTS=[
+ {id:"o1",a:"@council",v:1,h:null,s:"lagje",c:"vullnet",ago:"1 orë",likes:48,com:12,text:"Të shtunën në ora 10:00 organizojmë aksion pastrimi te parku i lagjes. Doreza dhe thasë sigurohen, ejani edhe me fëmijët."},
+ {id:"o2",a:"Arta K.",h:null,s:"lagje",c:"humbur",ago:"3 orë",likes:15,com:4,text:"Gjeta një çantë shpine me libra shkollorë afër stacionit të autobusit. E kam në shtëpi, shkruani nëse është e juaja."},
+ {id:"o3",a:"Blerim H.",h:null,s:"lagje",c:"infra",ago:"5 orë",likes:22,com:9,text:"A e di dikush kur përfundojnë punimet në trotuare? Me karrocë fëmijësh kalohet me vështirësi."},
+ {id:"o4",a:"Drita M.",h:null,s:"lagje",c:"kafshe",ago:"8 orë",likes:31,com:7,text:"Ka humbur maçoku ynë gri me qafore të kuqe, rreth rrugës së shkollës. Nëse e shihni, ju lutem më lajmëroni."},
+ {id:"o5",a:"Vjosa R.",h:null,s:"lagje",c:"ndihme",ago:"1 ditë",likes:40,com:15,text:"Kërkoj vullnetarë për të ndihmuar një fqinje të moshuar me blerjet, dy herë në javë."},
+ {id:"o6",a:"Shërbimi i Transportit",v:1,h:"qendra",s:"qytet",c:"njoftim",ago:"2 orë",likes:120,com:34,text:"Nga e hëna, linja 4 ndryshon përkohësisht itinerarin për shkak të punimeve. Stacionet alternative janë shënuar në hartë."},
+ {id:"o7",a:"Leon S.",h:"pejton",s:"qytet",c:"ngjarje",ago:"6 orë",likes:57,com:18,text:"Tregu i fundvitit hapet të premten në qendër. Kush po merr pjesë me tavolinë si zejtar?"},
+ {id:"o8",a:"Era B.",h:"velania",s:"qytet",c:"infra",ago:"1 ditë",likes:88,com:41,text:"Një shteg biçikletash drejt qendrës do t'i ndihmonte shumë studentët. A ka plan komuna për këtë?"},
+];
+const PROPS=[
+ {id:"q1",t:"Kënd lojërash me dysheme të butë te blloku C",d:"Hapësira e lirë pranë shkollës përdoret si parking. Propozojmë ta kthejmë në kënd lojërash.",pro:312,con:41,days:12,by:"Arta K."},
+ {id:"q2",t:"Shteg biçikletash drejt qendrës",d:"Një shteg i ndarë nga trafiku, 2.4 km, që lidh lagjen me qendrën dhe universitetin.",pro:488,con:120,days:20,by:"Era B."},
+ {id:"q3",t:"Çezma me ujë të pijshëm në parqe",d:"Dy çezma në parkun e lagjes dhe një te fusha sportive.",pro:205,con:18,days:5,by:"Këshilli i Lagjes"},
+ {id:"q4",t:"Parkim vetëm për banorët gjatë natës",d:"Nga ora 20:00 deri në 07:00, me leje falas për banorët e lagjes.",pro:260,con:244,days:9,by:"Blerim H."},
+];
+const NOTIFS=[
+ {id:"n1",k:"uje",t:"Ndërprerje e ujit sot",d:"Nga ora 09:00 deri në 14:00 në pjesën veriore të lagjes, për shkak të riparimit të gypit.",when:"Sot, 07:30",g:"Sot",short:"09:00–14:00, pjesa veriore e lagjes"},
+ {id:"n2",k:"rryme",t:"Ndërprerje e planifikuar e rrymës",d:"Nesër nga ora 10:00 deri në 12:00 te blloqet A dhe B.",when:"Sot, 06:10",g:"Sot",short:"Nesër 10:00–12:00, blloqet A dhe B"},
+ {id:"n3",k:"punime",t:"Punime në trotuare",d:"Rehabilitimi i trotuareve vazhdon këtë javë. Kaloni me kujdes.",when:"Dje",g:"Këtë javë",ref:"p1"},
+ {id:"n4",k:"ngjarje",t:"Aksion pastrimi të shtunën",d:"Ora 10:00 te parku i lagjes. Doreza dhe thasë sigurohen.",when:"2 ditë më parë",g:"Këtë javë"},
+ {id:"n5",k:"projekt",t:"Projekti përfundoi",d:"Ndriçimi LED i rrugëve të brendshme përfundoi dhe u pranua teknikisht.",when:"5 ditë më parë",g:"Këtë javë",ref:"p2"},
+];
+const NK={uje:{i:"drop",c:"sky"},rryme:{i:"bolt",c:"gold"},punime:{i:"cone",c:"coral"},ngjarje:{i:"calendar",c:"green"},projekt:{i:"check",c:"blue"}};
+const LAYERS=[{id:"investime",l:"Investimet",i:"invest",c:"gold"},{id:"probleme",l:"Problemet",i:"alert",c:"coral"},{id:"arsim",l:"Arsimi",i:"book",c:"violet"},{id:"shendet",l:"Shëndetësia",i:"cross",c:"rose"},{id:"gjelber",l:"Gjelbërimi",i:"tree",c:"green"},{id:"transport",l:"Transporti",i:"bus",c:"sky"},{id:"sport",l:"Sporti",i:"ball",c:"blue"}];
+const METRICS={
+ inv:{l:"Investime për banor",f:h=>h.inv10/h.pop,fmt:v=>"€"+Math.round(v),hint:"Investimet e 10 viteve të fundit, të ndara me numrin e banorëve. Projektet që u shërbejnë disa lagjeve ndahen sipas popullsisë."},
+ green:{l:"Hapësira të gjelbra",f:h=>h.green,fmt:v=>v.toFixed(1)+" m²",hint:"Metra katrorë hapësirë e gjelbër publike për çdo banor."},
+ edu:{l:"Shkolla dhe çerdhe",f:h=>(h.schools+h.kinder)/h.pop*10000,fmt:v=>v.toFixed(1),hint:"Numri i shkollave dhe çerdheve publike për 10,000 banorë."},
+ transit:{l:"Transporti publik",f:h=>h.lines,fmt:v=>v+" linja",hint:"Linjat e autobusit urban që kalojnë nëpër lagje."},
+ open:{l:"Probleme të hapura",f:h=>(h.rep-h.res)/h.pop*1000,fmt:v=>v.toFixed(1),asc:true,hint:"Probleme të pazgjidhura për 1,000 banorë. Më pak është më mirë, prandaj renditja fillon nga më e ulëta."},
+};
+const AIQ=["Sa është investuar në lagjen time që nga viti 2018?","Cilat projekte janë planifikuar, por ende nuk janë realizuar?","Çfarë investimesh janë bërë në shkollat e lagjes sime?","Ku është parku më i afërt për fëmijë?"];
+
+/* ================= State ================= */
+const KEY="lagjja.v1";
+const DEF={onboarded:false,name:"",hood:"dardania",theme:"auto",push:false,liked:{},votes:{},confirms:{},follows:{},read:{},myReports:[],posts:[],props:[],comments:{}};
+const S=Object.assign({},DEF,(()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}})());
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+const hood=(id=S.hood)=>HOODS.find(h=>h.id===id)||HOODS[0];
+const hidx=id=>HOODS.findIndex(h=>h.id===id);
+const hoodName=id=>hood(id||S.hood).name;
+const proj=id=>PROJECTS.find(p=>p.id===id);
+const allReports=()=>[...S.myReports,...REPORTS];
+const allPosts=()=>[...S.posts,...POSTS];
+const allProps=()=>[...S.props,...PROPS];
+const author=p=>p.a==="@council"?"Këshilli i Lagjes "+hoodName(p.h):p.a;
+const SER={};
+function series(h){if(SER[h.id])return SER[h.id];const r=rng(hash(h.id));const w=[];for(let i=0;i<9;i++)w.push(.55+r()*.9+i*.07);const s=w.reduce((a,b)=>a+b,0),rest=h.inv10-h.inv26;return SER[h.id]=[...w.map(v=>Math.round(rest*v/s/1000)*1000),h.inv26]}
+
+/* ================= Geometry: neighbourhood mosaic (Voronoi) ================= */
+const OUTLINE=[[130,300],[250,150],[470,85],[700,115],[865,245],[915,470],[855,705],[705,870],[470,920],[255,865],[115,690],[80,480]];
+function clipHalf(p,a,b,c){const o=[];for(let i=0;i<p.length;i++){const P=p[i],Q=p[(i+1)%p.length],fp=a*P[0]+b*P[1]-c,fq=a*Q[0]+b*Q[1]-c;if(fp<=0)o.push(P);if((fp<0&&fq>0)||(fp>0&&fq<0)){const t=fp/(fp-fq);o.push([P[0]+t*(Q[0]-P[0]),P[1]+t*(Q[1]-P[1])])}}return o}
+function dedupe(p){return p.filter((q,i)=>{const n=p[(i+1)%p.length];return Math.hypot(q[0]-n[0],q[1]-n[1])>.5})}
+const f1=p=>p[0].toFixed(1)+" "+p[1].toFixed(1);
+function rpath(p,r){const n=p.length;let d="";for(let i=0;i<n;i++){const a=p[(i-1+n)%n],v=p[i],b=p[(i+1)%n];const d1=Math.hypot(a[0]-v[0],a[1]-v[1]),d2=Math.hypot(b[0]-v[0],b[1]-v[1]);const r1=Math.min(r,d1/2),r2=Math.min(r,d2/2);const A=[v[0]+(a[0]-v[0])*r1/d1,v[1]+(a[1]-v[1])*r1/d1],B=[v[0]+(b[0]-v[0])*r2/d2,v[1]+(b[1]-v[1])*r2/d2];d+=(i?"L":"M")+f1(A)+"Q"+f1(v)+" "+f1(B)}return d+"Z"}
+function centroid(p){let a=0,x=0,y=0;for(let i=0;i<p.length;i++){const[x0,y0]=p[i],[x1,y1]=p[(i+1)%p.length],f=x0*y1-x1*y0;a+=f;x+=(x0+x1)*f;y+=(y0+y1)*f}a*=.5;return[x/(6*a),y/(6*a)]}
+function inPoly(pt,p){let c=false;for(let i=0,j=p.length-1;i<p.length;j=i++){const[xi,yi]=p[i],[xj,yj]=p[j];if((yi>pt[1])!==(yj>pt[1])&&pt[0]<(xj-xi)*(pt[1]-yi)/(yj-yi)+xi)c=!c}return c}
+function segD(p,a,b){const dx=b[0]-a[0],dy=b[1]-a[1],t=Math.max(0,Math.min(1,((p[0]-a[0])*dx+(p[1]-a[1])*dy)/(dx*dx+dy*dy||1)));return Math.hypot(p[0]-a[0]-t*dx,p[1]-a[1]-t*dy)}
+function edgeDist(p,poly){let m=1e9;for(let i=0;i<poly.length;i++)m=Math.min(m,segD(p,poly[i],poly[(i+1)%poly.length]));return m}
+let CELLS=[],CPATH=[],CENT=[];const TAKEN=[];
+function randIn(i,r,m=30,track=true){const p=CELLS[i],c=CENT[i],xs=p.map(q=>q[0]),ys=p.map(q=>q[1]);const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);for(let t=0;t<500;t++){const pt=[x0+r()*(x1-x0),y0+r()*(y1-y0)];if(!inPoly(pt,p)||edgeDist(pt,p)<m)continue;if(Math.abs(pt[0]-c[0])<70&&pt[1]-c[1]>-24&&pt[1]-c[1]<64)continue;if(t<380&&TAKEN.some(q=>Math.hypot(q[0]-pt[0],q[1]-pt[1])<30))continue;if(track)TAKEN.push(pt);return pt}return[c[0]+(r()-.5)*60,c[1]-40-r()*20]}
+let STATIC_POIS=[];
+function geom(){
+  CELLS=HOODS.map((h,i)=>{let p=OUTLINE.slice();HOODS.forEach((g,j)=>{if(i===j)return;const a=g.x-h.x,b=g.y-h.y;p=clipHalf(p,a,b,a*(g.x+h.x)/2+b*(g.y+h.y)/2)});return dedupe(p)});
+  CPATH=CELLS.map(p=>rpath(p,24));CENT=CELLS.map(centroid);
+  PROJECTS.forEach(p=>{const pt=randIn(hidx(p.h),rng(hash(p.id)));p.mx=pt[0];p.my=pt[1]});
+  const out=[];
+  HOODS.forEach((h,i)=>{const r=rng(hash(h.id+"poi"));const add=(layer,name,sub)=>{const pt=randIn(i,r);out.push({id:layer+"-"+out.length,layer,h:h.id,name,sub,x:pt[0],y:pt[1]})};
+    for(let k=0;k<h.schools;k++)add("arsim",k===0?"Shkolla fillore e lagjes":"Shkolla e mesme e ulët","Arsim publik parauniversitar");
+    for(let k=0;k<h.kinder;k++)add("arsim","Çerdhja publike","Fëmijë 0 deri 6 vjeç");
+    if(i%3!==2)add("shendet",h.pop>15000?"QMF "+h.name:"Ambulanca e lagjes","Kujdesi shëndetësor parësor");
+    add("gjelber","Parku i lagjes","Hapësirë e gjelbër publike");
+    if(h.green>5)add("gjelber","Hapësirë rekreative","Shtigje dhe ulëse");
+    const st=Math.min(3,Math.ceil(h.lines/3));for(let k=0;k<st;k++)add("transport","Stacioni i autobusit","Linjat "+(1+(hash(h.id+k)%6))+" dhe "+(7+(hash(k+h.id)%5)));
+    add("sport",h.schools>2?"Salla sportive":"Fusha sportive","Hapësirë publike për sport");
+  });
+  STATIC_POIS=out;
+}
+const RPOS={};
+function reportPos(r){const hid=r.h||S.hood,k=r.id+hid;if(!RPOS[k])RPOS[k]=randIn(hidx(hid),rng(hash(k)),30,false);return RPOS[k]}
+function mosaic({hl=null,cls="",labels=false,pick=false,delays=false,dot=false,vb="55 60 890 880",fs=34}={}){
+  return `<svg class="mosaic ${cls}" viewBox="${vb}" ${pick?'role="group" aria-label="Harta e lagjeve"':'aria-hidden="true"'}>${HOODS.map((h,i)=>`<path class="cell t${i%6+1} ${h.id===hl?"me":""}" d="${CPATH[i]}" style="--d:${delays?Math.round(Math.hypot(h.x-500,h.y-500)*1.25):0}ms" ${pick?`data-hood="${h.id}" role="button" tabindex="0" aria-label="${h.name}"`:""}/>`).join("")}${labels?HOODS.map((h,i)=>{const w=h.name.split(" "),L=w.length>2?[w.slice(0,2).join(" "),w.slice(2).join(" ")]:[h.name];return `<text class="mlbl ${h.id===hl?"me":""}" data-lbl="${h.id}" x="${CENT[i][0]}" y="${CENT[i][1]}" font-size="${fs}" text-anchor="middle" dominant-baseline="middle">${L.map((l,k)=>`<tspan x="${CENT[i][0]}" dy="${k?fs*1.1:-(L.length-1)*fs*.55}">${l}</tspan>`).join("")}</text>`}).join(""):""}${dot&&hl?`<circle class="me-pulse" cx="${hood(hl).x}" cy="${hood(hl).y}" r="16"/><circle class="me-dot" cx="${hood(hl).x}" cy="${hood(hl).y}" r="16"/>`:""}</svg>`;
+}
+function shapeSVG(i){const p=CELLS[i],xs=p.map(q=>q[0]),ys=p.map(q=>q[1]),x0=Math.min(...xs),y0=Math.min(...ys),w=Math.max(...xs)-x0,h=Math.max(...ys)-y0,s=Math.max(w,h);return `<svg class="hshape" viewBox="${x0-(s-w)/2-8} ${y0-(s-h)/2-8} ${s+16} ${s+16}" aria-hidden="true"><path d="${CPATH[i]}"/></svg>`}
+
+/* ================= Overlay manager (screens + sheets, Android back) ================= */
+const OV=[];let skipPop=0,HIST=true,replaceNext=false;
+function pushOV(o){OV.push(o);try{if(replaceNext){replaceNext=false;history.replaceState({ov:OV.length},"")}else history.pushState({ov:OV.length},"")}catch(e){HIST=false}syncStack()}
+function closeTop(){const o=OV.pop();if(!o)return;o.close();syncStack();if(HIST){skipPop++;try{history.back()}catch(e){skipPop--}}}
+function closeAll(){const n=OV.length;if(!n)return;while(OV.length)OV.pop().close();syncStack();if(HIST){skipPop++;try{history.go(-n)}catch(e){skipPop--}}}
+function swapTop(){const o=OV.pop();if(o){o.close();replaceNext=true}syncStack()}
+addEventListener("popstate",()=>{if(skipPop>0){skipPop--;return}const o=OV.pop();if(o){o.close();syncStack()}});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&OV.length)closeTop()});
+function syncStack(){const sc=OV.filter(o=>o.type==="screen");$("#main").classList.toggle("behind",sc.length>0);sc.forEach((o,i)=>{o.el.style.zIndex=2+i*2;o.el.classList.toggle("behind",i<sc.length-1)});const bd=$("#stackBd");bd.classList.toggle("on",sc.length>0);bd.style.zIndex=sc.length*2;document.body.classList.toggle("reporting",OV.some(o=>o.report))}
+function openScreen({title,body="",right="",foot="",cls=""}){
+  const el=document.createElement("section");el.className="screen "+cls;el.setAttribute("role","dialog");el.setAttribute("aria-label",title);
+  el.innerHTML=`<header class="sbar"><button class="ibtn ghost" data-act="back" aria-label="Kthehu">${ic("back")}</button><div class="sbar-title">${title}</div><div class="sbar-r">${right}</div></header><div class="sbody animate">${body}</div>${foot?`<div class="sfoot">${foot}</div>`:""}`;
+  $("#stack").appendChild(el);
+  const o={type:"screen",el,close(){el.classList.remove("on");el.style.transform="";setTimeout(()=>el.remove(),460)}};
+  pushOV(o);requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add("on")));
+  const sb=$(".sbody",el);sb.addEventListener("scroll",()=>el.classList.toggle("scrolled",sb.scrollTop>4),{passive:true});
+  swipeBack(el);haptic(5);return el;
+}
+function swipeBack(el){let x0=null,y0=0,dx=0,drag=false,t0=0;
+  el.addEventListener("touchstart",e=>{if(isDesk())return;const t=e.touches[0];if(t.clientX>26){x0=null;return}x0=t.clientX;y0=t.clientY;dx=0;drag=false;t0=performance.now()},{passive:true});
+  el.addEventListener("touchmove",e=>{if(x0==null)return;const t=e.touches[0],d=t.clientX-x0;if(!drag){if(Math.abs(t.clientY-y0)>Math.abs(d)){x0=null;return}if(d>8){drag=true;el.style.transition="none"}else return}e.preventDefault();dx=Math.max(0,d);el.style.transform=`translateX(${dx}px)`},{passive:false});
+  el.addEventListener("touchend",()=>{if(x0==null)return;el.style.transition="";if(drag){const v=dx/(performance.now()-t0);if(dx>innerWidth*.33||v>.5){el.style.transform="translateX(100%)";closeTop()}else el.style.transform=""}x0=null})}
+function openSheet(html,{report=false}={}){
+  const top=OV[OV.length-1];if(top&&top.type==="sheet"){setSheet(html);return top.el}
+  const el=document.createElement("div");el.className="sheet-layer";
+  el.innerHTML=`<div class="sheet-bd" data-act="back"></div><div class="sheet" role="dialog" aria-modal="true"><div class="grab"></div><div class="sheet-body">${html}</div></div>`;
+  document.body.appendChild(el);
+  const o={type:"sheet",el,report,close(){el.classList.remove("on");setTimeout(()=>el.remove(),460)}};
+  pushOV(o);requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add("on")));sheetDrag(el);haptic(5);return el;
+}
+function setSheet(html){const o=OV[OV.length-1];if(!o||o.type!=="sheet")return;const b=$(".sheet-body",o.el);b.innerHTML=`<div class="step-in">${html}</div>`;b.scrollTop=0}
+function sheetDrag(layer){const sh=$(".sheet",layer),body=$(".sheet-body",layer);let y0=null,x0=0,dy=0,t0=0,drag=false;
+  sh.addEventListener("touchstart",e=>{if(isDesk())return;const t=e.touches[0],g=!!e.target.closest(".grab");if(!g&&(body.scrollTop>0||e.target.closest("input,textarea,.chips,.ba"))){y0=null;return}y0=t.clientY;x0=t.clientX;dy=0;drag=false;t0=performance.now()},{passive:true});
+  sh.addEventListener("touchmove",e=>{if(y0==null)return;const t=e.touches[0],d=t.clientY-y0;if(!drag){if(d>7&&d>Math.abs(t.clientX-x0)){drag=true;sh.classList.add("drag")}else if(d<-3||Math.abs(t.clientX-x0)>10){y0=null;return}else return}e.preventDefault();dy=Math.max(0,d);sh.style.transform=`translateY(${dy}px)`},{passive:false});
+  sh.addEventListener("touchend",()=>{if(y0==null)return;if(drag){const v=dy/(performance.now()-t0);sh.classList.remove("drag");if(dy>110||(v>.6&&dy>40)){sh.style.transform="translateY(105%)";closeTop()}else sh.style.transform=""}y0=null;drag=false})}
+function toast(msg,icon="check"){const t=document.createElement("div");t.className="toast";t.innerHTML=`${ic(icon,18)}<span>${msg}</span>`;$("#toasts").appendChild(t);setTimeout(()=>{t.classList.add("out");setTimeout(()=>t.remove(),260)},2600)}
+
+/* ================= Small builders ================= */
+const stPill=st=>`<span class="pill" style="${tone(ST_C[st])}">${ST[st]}</span>`;
+const greeting=()=>{const h=new Date().getHours();return h<11?"Mirëmëngjes":h<18?"Mirëdita":"Mirëmbrëma"};
+function ring(frac,size=66,sw=7){const r=(size-sw)/2,c=2*Math.PI*r;return `<svg class="ring" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" aria-hidden="true"><circle class="ring-bg" cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke-width="${sw}"/><circle class="ring-fg" cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="var(--green)" stroke-width="${sw}" stroke-linecap="round" stroke-dasharray="${c.toFixed(2)}" stroke-dashoffset="${(c*(1-frac)).toFixed(2)}" style="--c:${c.toFixed(2)}" transform="rotate(-90 ${size/2} ${size/2})"/><text x="50%" y="52%" text-anchor="middle" dominant-baseline="middle">${Math.round(frac*100)}%</text></svg>`}
+function avatar(name,cls="",official=false){const ini=initials(name);return `<span class="avatar ${cls} ${official?"official":""}" style="--h:${hue(name)}">${ini||ic("user",18)}</span>`}
+function seg(name,opts,cur){const i=Math.max(0,opts.findIndex(o=>o[0]===cur));return `<div class="seg" data-seg="${name}" style="--n:${opts.length};--i:${i}" role="tablist"><span class="seg-pill"></span>${opts.map(([k,l])=>`<button role="tab" aria-selected="${k===cur}" class="${k===cur?"on":""}" data-act="${name}:${k}">${l}</button>`).join("")}</div>`}
+function segSet(el,k){const s=el.closest(".seg");const bs=$$("button",s);const i=bs.findIndex(b=>b.dataset.act.endsWith(":"+k));s.style.setProperty("--i",i);bs.forEach((b,j)=>{b.classList.toggle("on",j===i);b.setAttribute("aria-selected",j===i)})}
+function countUps(root){$$("[data-count]",root).forEach(el=>{const to=+el.dataset.count,pre=el.dataset.pre||"";if(RM){el.textContent=pre+fmtN(to);return}const t0=performance.now(),D=1150;const step=now=>{const p=Math.min(1,(now-t0)/D),e=1-Math.pow(1-p,3);el.textContent=pre+fmtN(to*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)})}
+function burst(el,color="var(--coral)"){if(RM)return;const r=el.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;for(let i=0;i<8;i++){const d=document.createElement("i");d.className="dotfx";d.style.cssText=`left:${cx-3.5}px;top:${cy-3.5}px;background:${color}`;document.body.appendChild(d);const a=i/8*Math.PI*2;d.animate([{transform:"translate(0,0) scale(1)",opacity:1},{transform:`translate(${Math.cos(a)*26}px,${Math.sin(a)*26}px) scale(.3)`,opacity:0}],{duration:520,easing:"cubic-bezier(.2,.8,.2,1)"}).onfinish=()=>d.remove()}}
+function confetti(x,y){if(RM)return;const cols=["#2448D8","#F2B33D","#1E9E6A","#EF5B36","#2BA3E8","#7357F6"];for(let i=0;i<30;i++){const d=document.createElement("i");d.className="conf";d.style.cssText=`left:${x}px;top:${y}px;background:${cols[i%6]}`;document.body.appendChild(d);const a=Math.random()*Math.PI*2,v=80+Math.random()*150,dx=Math.cos(a)*v,dy=Math.sin(a)*v-90;d.animate([{transform:"translate(-50%,-50%) rotate(0)",opacity:1},{transform:`translate(calc(-50% + ${dx}px),calc(-50% + ${dy+180}px)) rotate(${Math.random()*720}deg)`,opacity:0}],{duration:1100+Math.random()*600,easing:"cubic-bezier(.2,.7,.4,1)"}).onfinish=()=>d.remove()}}
+
+/* ================= Home ================= */
+function projCard(p,showHood){const c=CATS[p.c];return `<button class="card pcard" data-act="project:${p.id}"><div class="pcard-top"><span class="cat-ic" style="${tone(c.c)}">${ic(c.i,19)}</span>${stPill(p.st)}</div><h3>${p.t}</h3>${showHood?`<span class="where">${hoodName(p.h)}</span>`:""}<div class="prog" aria-label="Realizimi ${p.prog}%"><i style="--p:${p.prog/100}"></i></div><div class="pcard-f"><span>Realizimi ${p.prog}%</span><b>€${compact(p.con||p.plan)}</b></div></button>`}
+function postCard(p,i=0){const liked=!!S.liked[p.id],n=p.likes+(liked?1:0),com=p.com+((S.comments[p.id]||[]).length),name=author(p);return `<article class="card post ${p.fresh?"new":""}" style="--i:${i}"><header>${avatar(name,"",!!p.v)}<div><b>${esc(name)}${p.v?`<span class="verified" title="Profil zyrtar i verifikuar">${ic("check",11)}</span>`:""}</b><small>${hoodName(p.h)}, ${p.ago}</small></div></header><span class="tag ptag" style="${tone(PCAT[p.c].c)}">${PCAT[p.c].l}</span><p>${esc(p.text)}</p><footer><button class="act-like ${liked?"on":""}" data-act="like:${p.id}" aria-pressed="${liked}" aria-label="Pëlqe">${ic("heart",20)}<span>${n}</span></button><button data-act="comments:${p.id}" aria-label="Komentet">${ic("comment",20)}<span data-cc="${p.id}">${com}</span></button><button data-act="sharepost:${p.id}" aria-label="Shpërndaje">${ic("share",20)}</button></footer></article>`}
+function hoodProjects(id){const own=PROJECTS.filter(p=>p.h===id).sort((a,b)=>(a.st===3?-1:0)-(b.st===3?-1:0)||b.st-a.st);if(own.length>=3)return own.map(p=>[p,false]);return [...own.map(p=>[p,false]),...PROJECTS.filter(p=>p.h!==id&&p.st===3).slice(0,4-own.length).map(p=>[p,true])]}
+function renderHome(anim=false){
+  const v=$("#v-home"),h=hood(),st=v.scrollTop,ser=series(h),max=Math.max(...ser),unread=NOTIFS.filter(n=>!S.read[n.id]).length;
+  const al=NOTIFS.find(n=>!S.read[n.id]&&(n.k==="uje"||n.k==="rryme"));
+  const posts=allPosts().filter(p=>p.s==="lagje"&&(p.h||S.hood)===S.hood).slice(0,2);
+  v.innerHTML=`
+  <header class="vbar"><div class="vbar-l"><button data-act="profile" aria-label="Profili">${avatar(S.name,"sm")}</button></div><div class="vbar-title">${h.name}</div><div class="vbar-r"><button class="ibtn" data-act="notifs" aria-label="Njoftimet, ${unread} të palexuara">${ic("bell",21)}${unread?`<span class="badge">${unread}</span>`:""}</button></div></header>
+  <div class="vwrap">
+   <section class="hero">
+    <button class="hero-map" data-act="tab:map" aria-label="Hap hartën e lagjeve">${mosaic({hl:h.id,dot:true})}</button>
+    <div><p class="greet">${greeting()}${S.name?", "+esc(S.name.split(" ")[0]):""}</p><h1 class="hero-name">${h.name}</h1><button class="hood-switch" data-act="hoodpick">${fmtN(h.pop)} banorë, ${h.area} km²${ic("down",16)}</button></div>
+   </section>
+   ${al?`<button class="alert ${anim?"in":""}" data-act="notifs"><span class="alert-ic">${ic(NK[al.k].i,20)}</span><span><b>${al.t}</b><small>${al.short}</small></span>${ic("chev",18)}</button>`:""}
+   <div class="quick">
+    ${[["report","alert","coral","Raporto problem"],["proposals","bulb","violet","Propozime"],["compare","compare","sky","Krahaso lagjet"],["ai","spark","blue","Pyet asistentin"],["reports","clock","green","Raportimet"]].map(([a,i,c,l])=>`<button class="qa" data-act="${a}" style="${tone(c)}"><span>${ic(i,24)}</span>${l}</button>`).join("")}
+   </div>
+   <div class="home-grid">
+    <div class="col">
+     <button class="card inv-card" data-act="tab:invest">
+      <div class="inv-top"><span class="tag" style="${tone("gold")}">${ic("invest",15)}Investime publike</span><span class="muted" style="font-size:13px">2026</span></div>
+      <div class="big" data-count="${h.inv26}" data-pre="€">${eur(h.inv26)}</div>
+      <div class="spark" aria-hidden="true">${ser.map((x,i)=>`<i style="--h:${(x/max).toFixed(3)};--i:${i}" class="${i===9?"now":""}"></i>`).join("")}</div>
+      <div class="spark-x"><span>2017</span><span>€${compact(h.inv10)} në 10 vite</span><span>2026</span></div>
+     </button>
+     <div class="card stats3"><div><b data-count="${h.active}">${h.active}</b><span>Projekte aktive</span></div><div><b data-count="${h.done}">${h.done}</b><span>Të përfunduara</span></div><div><b data-count="${h.members}">${fmtN(h.members)}</b><span>Anëtarë</span></div></div>
+     <button class="card prob-card" data-act="reports">${ring(h.res/h.rep)}<div><b><span data-count="${h.res}">${h.res}</span> nga ${h.rep}</b> probleme të zgjidhura<small>Koha mesatare e zgjidhjes: ${h.days} ditë</small></div>${ic("chev",18)}</button>
+    </div>
+    <div class="col">
+     <div class="sec"><h2>Projektet në lagje</h2><button data-act="tab:invest">Të gjitha</button></div>
+     <div class="hscroll">${hoodProjects(h.id).map(([p,o])=>projCard(p,o)).join("")}</div>
+     <div class="sec"><h2>Nga fqinjët</h2><button data-act="tab:community">Komuniteti</button></div>
+     ${posts.map((p,i)=>postCard(p,i)).join("")}
+    </div>
+   </div>
+   <p class="foot">Shifrat në këtë prototip janë ilustruese, sipas konceptit. Në versionin e plotë vijnë nga buxheti i Komunës, e-Prokurimi dhe raportet financiare.</p>
+  </div>`;
+  v.classList.toggle("animate",anim);if(anim)countUps(v);v.scrollTop=st;
+}
+
+/* ================= Investments ================= */
+const I={hood:null,year:"all",cat:"all",st:"all"};
+function renderInvest(anim=true){
+  const v=$("#v-invest"),h=hood(I.hood||S.hood),ser=series(h),max=Math.max(...ser),st=v.scrollTop;
+  const base=PROJECTS.filter(p=>p.h===h.id&&(I.year==="all"||p.y==I.year));
+  const fl=base.filter(p=>I.cat==="all"||p.c===I.cat);
+  const list=fl.filter(p=>I.st==="all"||p.st==I.st);
+  const F={plan:0,con:0,paid:0,real:0};fl.forEach(p=>{F.plan+=p.plan;F.con+=p.con;F.paid+=p.paid;F.real+=p.con*p.prog/100});
+  const yr=I.year==="all"?"të gjitha vitet":I.year;
+  const fn=[["Buxheti i planifikuar",F.plan,"grey"],["Vlera e kontratave",F.con,"sky"],["Shuma e paguar",F.paid,"blue"],["Realizimi fizik (vlerë)",F.real,"green"]];
+  v.innerHTML=`
+  <header class="vbar"><div class="vbar-l"></div><div class="vbar-title">Investimet</div><div class="vbar-r"></div></header>
+  <div class="vwrap">
+   <h1 class="ltitle">Investimet</h1>
+   <button class="hood-chip" data-act="hoodpick:invest">${ic("pin",17)}${h.name}${ic("down",15)}</button>
+   <div class="inv-grid">
+    <div class="card chart-card">
+     <div class="cc-top"><div><small>Investime të planifikuara, 2017–2026</small><div class="big">€${compact(h.inv10)}</div></div><div class="pcap"><small>Për banor</small><b>€${fmtN(h.inv10/h.pop)}</b></div></div>
+     <div class="bars ${I.year!=="all"?"sel":""}">${ser.map((x,i)=>`<button class="bar ${I.year==2017+i?"on":""}" data-act="ybar:${2017+i}" style="--h:${(x/max).toFixed(3)};--i:${i}" aria-label="${2017+i}: ${eur(x)}"><span class="tip">€${compact(x)}</span><i></i></button>`).join("")}</div>
+     <div class="bars-x">${ser.map((_,i)=>`<span>${String(2017+i).slice(2)}</span>`).join("")}</div>
+    </div>
+    <div class="card funnel">
+     <h3>Nga plani te realizimi</h3><p>${fl.length} projekte, ${yr}${I.cat!=="all"?", "+CATS[I.cat].l.toLowerCase():""}</p>
+     ${F.plan?fn.map(([l,val,c],i)=>`<div class="fn-row"><span>${l}</span><b>${eur(val)}</b><div class="fn-bar"><i style="--w:${(val/F.plan).toFixed(3)};--c:var(--${c});--i:${i}"></i></div></div>`).join(""):`<p style="margin:0 0 12px;color:var(--ink-2)">Nuk ka projekte të listuara për këtë zgjedhje.</p>`}
+    </div>
+   </div>
+   <div class="filters">
+    <div class="chips">${[["all","Të gjitha vitet"],["2027","2027"],["2026","2026"],["2025","2025"]].map(([k,l])=>`<button class="chip ${String(I.year)===k?"on":""}" data-act="year:${k}">${l}</button>`).join("")}</div>
+    <div class="chips"><button class="chip ${I.cat==="all"?"on":""}" data-act="icat:all">Të gjitha kategoritë</button>${Object.entries(CATS).map(([k,c])=>`<button class="chip ${I.cat===k?"on":""}" data-act="icat:${k}">${ic(c.i,15)}${c.l}</button>`).join("")}</div>
+    <div class="chips"><button class="chip ${I.st==="all"?"on":""}" data-act="ist:all">Çdo status</button>${ST.map((s,i)=>`<button class="chip ${String(I.st)===String(i)?"on":""}" data-act="ist:${i}">${s}</button>`).join("")}</div>
+   </div>
+   <div class="plist">${list.length?list.map(prow).join(""):`<div class="card empty">${ic("doc",28)}<p>Nuk ka projekte me këto filtra${I.year!=="all"&&I.year<2025?`. Të dhënat për ${I.year} do të importohen nga raportet vjetore financiare`:""}.</p><button class="btn ghost sm" data-act="clearf">Pastro filtrat</button></div>`}</div>
+   <p class="foot">Dallojmë buxhetin e planifikuar, vlerën e kontratës, shumën e paguar dhe realizimin fizik, sepse rrallë janë të njëjta.</p>
+  </div>`;
+  v.classList.toggle("animate",anim);v.scrollTop=st;
+}
+function prow(p){const c=CATS[p.c];return `<button class="card prow" data-act="project:${p.id}"><div class="prow-top"><span class="cat-ic" style="${tone(c.c)}">${ic(c.i,19)}</span><div><h3>${p.t}</h3><small>${c.l}, ${p.y}</small></div>${stPill(p.st)}</div><div class="nest" aria-hidden="true"><i class="n-con" style="width:${(p.con/p.plan*100).toFixed(1)}%"></i><i style="width:${(p.paid/p.plan*100).toFixed(1)}%"></i></div><div class="legend"><span>Buxheti <b>${eur(p.plan)}</b></span><span><i class="l"></i>Kontrata ${p.con?eur(p.con):"ende jo"}</span><span><i></i>Paguar ${p.paid?eur(p.paid):"0"}</span></div></button>`}
+
+/* ================= Community ================= */
+const C={scope:"lagje",cat:"all"};
+function feedHTML(){const list=allPosts().filter(p=>p.s===C.scope&&(C.scope==="qytet"||(p.h||S.hood)===S.hood)&&(C.cat==="all"||p.c===C.cat));return list.length?list.map((p,i)=>postCard(p,i)).join(""):`<div class="card empty">${ic("comment",28)}<p>Ende s'ka postime në këtë kategori.</p><button class="btn primary sm" data-act="compose">Shkruaj të parin</button></div>`}
+function renderCommunity(){const v=$("#v-community");v.innerHTML=`
+  <header class="vbar"><div class="vbar-l"></div><div class="vbar-title">Komuniteti</div><div class="vbar-r"></div></header>
+  <div class="vwrap"><div class="v-comm-head"><h1 class="ltitle">Komuniteti</h1>${seg("scope",[["lagje","Lagjja ime"],["qytet","Prishtina"]],C.scope)}
+   <div class="chips" style="margin-top:12px"><button class="chip ${C.cat==="all"?"on":""}" data-act="pcat:all">Të gjitha</button>${Object.entries(PCAT).map(([k,c])=>`<button class="chip ${C.cat===k?"on":""}" data-act="pcat:${k}">${c.l}</button>`).join("")}</div></div>
+   <div class="feed" id="feed">${feedHTML()}</div>
+   <p class="foot">Adresat e banorëve nuk shfaqen kurrë. Profilet zyrtare janë të verifikuara, por nuk mund të fshijnë diskutimet e qytetarëve.</p>
+  </div>
+  <button class="fab-write" data-act="compose">${ic("plus",20)}Shkruaj</button>`}
+
+/* ================= Tabs & rail ================= */
+let TAB="home";
+function renderTabbar(){$("#tabbar").innerHTML=`<span class="tab-pill" id="tabPill"></span>
+  <button class="tab on" data-act="tab:home" data-tab="home" aria-current="page">${ic("home")}<span>Ballina</span></button>
+  <button class="tab" data-act="tab:map" data-tab="map">${ic("map")}<span>Harta</span></button>
+  <div class="tab tab-c"><button class="fab" data-act="report" aria-label="Raporto një problem">${ic("plus",26)}</button></div>
+  <button class="tab" data-act="tab:invest" data-tab="invest">${ic("invest")}<span>Investimet</span></button>
+  <button class="tab" data-act="tab:community" data-tab="community">${ic("users")}<span>Komuniteti</span></button>`}
+function movePill(){const b=$(".tabbar .tab.on"),p=$("#tabPill");if(b&&p)p.style.transform=`translateX(${b.offsetLeft+b.offsetWidth/2-29}px)`}
+function renderRail(){const unread=NOTIFS.filter(n=>!S.read[n.id]).length;$("#rail").innerHTML=`<div class="brand">${LOGO}<span>Lagjja</span></div>
+  ${[["home","home","Ballina"],["map","map","Harta"],["invest","invest","Investimet"],["community","users","Komuniteti"]].map(([t,i,l])=>`<button class="rlink ${TAB===t?"on":""}" data-act="tab:${t}" data-tab="${t}">${ic(i,20)}${l}</button>`).join("")}
+  <div class="rsep"></div>
+  <button class="rlink" data-act="reports">${ic("clock",20)}Raportimet</button>
+  <button class="rlink" data-act="proposals">${ic("bulb",20)}Propozimet</button>
+  <button class="rlink" data-act="compare">${ic("compare",20)}Krahaso lagjet</button>
+  <button class="rlink" data-act="ai">${ic("spark",20)}Pyet asistentin</button>
+  <button class="rlink" data-act="notifs">${ic("bell",20)}Njoftimet${unread?`<span class="rcount">${unread}</span>`:""}</button>
+  <button class="btn primary" data-act="report">${ic("plus",20)}Raporto problem</button>
+  <button class="rme" data-act="profile">${avatar(S.name,"sm")}<span><b>${esc(S.name)||"Profili im"}</b><small>${hood().name}</small></span></button>`}
+function setTab(t){
+  if(OV.length)closeAll();
+  if(t===TAB){const v=$("#v-"+t);if(t!=="map")v.scrollTo({top:0,behavior:RM?"auto":"smooth"});return}
+  TAB=t;$$(".view").forEach(v=>v.classList.toggle("on",v.id==="v-"+t));
+  $$("[data-tab]").forEach(b=>{const on=b.dataset.tab===t;b.classList.toggle("on",on);on?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current")});
+  movePill();if(t==="map")initMap();haptic(5);
+}
+function setHood(id){S.hood=id;I.hood=null;save();renderHome(true);renderInvest();renderCommunity();renderRail();if(mapReady){SEL=null;$("#mapCard").classList.remove("on");mapRefresh()}$$("[data-hoodname]").forEach(e=>e.textContent=hood().name);toast(`Lagjja jote tani është ${hood().name}`,"pin")}
+
+/* ================= Map ================= */
+const MV={tx:0,ty:0,k:1};let mapReady=false,SEL=null,U=1,mapRaf=0;const LAY=new Set(["investime","probleme"]);
+const ROADS=["M85 505C300 470 540 478 925 420","M300 115C420 320 470 540 640 915","M210 815C420 650 640 430 850 215","M120 690C260 610 330 540 380 420S470 230 560 110"];
+const GERMIA="M872 250C950 222 1015 300 995 385C980 445 918 455 884 412C848 366 826 278 872 250Z";
+const CITYPARK="M410 300c32-22 80-12 86 20c6 32-26 54-58 48c-32-6-50-44-28-68z";
+function initMap(){
+  if(mapReady){requestAnimationFrame(()=>{calcU();applyMV()});return}
+  mapReady=true;const v=$("#v-map");
+  v.innerHTML=`<div class="map-wrap"><svg id="mapSvg" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Hartë skematike e lagjeve të Prishtinës">
+   <defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="var(--dash)" opacity=".5"/></pattern></defs>
+   <g id="mapRoot"><rect x="-3000" y="-3000" width="7000" height="7000" fill="url(#dots)"/><path class="park" d="${GERMIA}"/>
+    <g id="mCells">${HOODS.map((h,i)=>`<path class="mcell t${i%6+1}" data-hood="${h.id}" d="${CPATH[i]}"/>`).join("")}</g>
+    <g>${ROADS.map(d=>`<path class="road" d="${d}"/>`).join("")}</g><path class="park" d="${CITYPARK}"/>
+    <g id="mLabels"></g><g id="mPois"></g></g></svg></div>
+   <div class="map-top"><div class="map-title"><h1>Harta</h1><span>Prishtina</span></div>
+    <div class="chips" id="layerChips">${LAYERS.map(l=>`<button class="chip layer ${LAY.has(l.id)?"on":""}" style="${tone(l.c)}" data-act="layer:${l.id}" aria-pressed="${LAY.has(l.id)}">${ic(l.i,16)}${l.l}</button>`).join("")}</div></div>
+   <div class="map-ctrl"><button data-act="zoom:in" aria-label="Zmadho">${ic("plus",20)}</button><button data-act="zoom:out" aria-label="Zvogëlo">${ic("minus",20)}</button><button data-act="zoom:me" aria-label="Shko te lagjja ime">${ic("locate",20)}</button></div>
+   <div class="map-card card" id="mapCard" aria-live="polite"></div>
+   <div class="map-note">Hartë skematike, jo në shkallë. Të dhënat janë ilustruese.</div>`;
+  bindMap();
+  requestAnimationFrame(()=>{calcU();mapRefresh(true);$$("#mapSvg .road").forEach((r,i)=>{if(RM)return;r.style.setProperty("--len",Math.ceil(r.getTotalLength()));r.style.animationDelay=i*120+"ms";r.classList.add("draw")});
+    homeView(false)});
+}
+function homeView(anim=true){const svg=$("#mapSvg");if(!svg)return;const r=svg.getBoundingClientRect(),H=r.height;const k=Math.min(2.4,Math.max(1,(H-150)/(860*U)));const i=hidx(S.hood),half=500/k;const cx=Math.min(918-half,Math.max(82+half,CENT[i][0]));const cy=k>1.2?505:CENT[i][1];if(k<1.05){MV.k=1;MV.tx=0;MV.ty=0;anim?tween({k:1,tx:0,ty:0}):applyMV();return}zoomTo(cx,cy,k,anim)}
+function calcU(){const s=$("#mapSvg");if(!s)return;const m=s.getScreenCTM();U=m&&m.a?m.a:1}
+function scaleAll(){const s=1/(U*MV.k);$$("#mPois .poi,#mLabels .mlab").forEach(g=>g.setAttribute("transform",`translate(${g.dataset.x} ${g.dataset.y}) scale(${s.toFixed(4)})`))}
+function clampMV(){MV.k=Math.min(5,Math.max(1,MV.k));const pad=280;MV.tx=Math.min(pad,Math.max(1000-1000*MV.k-pad,MV.tx));MV.ty=Math.min(pad,Math.max(1000-1000*MV.k-pad,MV.ty))}
+function applyMV(){clampMV();const r=$("#mapRoot");if(!r)return;r.setAttribute("transform",`translate(${MV.tx.toFixed(2)} ${MV.ty.toFixed(2)}) scale(${MV.k.toFixed(4)})`);scaleAll()}
+function schedule(){if(mapRaf)return;mapRaf=requestAnimationFrame(()=>{mapRaf=0;applyMV()})}
+let twRaf=0;function tween(to,D=420){cancelAnimationFrame(twRaf);if(RM){Object.assign(MV,to);applyMV();return}const fr={...MV},t0=performance.now();const f=now=>{const p=Math.min(1,(now-t0)/D),e=1-Math.pow(1-p,3);MV.tx=fr.tx+(to.tx-fr.tx)*e;MV.ty=fr.ty+(to.ty-fr.ty)*e;MV.k=fr.k+(to.k-fr.k)*e;applyMV();if(p<1)twRaf=requestAnimationFrame(f)};twRaf=requestAnimationFrame(f)}
+function zoomAround(x,y,k,anim){k=Math.min(5,Math.max(1,k));const k0=MV.k,to={tx:x-(x-MV.tx)*k/k0,ty:y-(y-MV.ty)*k/k0,k};if(anim)tween(to);else{Object.assign(MV,to);schedule()}}
+function zoomTo(mx,my,k,anim=true){const to={k,tx:500-mx*k,ty:530-my*k};if(anim)tween(to);else{Object.assign(MV,to);applyMV()}}
+function bindMap(){
+  const svg=$("#mapSvg"),P=new Map();let G=null,lastTap=0;
+  const vb=(x,y)=>new DOMPoint(x,y).matrixTransform(svg.getScreenCTM().inverse());
+  svg.addEventListener("pointerdown",e=>{try{svg.setPointerCapture(e.pointerId)}catch(_){}P.set(e.pointerId,{x:e.clientX,y:e.clientY});cancelAnimationFrame(twRaf);
+    if(P.size===1)G={t:"pan",sx:e.clientX,sy:e.clientY,tx:MV.tx,ty:MV.ty,moved:false,target:e.target};
+    else if(P.size===2){const[a,b]=[...P.values()],m=vb((a.x+b.x)/2,(a.y+b.y)/2);G={t:"pinch",d0:Math.hypot(a.x-b.x,a.y-b.y)||1,k0:MV.k,mx:(m.x-MV.tx)/MV.k,my:(m.y-MV.ty)/MV.k,moved:true}}
+    svg.classList.add("grabbing")});
+  svg.addEventListener("pointermove",e=>{if(!P.has(e.pointerId))return;P.set(e.pointerId,{x:e.clientX,y:e.clientY});if(!G)return;
+    if(G.t==="pan"&&P.size===1){const dx=e.clientX-G.sx,dy=e.clientY-G.sy;if(!G.moved&&Math.hypot(dx,dy)<6)return;G.moved=true;MV.tx=G.tx+dx/U;MV.ty=G.ty+dy/U;schedule()}
+    else if(G.t==="pinch"&&P.size>=2){const[a,b]=[...P.values()],d=Math.hypot(a.x-b.x,a.y-b.y),k=Math.min(5,Math.max(1,G.k0*d/G.d0)),m=vb((a.x+b.x)/2,(a.y+b.y)/2);MV.k=k;MV.tx=m.x-G.mx*k;MV.ty=m.y-G.my*k;schedule()}});
+  const up=e=>{if(!P.has(e.pointerId))return;P.delete(e.pointerId);
+    if(G&&G.t==="pan"&&!G.moved&&P.size===0&&e.type==="pointerup"){const now=performance.now();if(now-lastTap<300){const m=vb(e.clientX,e.clientY);zoomAround(m.x,m.y,MV.k*1.8,true);lastTap=0}else{lastTap=now;mapTap(G.target)}}
+    if(P.size===1&&G&&G.t==="pinch"){const[p]=[...P.values()];G={t:"pan",sx:p.x,sy:p.y,tx:MV.tx,ty:MV.ty,moved:true}}
+    if(P.size===0){G=null;svg.classList.remove("grabbing")}};
+  svg.addEventListener("pointerup",up);svg.addEventListener("pointercancel",up);
+  svg.addEventListener("wheel",e=>{e.preventDefault();const m=vb(e.clientX,e.clientY);zoomAround(m.x,m.y,MV.k*Math.exp(-e.deltaY*.0022),false)},{passive:false});
+  addEventListener("resize",()=>{if(TAB==="map"){calcU();applyMV()}});
+}
+function poisFor(layer){
+  if(layer==="investime")return PROJECTS.map(p=>({id:"i-"+p.id,layer,x:p.mx,y:p.my,ref:p.id,done:p.st===4}));
+  if(layer==="probleme")return allReports().map(r=>{const pt=reportPos(r);return{id:"r-"+r.id,layer,x:pt[0],y:pt[1],ref:r.id,done:r.st===4}});
+  return STATIC_POIS.filter(p=>p.layer===layer);
+}
+function pinSVG(p,l,delay){const col=p.done?"green":l.c;return `<g class="poi" data-poi="${p.id}" data-layer="${l.id}" data-x="${p.x.toFixed(1)}" data-y="${p.y.toFixed(1)}"><g class="poi-in" style="--c:var(--${col});animation-delay:${delay}ms"><ellipse class="poi-sh" cx="0" cy="0" rx="6" ry="2.4"/><path class="poi-body" d="M0 0C-3 -6 -13 -11 -13 -22a13 13 0 1 1 26 0C13 -11 3 -6 0 0z"/><g transform="translate(-8 -30) scale(.6667)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="${ICONS[l.i]}"/></g></g></g>`}
+function addLayer(id,anim=true){const l=LAYERS.find(x=>x.id===id);const g=$("#mPois");let k=0;g.insertAdjacentHTML("beforeend",poisFor(id).map(p=>pinSVG(p,l,anim?(k++)*28:0)).join(""));scaleAll()}
+function removeLayer(id){$$(`#mPois .poi[data-layer="${id}"]`).forEach(p=>{p.classList.add("out");setTimeout(()=>p.remove(),240)})}
+function mapRefresh(first=false){
+  $$("#mCells .mcell").forEach(c=>{c.classList.toggle("me",c.dataset.hood===S.hood);c.classList.toggle("sel",c.dataset.hood===SEL&&SEL!==S.hood)});
+  $("#mLabels").innerHTML=HOODS.map((h,i)=>`<g class="mlab ${h.id===S.hood?"me":""} ${h.id===SEL&&SEL!==S.hood?"sel":""}" data-x="${CENT[i][0].toFixed(1)}" data-y="${CENT[i][1].toFixed(1)}"><text dy="4">${h.name}</text></g>`).join("")+`<g class="mlab park-l" data-x="952" data-y="318"><text>Gërmia</text></g>`;
+  $("#mPois").innerHTML="";LAYERS.forEach(l=>{if(LAY.has(l.id))addLayer(l.id,first)});scaleAll();
+}
+function mapTap(t){const poi=t.closest&&t.closest(".poi");if(poi){openPoi(poi.dataset.poi);return}const cell=t.closest&&t.closest(".mcell");selectHood(cell?cell.dataset.hood:null)}
+function selectHood(id){SEL=id;$$("#mCells .mcell").forEach(c=>c.classList.toggle("sel",c.dataset.hood===id&&id!==S.hood));$$("#mLabels .mlab").forEach((g,i)=>g.classList.toggle("sel",HOODS[i]&&HOODS[i].id===id&&id!==S.hood));const card=$("#mapCard");
+  if(!id){card.classList.remove("on");return}const h=hood(id);haptic(6);
+  card.innerHTML=`<div class="mc-head"><div><small>${id===S.hood?"Lagjja jote":"Lagje"}</small><h3>${h.name}</h3></div><button class="ibtn ghost" data-act="mcclose" aria-label="Mbyll">${ic("x",18)}</button></div><div class="mc-stats"><div><b>${fmtN(h.pop)}</b><span>Banorë</span></div><div><b>€${compact(h.inv26)}</b><span>Investime 2026</span></div><div><b>${h.rep-h.res}</b><span>Probleme të hapura</span></div></div><div class="mc-act">${id!==S.hood?`<button class="btn ghost sm" data-act="sethood:${id}">Bëje lagjen time</button>`:""}<button class="btn primary sm" data-act="investhood:${id}">Shiko investimet</button></div>`;
+  card.classList.add("on")}
+function openPoi(pid){
+  if(pid.startsWith("i-")){const p=proj(pid.slice(2)),c=CATS[p.c];openSheet(`<div class="rd-head"><span class="cat-ic lg" style="${tone(c.c)}">${ic(c.i,24)}</span><div><h2 class="sh-title sm">${p.t}</h2><p class="sh-sub" style="margin:0">${hoodName(p.h)}, ${p.y}</p></div></div><div style="margin:14px 0">${stPill(p.st)}</div><div class="fn-row"><span>Kontrata</span><b>${p.con?eur(p.con):"ende jo"}</b></div><div class="fn-row"><span>Realizimi fizik</span><b>${p.prog}%</b><div class="fn-bar"><i style="--w:${p.prog/100};--c:var(--green)"></i></div></div><button class="btn primary block" data-act="poiproj:${p.id}">Hap projektin</button>`);return}
+  if(pid.startsWith("r-")){openReportDetail(pid.slice(2));return}
+  const p=STATIC_POIS.find(x=>x.id===pid),l=LAYERS.find(x=>x.id===p.layer);
+  openSheet(`<div class="rd-head"><span class="cat-ic lg" style="${tone(l.c)}">${ic(l.i,24)}</span><div><h2 class="sh-title sm">${p.name}</h2><p class="sh-sub" style="margin:0">${p.sub}</p></div></div><div class="card ilist" style="margin:16px 0"><div><span>Lagjja</span><b>${hoodName(p.h)}</b></div><div><span>Shtresa</span><b>${l.l}</b></div><div><span>Burimi</span><b>OpenStreetMap (shembull)</b></div></div><button class="btn ghost block" data-act="back">Mbyll</button>`);
+}
+function focusProject(id){const p=proj(id);if(!LAY.has("investime")){LAY.add("investime");const ch=$('[data-act="layer:investime"]');if(ch){ch.classList.add("on");ch.setAttribute("aria-pressed","true")}addLayer("investime",false)}zoomTo(p.mx,p.my,2.6);setTimeout(()=>{const g=$(`#mPois [data-poi="i-${id}"]`);if(g){g.classList.remove("focus");void g.getBBox();g.classList.add("focus")}},450)}
+
+/* ================= Screens ================= */
+function openProject(id){
+  const p=proj(id),c=CATS[p.c],h=hood(p.h),fol=!!S.follows[id];
+  const money=[["Buxheti i planifikuar",p.plan,1,"grey"],["Vlera e kontratës",p.con,p.con/p.plan,"sky"],["Shuma e paguar",p.paid,p.paid/p.plan,"blue"]];
+  const docs=[["Plani i buxhetit "+p.y,"Komuna e Prishtinës, PDF",true],["Njoftimi për kontratë","e-Prokurimi, PDF",p.st>=1],["Kontrata e nënshkruar","e-Prokurimi, PDF",p.st>=2],["Raporti i pranimit teknik","Drejtoria përgjegjëse, PDF",p.st===4]].filter(d=>d[2]);
+  const body=`
+   <div class="p-hero" style="${tone(c.c)}">${mosaic()}<span class="big-ic">${ic(c.i,28)}</span><h1>${p.t}</h1><p>${h.name}, ${c.l.toLowerCase()}, ${p.y}</p></div>
+   <div class="stepper" role="list" aria-label="Statusi i projektit">${ST.map((s,i)=>`<div role="listitem" class="${i<=p.st?"on":""} ${i===p.st?"cur":""}" style="--i:${i}"><i>${i<p.st||(i===p.st&&p.st===4)?ic("check",12):""}</i><span>${s}</span></div>`).join("")}</div>
+   <div class="sec"><h2>Paratë</h2></div>
+   <div class="card money">${money.map(([l,val,w,col],i)=>`<div class="fn-row"><span>${l}</span><b>${val?eur(val):"ende jo"}</b><div class="fn-bar"><i style="--w:${w.toFixed(3)};--c:var(--${col});--i:${i}"></i></div></div>`).join("")}<div class="fn-row"><span>Realizimi fizik</span><b>${p.prog}%</b><div class="fn-bar"><i style="--w:${p.prog/100};--c:var(--green);--i:3"></i></div></div></div>
+   <p class="note">Pagesa dhe realizimi fizik mund të ndryshojnë: punimet kryhen shpesh para pagesës, ose anasjelltas.</p>
+   <div class="sec"><h2>Për projektin</h2></div>
+   <p class="pdesc">${p.d}</p>
+   <div class="card ilist"><div><span>Lagjja</span><b data-hoodname-p>${h.name}</b></div><div><span>Viti</span><b>${p.y}</b></div><div><span>Financuesi</span><b>Komuna e Prishtinës</b></div><div><span>Kontraktori</span><b>${p.ctr}</b></div><div><span>Statusi</span><b>${ST[p.st]}</b></div></div>
+   <div class="sec"><h2>Para dhe pas</h2></div>
+   ${p.prog>0?`<div class="ba" role="group" aria-label="Krahasimi para dhe pas"><div class="ba-img">${scene(true,`var(--${c.c})`)}</div><div class="ba-img ba-before">${scene(false)}</div><div class="ba-line"><span>${ic("drag",20)}</span></div><span class="ba-lab l">Para</span><span class="ba-lab r">Pas</span><span class="ba-cap">Ilustrim. Fotot reale shtohen nga qytetarët dhe komuna.</span><input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Lëviz ndarësin para dhe pas"></div>`:`<div class="card ph-empty">${ic("camera",24)}<span>Fotot para dhe pas shtohen kur fillojnë punimet.</span></div>`}
+   <div class="sec"><h2>Dokumentet</h2></div>
+   <div class="card docs">${docs.map(d=>`<button class="docrow" data-act="doc">${ic("doc",20)}<span><b>${d[0]}</b><small>${d[1]}</small></span>${ic("chev",18)}</button>`).join("")}</div>
+   <div class="sec"><h2>Vendndodhja</h2></div>
+   <button class="card loc-card" data-act="onmap:${p.id}"><svg viewBox="${(p.mx-170).toFixed(0)} ${(p.my-80).toFixed(0)} 340 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="mosaic" style="--gap:var(--surface)">${HOODS.map((hh,i)=>`<path class="cell t${i%6+1} ${hh.id===p.h?"me":""}" d="${CPATH[i]}" style="stroke-width:6"/>`).join("")}</g><g transform="translate(${p.mx} ${p.my}) scale(1.6)"><path d="M0 0C-3 -6 -13 -11 -13 -22a13 13 0 1 1 26 0C13 -11 3 -6 0 0z" fill="var(--gold)" stroke="#fff" stroke-width="2"/><circle cx="0" cy="-22" r="5" fill="#fff"/></g></svg><span>Shiko në hartë${ic("chev",18)}</span></button>
+   <div class="p-actions"><button class="btn ${fol?"ghost":"primary"} block" data-act="follow:${p.id}">${ic("bell",18)}<span>${fol?"Po e ndjek":"Ndiq projektin"}</span></button></div>`;
+  const el=openScreen({title:"Projekti",right:`<button class="ibtn ghost" data-act="share:${p.id}" aria-label="Shpërndaje">${ic("share",20)}</button>`,body});
+  bindBA(el);
+}
+function scene(after,accent){
+  const C=after?{sky:"#CFE8FA",b1:"#EAEFF7",b2:"#D3DCEB",win:"#9CC2EA",gr:"#C6CFD9",side:"#EEF1F5"}:{sky:"#CBCED3",b1:"#BABEC5",b2:"#A9AEB6",win:"#8D939B",gr:"#949AA1",side:"#ACB0B6"};
+  const blk=(x,y,w,h,f)=>{let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${f}"/>`;for(let yy=y+12;yy<y+h-16;yy+=20)for(let xx=x+10;xx<x+w-12;xx+=18)s+=`<rect x="${xx}" y="${yy}" width="9" height="11" rx="1.5" fill="${C.win}"/>`;return s};
+  let g=blk(18,34,96,128,C.b2)+blk(124,70,72,92,C.b1)+blk(262,22,122,140,C.b2)+`<rect y="158" width="400" height="62" fill="${C.gr}"/><path d="M0 172 400 164 400 220 0 220Z" fill="${C.side}"/>`;
+  if(after){for(let x=10;x<430;x+=26)g+=`<path d="M${x} ${172-x*.02} ${x-16} 220" stroke="#D5DBE3" stroke-width="2"/>`;g+=`<path d="M0 196 400 191" stroke="#D5DBE3" stroke-width="2"/><rect x="212" y="104" width="5" height="64" rx="2" fill="#5C6678"/><circle cx="214.5" cy="101" r="9" fill="${accent}"/><rect x="318" y="128" width="6" height="40" fill="#7A5B3A"/><circle cx="321" cy="117" r="24" fill="#3FAE6E"/><circle cx="304" cy="128" r="16" fill="#4CBF7C"/><rect x="60" y="176" width="44" height="6" rx="3" fill="#7A5B3A"/>`}
+  else g+=`<path d="M60 182l18 8-6 10 20 6M180 176l-10 12 16 6-8 12M300 178l14 10-12 8" stroke="#6C7178" stroke-width="2.2" fill="none" stroke-linecap="round"/><ellipse cx="140" cy="204" rx="34" ry="7" fill="#7F858D" opacity=".7"/><rect x="240" y="170" width="30" height="10" rx="2" fill="#8A8F96" transform="rotate(-8 255 175)"/>`;
+  return `<svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="220" fill="${C.sky}"/>${g}</svg>`;
+}
+function bindBA(root){const ba=$(".ba",root);if(!ba)return;const r=$(".ba-range",ba);let on=false;const set=p=>{p=Math.max(0,Math.min(100,p));ba.style.setProperty("--x",p+"%");r.value=Math.round(p)};const at=e=>(e.clientX-ba.getBoundingClientRect().left)/ba.offsetWidth*100;
+  ba.addEventListener("pointerdown",e=>{on=true;try{ba.setPointerCapture(e.pointerId)}catch(_){}set(at(e))});ba.addEventListener("pointermove",e=>{if(on)set(at(e))});ba.addEventListener("pointerup",()=>on=false);ba.addEventListener("pointercancel",()=>on=false);r.addEventListener("input",()=>set(+r.value))}
+
+function rcardHTML(r,hl){const c=RCATS[r.c],conf=!!S.confirms[r.id];return `<article class="card rcard ${r.id===hl?"new":""}" data-act="rdetail:${r.id}"><div class="rc-top"><span class="cat-ic" style="${tone(c.c)}">${ic(c.i,19)}</span><div><b>${esc(r.t)}</b><small>${hoodName(r.h)}, ${r.ago}</small></div></div><div class="track" style="--p:${r.st/4}" aria-hidden="true">${RST.map((_,i)=>`<i class="${i<=r.st?"on":""} ${i===r.st?"cur":""}"></i>`).join("")}</div><div class="rc-f"><span class="st">${RST[r.st]}</span>${r.mine?`<span class="mine-tag">Raportimi yt</span>`:`<button class="cbtn ${conf?"on":""}" data-act="confirm:${r.id}" data-variant="card" aria-pressed="${conf}">${confirmInner(r,"card")}</button>`}</div></article>`}
+function confirmInner(r,variant){const conf=!!S.confirms[r.id],n=r.n+(conf?1:0);return variant==="card"?`${ic("check",16)}<span>${conf?"Konfirmuar":"Konfirmo"}</span><b>${n}</b>`:`${ic("check",18)}<span>${conf?"E konfirmove":"Konfirmo që ekziston"} (${n})</span>`}
+let RT="lagje";
+function rlistHTML(hl){const list=RT==="mine"?S.myReports:allReports().filter(r=>(r.h||S.hood)===S.hood);return list.length?list.map(r=>rcardHTML(r,hl)).join(""):`<div class="card empty">${ic("alert",28)}<p>Ende nuk ke raportuar asnjë problem.</p><button class="btn primary sm" data-act="report">Raporto një problem</button></div>`}
+function openReports(tab="lagje",hl){RT=tab;const h=hood();openScreen({title:"Raportimet",body:`
+  <div class="card stats3 rstats"><div><b>${h.rep+S.myReports.length}</b><span>Raportuar</span></div><div><b>${h.res}</b><span>Zgjidhur</span></div><div><b>${h.days} ditë</b><span>Koha mesatare</span></div></div>
+  <div class="sec"><h2>Më të shpeshtat</h2></div>
+  <div class="card freq" style="margin:0 16px">${FREQ.map(([k,p])=>`<div class="fq"><span>${RCATS[k].l}</span><span class="fbar"><i style="width:${p*2.4}%;--c:var(--${RCATS[k].c})"></i></span><b>${p}%</b></div>`).join("")}</div>
+  <div class="sec"><h2>Lista</h2></div>
+  ${seg("rtab",[["lagje","Në "+h.name],["mine","Të miat"]],tab)}
+  <div class="rlist" id="rList">${rlistHTML(hl)}</div>`})}
+function openReportDetail(id){const r=allReports().find(x=>x.id===id);if(!r)return;const c=RCATS[r.c];const conf=!!S.confirms[id];
+  openSheet(`<div class="rd-head"><span class="cat-ic lg" style="${tone(c.c)}">${ic(c.i,24)}</span><div><h2 class="sh-title sm">${esc(r.t)}</h2><p class="sh-sub" style="margin:0">${hoodName(r.h)}, ${r.ago}</p></div></div>
+  <ol class="vtl">${RST.map((s,i)=>`<li class="${i<=r.st?"done":""} ${i<r.st?"line":""} ${i===r.st?"cur":""}"><span class="dot">${i<=r.st?ic("check",12):""}</span><b>${s}</b><small>${RST_D[i]}</small></li>`).join("")}</ol>
+  ${r.mine?`<p class="note" style="margin:0 0 14px">Ky është raportimi yt. Do të njoftohesh kur të ndryshojë statusi.</p><button class="btn ghost block" data-act="back">Mbyll</button>`:`<button class="btn ${conf?"ghost":"primary"} block" data-act="confirm:${r.id}" data-variant="sheet">${confirmInner(r,"sheet")}</button>`}`)}
+
+function propCard(q){const v=S.votes[q.id],pro=q.pro+(v==="pro"?1:0),con=q.con+(v==="con"?1:0),tot=pro+con||1;return `<article class="card prop" data-prop="${q.id}"><h3>${esc(q.t)}</h3><small class="by">Propozuar nga ${esc(q.by)}</small><p>${esc(q.d)}</p><div class="vbar2" aria-hidden="true"><i class="pro" style="flex-grow:${pro||.001}"></i><i class="con" style="flex-grow:${con||.001}"></i></div><div class="vmeta"><span><b>${Math.round(pro/tot*100)}%</b> pro, ${fmtN(pro+con)} vota</span><span>${q.days} ditë të mbetura</span></div><div class="vbtns"><button class="vbtn pro ${v==="pro"?"on":""}" data-act="vote:${q.id}|pro" aria-pressed="${v==="pro"}">${ic("vote",18)}Pro</button><button class="vbtn con ${v==="con"?"on":""}" data-act="vote:${q.id}|con" aria-pressed="${v==="con"}">${ic("vote",18)}Kundër</button></div></article>`}
+function openProposals(){openScreen({title:"Propozimet",body:`<h1 class="ltitle s">Ide për ${hood().name}</h1><p class="hint">Votat janë këshilluese dhe i dërgohen këshillit të lagjes në fund të çdo muaji.</p><div class="pad"><button class="btn primary block" data-act="propnew">${ic("bulb",20)}Propozo një ide</button></div><div class="plist2" id="propList">${allProps().map(propCard).join("")}</div>`})}
+
+function openCompare(){openScreen({title:"Krahaso lagjet",body:`<h1 class="ltitle s">Si krahasohet ${hood().name}?</h1><div class="chips">${Object.entries(METRICS).map(([k,m],i)=>`<button class="chip ${i===0?"on":""}" data-act="metric:${k}">${m.l}</button>`).join("")}</div><p class="hint" id="cmpHint"></p><div class="card cmp-list" id="cmpList"></div>`});renderCmp("inv")}
+function renderCmp(key){const M=METRICS[key],list=$("#cmpList");if(!list)return;$("#cmpHint").textContent=M.hint;
+  const first=new Map($$(".cmp-row",list).map(r=>[r.dataset.id,r.getBoundingClientRect().top]));
+  const data=HOODS.map(h=>({h,v:M.f(h)})).sort((a,b)=>M.asc?a.v-b.v:b.v-a.v),max=Math.max(...data.map(d=>d.v));
+  data.forEach((d,i)=>{let row=list.querySelector(`[data-id="${d.h.id}"]`);if(!row){row=document.createElement("div");row.className="cmp-row";row.dataset.id=d.h.id;row.innerHTML=`<span class="rk"></span><span class="nm">${d.h.name}</span><span class="cbar"><i></i></span><b class="vl"></b>`}
+    row.classList.toggle("me",d.h.id===S.hood);$(".rk",row).textContent=i+1;$(".vl",row).textContent=M.fmt(d.v);list.appendChild(row);const bar=$(".cbar i",row);requestAnimationFrame(()=>bar.style.width=(d.v/max*100).toFixed(1)+"%")});
+  if(!RM)$$(".cmp-row",list).forEach(r=>{const f=first.get(r.dataset.id);if(f==null)return;const dy=f-r.getBoundingClientRect().top;if(Math.abs(dy)>1)r.animate([{transform:`translateY(${dy}px)`},{transform:"none"}],{duration:520,easing:"cubic-bezier(.2,.8,.2,1)"})})}
+
+function openNotifs(){const groups=[...new Set(NOTIFS.map(n=>n.g))];openScreen({title:"Njoftimet",right:`<button class="ibtn ghost" data-act="readall" aria-label="Shëno të gjitha si të lexuara">${ic("check",20)}</button>`,body:groups.map(g=>`<p class="ngroup">${g}</p>${NOTIFS.filter(n=>n.g===g).map(n=>`<button class="card nrow ${S.read[n.id]?"":"unread"}" data-act="notif:${n.id}"><span class="cat-ic" style="${tone(NK[n.k].c)}">${ic(NK[n.k].i,19)}</span><span><b>${n.t}</b><p>${n.d}</p><small>${n.when}</small></span></button>`).join("")}`).join("")})}
+function refreshBadges(){renderHome(false);renderRail()}
+
+function openProfile(){const h=hood();openScreen({title:"Profili",body:`
+  <div class="prof-head">${avatar(S.name,"xl")}<input class="name-in" id="nameIn" value="${esc(S.name)}" placeholder="Shkruaj emrin" aria-label="Emri yt" maxlength="40" autocomplete="given-name"><p class="muted">Banor i lagjes <span data-hoodname>${h.name}</span></p></div>
+  <div class="card group">
+   <button class="gitem" data-act="hoodpick">${ic("pin",20)}<span>Lagjja ime</span><b data-hoodname>${h.name}</b>${ic("chev",18)}</button>
+   <div class="gseg"><p style="font-size:13px;font-weight:650;color:var(--ink-2);margin:0 0 8px">Pamja</p>${seg("theme",[["auto","Automatike"],["light","E çelët"],["dark","E errët"]],S.theme).replace('style="','style="margin:0;')}</div>
+   <button class="gitem" data-act="pushperm" aria-pressed="${!!S.push}">${ic("bell",20)}<span>Njoftimet në telefon</span><span class="switch ${S.push?"on":""}" id="pushSw"></span></button>
+  </div>
+  <div class="card group">
+   <button class="gitem" data-act="install">${ic("download",20)}<span>Instalo aplikacionin</span>${ic("chev",18)}</button>
+   <button class="gitem" data-act="myreports">${ic("alert",20)}<span>Raportimet e mia</span><b>${S.myReports.length}</b>${ic("chev",18)}</button>
+  </div>
+  <div class="card group"><button class="gitem danger" data-act="reset">${ic("refresh",20)}<span>Fshi të dhënat e demonstrimit</span></button></div>
+  <p class="foot">Lagjja, prototip i konceptit për Prishtinën. Shifrat janë ilustruese dhe ende nuk vijnë nga burimet zyrtare.</p>`});
+  const ni=$("#nameIn");ni.addEventListener("change",()=>{S.name=ni.value.trim().slice(0,40);save();renderHome(false);renderRail();toast("Emri u ruajt")});ni.addEventListener("keydown",e=>{if(e.key==="Enter")ni.blur()})}
+
+function openHoodPicker(ctx=""){const cur=ctx==="invest"?(I.hood||S.hood):S.hood;
+  const items=q=>HOODS.map((h,i)=>[h,i]).filter(([h])=>!q||norm(h.name).includes(norm(q))).map(([h,i])=>`<button class="hitem ${h.id===cur?"on":""}" data-act="pickhood:${h.id}|${ctx}">${shapeSVG(i)}<span><b>${h.name}</b><small>${fmtN(h.pop)} banorë, €${compact(h.inv26)} investime në 2026</small></span>${h.id===cur?ic("check",20):""}</button>`).join("")||`<p class="muted" style="padding:16px 4px">Asnjë lagje me këtë emër.</p>`;
+  openSheet(`<h2 class="sh-title">${ctx==="invest"?"Investimet e cilës lagje?":"Zgjidh lagjen tënde"}</h2><input class="input" id="hoodQ" type="search" placeholder="Kërko lagjen" autocomplete="off" aria-label="Kërko lagjen"><div class="hlist" id="hlist">${items("")}</div>`);
+  $("#hoodQ").addEventListener("input",e=>$("#hlist").innerHTML=items(e.target.value))}
+
+/* ================= Report flow ================= */
+const R={step:1,cat:null,photo:null,desc:"",loc:null};
+function reportHTML(){
+  const h=hood();
+  if(R.step===1)return `<div class="flow-head"><div class="steps" aria-label="Hapi 1 nga 3"><i class="on"></i><i></i><i></i></div><button class="ibtn ghost" data-act="back" aria-label="Mbyll">${ic("x",20)}</button></div>
+   <h2 class="sh-title">Çfarë problemi ke vërejtur?</h2><p class="sh-sub">Raportimi shqyrtohet nga moderatorët dhe pastaj i dërgohet shërbimit përgjegjës.</p>
+   <div class="cat-grid">${Object.entries(RCATS).map(([k,c])=>`<button class="cat-tile" data-act="rcat:${k}" style="${tone(c.c)}"><span>${ic(c.i,26)}</span>${c.l}</button>`).join("")}</div>`;
+  const c=RCATS[R.cat];const dup=allReports().find(r=>!r.mine&&r.c===R.cat&&(r.h||S.hood)===S.hood&&r.st<4);
+  return `<div class="flow-head"><button class="ibtn ghost" data-act="rback" aria-label="Kthehu">${ic("back",20)}</button><div class="steps" aria-label="Hapi 2 nga 3"><i class="on"></i><i class="on"></i><i></i></div><button class="ibtn ghost" data-act="back" aria-label="Mbyll">${ic("x",20)}</button></div>
+   <h2 class="sh-title">${c.l}</h2><p class="sh-sub">Një foto dhe disa fjalë mjaftojnë.</p>
+   ${dup&&!S.confirms[dup.id]?`<div class="dup"><div class="dup-head">${ic("spark",16)}Mund të jetë raportuar tashmë afër teje</div><div class="dup-item"><div><b>${esc(dup.t)}</b><small>${RST[dup.st]}, ${dup.n} konfirmime</small></div><button class="btn sm primary" data-act="rdup:${dup.id}">Po, është ky</button></div></div>`:""}
+   <label class="photo-drop" id="rDrop">${R.photo?`<img src="${R.photo}" alt="Foto e problemit"><span class="retake">Ndrysho foton</span>`:`${ic("camera",30)}<span>Shto një foto</span>`}<input type="file" accept="image/*" capture="environment" id="rPhoto" class="sr"></label>
+   <label class="field"><span>Përshkrimi</span><textarea id="rDesc" rows="3" maxlength="400" placeholder="P.sh. Puseta pa kapak para hyrjes së ndërtesës">${esc(R.desc)}</textarea></label>
+   <div class="loc-row">${ic("pin",22)}<div><b id="rLocT">${R.loc?R.loc.label:"Në "+h.name}</b><small id="rLocS">${R.loc?R.loc.acc:"Përdor GPS-in për vendndodhje më të saktë"}</small></div><button class="btn ghost sm" data-act="rloc" id="rLocB">${R.loc?"Rifresko":"Përdor GPS"}</button></div>
+   <p class="privacy">${ic("user",15)}Emri yt nuk shfaqet publikisht te raportimi.</p>
+   <button class="btn primary block" data-act="rsend">Dërgo raportimin</button>`;
+}
+function bindReport(){const ph=$("#rPhoto"),ds=$("#rDesc");if(ph)ph.addEventListener("change",e=>{const f=e.target.files&&e.target.files[0];if(!f)return;if(R.photo)URL.revokeObjectURL(R.photo);R.photo=URL.createObjectURL(f);$("#rDrop").innerHTML=`<img src="${R.photo}" alt="Foto e problemit"><span class="retake">Ndrysho foton</span>`;$("#rDrop").appendChild(ph);haptic(8)});if(ds)ds.addEventListener("input",()=>R.desc=ds.value)}
+function doneHTML(title,text,id,track=true){return `<div class="done"><svg class="done-check" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36"/><path d="M24 41l11 11 21-23"/></svg><h2 class="sh-title">${title}</h2><p>${text}</p>${track?`<div class="animate"><div class="track" style="--p:0">${RST.map((_,i)=>`<i class="${i===0?"on cur":""}"></i>`).join("")}</div><div class="track-l"><span>Raportuar</span><span>Zgjidhur</span></div></div>`:""}<div class="row2"><button class="btn ghost" data-act="back">Mbyll</button><button class="btn primary" data-act="rview:${id}">Shiko raportimin</button></div></div>`}
+function fireConfetti(){setTimeout(()=>{const c=$(".done-check");if(c){const r=c.getBoundingClientRect();confetti(r.left+r.width/2,r.top+r.height/2)}},520);haptic(25)}
+
+/* ================= AI assistant (local demo) ================= */
+let aiBusy=false;
+function openAI(){const h=hood();const el=openScreen({title:"Pyet asistentin",body:`<div class="chat" id="chat"><div class="msg ai">Përshëndetje! Pyetmë për investimet, projektet dhe shërbimet në ${h.name}. Çdo përgjigje për paratë publike vjen me burimin e saj.</div></div><div class="sugg" id="sugg">${AIQ.map((q,i)=>`<button data-act="ask:${i}">${q}</button>`).join("")}</div><p class="ai-note">Demonstrim: përgjigjet llogariten nga të dhënat ilustruese të aplikacionit.</p>`,foot:`<form class="composer" id="aiForm"><input id="aiIn" placeholder="Shkruaj pyetjen…" autocomplete="off" enterkeyhint="send" aria-label="Pyetja"><button class="send" aria-label="Dërgo">${ic("send",19)}</button></form>`});
+  $("#aiForm",el).addEventListener("submit",e=>{e.preventDefault();const i=$("#aiIn",el);const q=i.value.trim();if(!q)return;i.value="";askAI(q)})}
+function aiAnswer(q){const h=hood(),n=norm(q),mine=PROJECTS.filter(p=>p.h===h.id);
+  if(/shkoll|cerdh|arsim/.test(n)){const ps=mine.filter(p=>p.c==="arsim"),other=PROJECTS.filter(p=>p.c==="arsim"&&p.h!==h.id);
+    return{text:ps.length?`Në ${h.name} është listuar ${ps.length===1?"1 projekt":ps.length+" projekte"} në arsim:\n`+ps.map(p=>`• ${p.t} (${p.y}): kontrata ${p.con?eur(p.con):"ende jo"}, realizimi ${p.prog}%.`).join("\n"):`Për ${h.name} nuk ka projekte arsimore të listuara. Në Prishtinë: `+other.map(p=>`${p.t} në ${hoodName(p.h)}`).join(", ")+".",src:[["e-Prokurimi","Kontratat për objektet arsimore"],["Buxheti i Komunës 2026","Investimet kapitale në arsim"]]}}
+  if(/planifik|realizuar|ende|pa realiz/.test(n)){const ps=mine.filter(p=>p.prog<100);return{text:ps.length?`Këto projekte në ${h.name} nuk janë realizuar ende plotësisht:\n`+ps.map(p=>`• ${p.t}: ${ST[p.st].toLowerCase()}, ${p.prog}% e realizuar.`).join("\n"):`Të gjitha projektet e listuara në ${h.name} janë përfunduar.`,src:[["Buxheti i Komunës 2026 dhe 2027","Projektet e planifikuara"],["e-Prokurimi","Statusi i tenderëve dhe kontratave"]]}}
+  if(/invest|para|shpenz|buxhet/.test(n)){const m=n.match(/20(1[7-9]|2[0-6])/),y=m?+m[0]:2017,ser=series(h),sum=ser.slice(y-2017).reduce((a,b)=>a+b,0),mi=ser.indexOf(Math.max(...ser));
+    return{text:`Nga viti ${y} deri në 2026, në ${h.name} janë planifikuar investime publike prej rreth ${eur(sum)}, afërsisht ${eur(sum/h.pop)} për banor.\nViti me investimet më të mëdha ishte ${2017+mi}, me ${eur(ser[mi])}.`,src:[[`Buxhetet e Komunës ${y}–2026`,"Tabelat e investimeve kapitale sipas viteve"],["Raportet vjetore financiare","Realizimi i buxhetit, Komuna e Prishtinës"]]}}
+  if(/park|loj|femij|gjelb/.test(n)){const i=hidx(h.id),c=CENT[i];let best=null,bd=1e9;STATIC_POIS.filter(p=>p.layer==="gjelber").forEach(p=>{const d=Math.hypot(p.x-c[0],p.y-c[1]);if(d<bd){bd=d;best=p}});
+    return{text:`Më afër qendrës së lagjes është "${best.name}" në ${hoodName(best.h)}, rreth ${Math.max(100,Math.round(bd*8/50)*50)} m në këmbë.`,src:[["OpenStreetMap","Parqet dhe hapësirat rekreative (shembull)"]],act:`<button class="btn sm primary" data-act="parkmap:${best.id}">${ic("map",16)}Shiko në hartë</button>`}}
+  if(/problem|raport|grop/.test(n))return{text:`Në ${h.name} janë raportuar ${h.rep} probleme dhe ${h.res} janë zgjidhur (${Math.round(h.res/h.rep*100)}%). Koha mesatare e zgjidhjes është ${h.days} ditë.`,src:[["Raportimet e qytetarëve","Të dhënat e aplikacionit Lagjja"]]};
+  if(/uj|rrym|nderpre/.test(n))return{text:NOTIFS.filter(x=>x.k==="uje"||x.k==="rryme").map(x=>`• ${x.t}: ${x.d}`).join("\n"),src:[["Njoftimet e ndërmarrjeve publike","Ujësjellësi dhe operatori i rrymës"]]};
+  return{text:"Për këtë pyetje nuk kam ende të dhëna. Provo të pyesësh për investimet, projektet e pa realizuara, shkollat, parqet ose problemet në lagjen tënde.",src:[]}}
+function askAI(q){if(aiBusy)return;const chat=$("#chat");if(!chat)return;aiBusy=true;const sb=chat.closest(".sbody");const sg=$("#sugg");if(sg)sg.remove();
+  chat.insertAdjacentHTML("beforeend",`<div class="msg me">${esc(q)}</div><div class="msg ai" id="aiTyping"><span class="typing"><i></i><i></i><i></i></span></div>`);sb.scrollTo({top:sb.scrollHeight,behavior:"smooth"});
+  const a=aiAnswer(q);setTimeout(()=>{const m=$("#aiTyping");m.removeAttribute("id");m.textContent="";const words=a.text.split(/(\s+)/);let i=0;const step=()=>{m.textContent+=words.slice(i,i+3).join("");i+=3;sb.scrollTop=sb.scrollHeight;if(i<words.length)setTimeout(step,RM?0:28);else{if(a.src.length)m.insertAdjacentHTML("beforeend",`<div class="srcs">${a.src.map(([t,s])=>`<button class="src" data-act="doc">${ic("doc",16)}<span><b>${t}</b><small>${s}</small></span></button>`).join("")}</div>`);if(a.act)m.insertAdjacentHTML("beforeend",a.act);sb.scrollTo({top:sb.scrollHeight,behavior:"smooth"});aiBusy=false}};step()},RM?50:750)}
+
+/* ================= Actions ================= */
+let DEFER=null;addEventListener("beforeinstallprompt",e=>{e.preventDefault();DEFER=e});
+const CP={cat:"njoftim",scope:"lagje"};
+const ACT={
+ tab:t=>setTab(t),
+ back:()=>closeTop(),
+ report:()=>{Object.assign(R,{step:1,cat:null,photo:null,desc:"",loc:null});openSheet(reportHTML(),{report:true})},
+ rcat:k=>{R.cat=k;R.step=2;setSheet(reportHTML());bindReport();haptic(8)},
+ rback:()=>{R.step=1;setSheet(reportHTML())},
+ rloc:(_,b)=>{if(!navigator.geolocation){toast("Kjo pajisje nuk e jep vendndodhjen","pin");return}b.innerHTML=`<span class="spin"></span>`;b.disabled=true;
+   navigator.geolocation.getCurrentPosition(p=>{R.loc={label:`${p.coords.latitude.toFixed(5)}, ${p.coords.longitude.toFixed(5)}`,acc:`Saktësia rreth ${Math.round(p.coords.accuracy)} m`};$("#rLocT").textContent=R.loc.label;$("#rLocS").textContent=R.loc.acc;b.textContent="Rifresko";b.disabled=false;haptic(10)},
+   ()=>{b.textContent="Përdor GPS";b.disabled=false;toast("Vendndodhja nuk u lejua. Raportimi lidhet me lagjen.","pin")},{enableHighAccuracy:true,timeout:9000})},
+ rsend:()=>{const d=R.desc.trim();if(d.length<5&&!R.photo){const t=$("#rDesc");t.classList.remove("shake");void t.offsetWidth;t.classList.add("shake");t.focus();toast("Shkruaj një përshkrim të shkurtër ose shto një foto","alert");return}
+   const rep={id:"m"+Date.now(),t:d?(d.length>64?d.slice(0,62)+"…":d):RCATS[R.cat].l,c:R.cat,h:S.hood,st:0,n:1,ago:"tani",mine:true,loc:R.loc};S.myReports.unshift(rep);save();
+   setSheet(doneHTML("Raportimi u dërgua","Do të njoftohesh sa herë që ndryshon statusi. Fqinjët mund ta konfirmojnë.",rep.id));fireConfetti();renderHome(false);renderRail();if(mapReady&&LAY.has("probleme")){removeLayer("probleme");setTimeout(()=>addLayer("probleme"),250)}},
+ rdup:id=>{S.confirms[id]=true;save();const r=allReports().find(x=>x.id===id);setSheet(doneHTML("Konfirmimi u shtua",`Problemi tani ka ${r.n+1} konfirmime. Sa më shumë konfirmime, aq më shpejt trajtohet.`,id,false));fireConfetti()},
+ rview:id=>{swapTop();openReports(S.myReports.some(r=>r.id===id)?"mine":"lagje",id)},
+ reports:()=>openReports("lagje"),
+ myreports:()=>openReports("mine"),
+ rtab:k=>{RT=k;segSet($(`[data-act="rtab:${k}"]`),k);$("#rList").innerHTML=rlistHTML()},
+ rdetail:id=>openReportDetail(id),
+ confirm:id=>{S.confirms[id]=!S.confirms[id];if(!S.confirms[id])delete S.confirms[id];save();const r=allReports().find(x=>x.id===id),on=!!S.confirms[id];
+   $$(`[data-act="confirm:${id}"]`).forEach(b=>{const v=b.dataset.variant;b.innerHTML=confirmInner(r,v);b.setAttribute("aria-pressed",on);if(v==="card")b.classList.toggle("on",on);else{b.classList.toggle("primary",!on);b.classList.toggle("ghost",on)}if(on)burst(b,"var(--green)")});
+   haptic(on?14:6);if(on)toast("Faleminderit! Konfirmimi u shtua")},
+ project:id=>openProject(id),
+ poiproj:id=>{swapTop();openProject(id)},
+ follow:(id,b)=>{S.follows[id]=!S.follows[id];save();const on=S.follows[id];b.classList.toggle("primary",!on);b.classList.toggle("ghost",on);$("span",b).textContent=on?"Po e ndjek":"Ndiq projektin";haptic(10);toast(on?"Do të njoftohesh për çdo ndryshim":"Nuk e ndjek më projektin","bell")},
+ share:id=>share(proj(id).t,`${proj(id).t}, ${hoodName(proj(id).h)}: ${ST[proj(id).st]}`),
+ sharepost:id=>{const p=allPosts().find(x=>x.id===id);share("Lagjja",p.text)},
+ doc:()=>toast("Në versionin e plotë hapet dokumenti origjinal","doc"),
+ onmap:id=>{closeAll();setTab("map");setTimeout(()=>focusProject(id),RM?80:380)},
+ parkmap:pid=>{closeAll();setTab("map");setTimeout(()=>{const p=STATIC_POIS.find(x=>x.id===pid);if(!LAY.has("gjelber"))ACT.layer("gjelber");zoomTo(p.x,p.y,2.6);setTimeout(()=>{const g=$(`#mPois [data-poi="${pid}"]`);if(g)g.classList.add("focus")},500)},RM?80:380)},
+ hoodpick:ctx=>openHoodPicker(ctx),
+ pickhood:a=>{const[id,ctx]=a.split("|");closeTop();if(ctx==="invest"){I.hood=id;renderInvest()}else if(id!==S.hood)setHood(id)},
+ notifs:()=>openNotifs(),
+ notif:(id,b)=>{S.read[id]=true;save();b.classList.remove("unread");refreshBadges();const n=NOTIFS.find(x=>x.id===id);if(n.ref)openProject(n.ref)},
+ readall:()=>{NOTIFS.forEach(n=>S.read[n.id]=true);save();$$(".nrow.unread").forEach(e=>e.classList.remove("unread"));refreshBadges();toast("Të gjitha u shënuan si të lexuara")},
+ profile:()=>openProfile(),
+ proposals:()=>openProposals(),
+ propnew:()=>openSheet(`<h2 class="sh-title">Propozo një ide</h2><p class="sh-sub">Fqinjët votojnë 30 ditë. Rezultati i dërgohet këshillit të lagjes.</p><label class="field"><span>Titulli</span><input id="pqT" maxlength="80" placeholder="P.sh. Ulëse te stacioni i autobusit"></label><label class="field"><span>Përshkrimi</span><textarea id="pqD" rows="3" maxlength="300" placeholder="Çfarë problemi zgjidh dhe ku?"></textarea></label><button class="btn primary block" data-act="proppub">Publiko propozimin</button>`),
+ proppub:()=>{const t=$("#pqT").value.trim(),d=$("#pqD").value.trim();if(t.length<4){const e=$("#pqT");e.classList.remove("shake");void e.offsetWidth;e.classList.add("shake");e.focus();return}const q={id:"uq"+Date.now(),t,d:d||"Pa përshkrim.",pro:0,con:0,days:30,by:S.name||"Ti"};S.props.unshift(q);save();closeTop();const l=$("#propList");if(l){l.insertAdjacentHTML("afterbegin",propCard(q));l.firstElementChild.classList.add("rcard","new")}toast("Propozimi u publikua")},
+ vote:a=>{const[id,d]=a.split("|");if(S.votes[id]===d)delete S.votes[id];else S.votes[id]=d;save();const q=allProps().find(x=>x.id===id),card=$(`[data-prop="${id}"]`);if(!card)return;const v=S.votes[id],pro=q.pro+(v==="pro"?1:0),con=q.con+(v==="con"?1:0),tot=pro+con||1;
+   $(".vbar2 .pro",card).style.flexGrow=pro||.001;$(".vbar2 .con",card).style.flexGrow=con||.001;$(".vmeta span",card).innerHTML=`<b>${Math.round(pro/tot*100)}%</b> pro, ${fmtN(pro+con)} vota`;
+   $$(".vbtn",card).forEach(b=>{const on=b.dataset.act.endsWith("|"+v);b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});haptic(12);if(v){burst($(`.vbtn.${v}`,card),v==="pro"?"var(--green)":"var(--coral)");toast("Vota u regjistrua","vote")}},
+ compare:()=>openCompare(),
+ metric:(k,b)=>{$$(".chip",b.parentElement).forEach(c=>c.classList.toggle("on",c===b));renderCmp(k);haptic(5)},
+ ai:()=>openAI(),
+ ask:i=>askAI(AIQ[+i]),
+ like:(id,b)=>{S.liked[id]=!S.liked[id];if(!S.liked[id])delete S.liked[id];save();const p=allPosts().find(x=>x.id===id),on=!!S.liked[id],n=p.likes+(on?1:0);
+   $$(`[data-act="like:${id}"]`).forEach(x=>{x.classList.toggle("on",on);x.setAttribute("aria-pressed",on);$("span",x).textContent=n;if(on){x.classList.remove("pop");void x.offsetWidth;x.classList.add("pop")}});if(on)burst($(".ic",b));haptic(on?12:5)},
+ comments:id=>{const p=allPosts().find(x=>x.id===id);const sample=p.mine?[]:[{a:"Gent L.",t:"Faleminderit që e ndatë!"},{a:"Mimoza T.",t:"Shumë e dobishme, do t'ua tregoj edhe fqinjëve."}];const list=()=>[...(S.comments[id]||[]),...sample].map(c=>`<div class="cm">${avatar(c.a,"sm")}<div><b>${esc(c.a)}</b><p>${esc(c.t)}</p></div></div>`).join("")||`<p class="muted">Ende pa komente.</p>`;
+   openSheet(`<h2 class="sh-title">Komentet</h2><div class="clist" id="clist">${list()}</div><form class="composer" id="cmForm"><input id="cmIn" placeholder="Shkruaj një koment…" autocomplete="off" enterkeyhint="send" aria-label="Komenti"><button class="send" aria-label="Dërgo">${ic("send",19)}</button></form>`);
+   $("#cmForm").addEventListener("submit",e=>{e.preventDefault();const t=$("#cmIn").value.trim();if(!t)return;(S.comments[id]=S.comments[id]||[]).unshift({a:S.name||"Ti",t});save();$("#cmIn").value="";$("#clist").innerHTML=list();$("#clist").firstElementChild.classList.add("step-in");$$(`[data-cc="${id}"]`).forEach(s=>s.textContent=p.com+S.comments[id].length);haptic(8)})},
+ scope:(k,b)=>{C.scope=k;segSet(b,k);$("#feed").innerHTML=feedHTML();haptic(5)},
+ pcat:(k,b)=>{C.cat=k;$$(".chip",b.parentElement).forEach(c=>c.classList.toggle("on",c===b));$("#feed").innerHTML=feedHTML()},
+ compose:()=>{CP.scope=C.scope;CP.cat="njoftim";openSheet(`<h2 class="sh-title">Shkruaj për fqinjët</h2><label class="field"><span>Mesazhi</span><textarea id="cpText" rows="4" maxlength="500" placeholder="Çfarë duhet të dinë fqinjët?"></textarea></label><div class="field"><span>Kategoria</span><div class="chips">${Object.entries(PCAT).map(([k,c])=>`<button class="chip ${k===CP.cat?"on":""}" data-act="ccat:${k}">${c.l}</button>`).join("")}</div></div><div class="field"><span>Kush e sheh</span>${seg("cscope",[["lagje","Vetëm "+hood().name],["qytet","Gjithë Prishtina"]],CP.scope)}</div><p class="privacy">${ic("user",15)}Mos shkruaj adresa ose numra telefoni në postim.</p><button class="btn primary block" data-act="cpub">Publiko</button>`)},
+ ccat:(k,b)=>{CP.cat=k;$$(".chip",b.parentElement).forEach(c=>c.classList.toggle("on",c===b))},
+ cscope:(k,b)=>{CP.scope=k;segSet(b,k)},
+ cpub:()=>{const t=$("#cpText").value.trim();if(t.length<3){const e=$("#cpText");e.classList.remove("shake");void e.offsetWidth;e.classList.add("shake");e.focus();return}
+   S.posts.unshift({id:"u"+Date.now(),a:S.name||"Ti",h:S.hood,s:CP.scope,c:CP.cat,ago:"tani",likes:0,com:0,text:t,mine:true});save();closeTop();C.scope=CP.scope;C.cat="all";if(TAB!=="community")setTab("community");renderCommunity();const f=$("#feed .post");if(f)f.classList.add("new");$("#v-community").scrollTo({top:0});renderHome(false);toast("U publikua")},
+ year:k=>{I.year=k==="all"?"all":+k;renderInvest()},
+ ybar:y=>{I.year=(I.year==+y)?"all":+y;renderInvest(false);haptic(5)},
+ icat:k=>{I.cat=k;renderInvest()},
+ ist:k=>{I.st=k==="all"?"all":+k;renderInvest()},
+ clearf:()=>{Object.assign(I,{year:"all",cat:"all",st:"all"});renderInvest()},
+ layer:id=>{const b=$(`[data-act="layer:${id}"]`);if(LAY.has(id)){LAY.delete(id);removeLayer(id)}else{LAY.add(id);addLayer(id)}const on=LAY.has(id);if(b){b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)}haptic(6)},
+ zoom:k=>{if(k==="me"){const i=hidx(S.hood);zoomTo(CENT[i][0],CENT[i][1],2.1);const c=$(`.mcell[data-hood="${S.hood}"]`);if(c){c.classList.remove("pulse");void c.getBBox();c.classList.add("pulse")}selectHood(S.hood)}else zoomAround(500,530,MV.k*(k==="in"?1.6:1/1.6),true)},
+ mcclose:()=>selectHood(null),
+ sethood:id=>setHood(id),
+ investhood:id=>{I.hood=id;setTab("invest");renderInvest()},
+ theme:(k,b)=>{S.theme=k;save();applyTheme();segSet(b,k)},
+ pushperm:(_,b)=>{const sw=$("#pushSw");if(S.push){S.push=false;save();sw.classList.remove("on");b.setAttribute("aria-pressed","false");return}
+   if(!("Notification" in window)){toast("Në aplikacionin nativ, njoftimet vijnë përmes Push Notifications","bell");return}
+   Notification.requestPermission().then(p=>{S.push=p==="granted";save();sw.classList.toggle("on",S.push);b.setAttribute("aria-pressed",S.push);toast(S.push?"Njoftimet u aktivizuan":"Pajisja nuk i lejoi njoftimet","bell")}).catch(()=>toast("Njoftimet nuk mund të aktivizohen këtu","bell"))},
+ install:()=>{if(DEFER){DEFER.prompt();DEFER.userChoice.finally(()=>DEFER=null);return}openSheet(`<h2 class="sh-title">Instalo Lagjja</h2><p class="sh-sub">Kur faqja hapet nga një adresë HTTPS, mund ta shtosh në ekranin kryesor si aplikacion.</p><div class="inst"><div>${ic("share",22)}<span><b>iPhone / iPad (Safari)</b>Prek Shpërndaj, pastaj "Add to Home Screen".</span></div><div>${ic("download",22)}<span><b>Android (Chrome)</b>Prek menynë ⋮, pastaj "Install app".</span></div><div>${ic("home",22)}<span><b>Kompjuter (Chrome, Edge)</b>Prek ikonën e instalimit në shiritin e adresës.</span></div></div><button class="btn primary block" data-act="back">Në rregull</button>`)},
+ reset:()=>openSheet(`<h2 class="sh-title">Të fshihen të dhënat?</h2><p class="sh-sub">Fshihen emri, lagjja, votat, raportimet dhe postimet e ruajtura në këtë pajisje. Prezantimi fillon nga e para.</p><div class="row2"><button class="btn ghost" data-act="back">Anulo</button><button class="btn danger" data-act="resetok">Fshi</button></div>`),
+ resetok:()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()},
+};
+function share(title,text){if(navigator.share){navigator.share({title,text}).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText(text).then(()=>toast("Teksti u kopjua")).catch(()=>toast("Ndarja nuk mbështetet këtu","share"))}else toast("Ndarja nuk mbështetet këtu","share")}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-act]");if(!a||a.disabled)return;const s=a.dataset.act,i=s.indexOf(":"),cmd=i<0?s:s.slice(0,i),arg=i<0?undefined:s.slice(i+1);if(ACT[cmd]){e.preventDefault();ACT[cmd](arg,a,e)}});
+document.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches&&e.target.matches("article[data-act]")){e.preventDefault();e.target.click()}});
+
+/* ================= Theme, PWA ================= */
+const MQ=matchMedia("(prefers-color-scheme: dark)");
+function applyTheme(){const dark=S.theme==="dark"||(S.theme==="auto"&&MQ.matches);document.documentElement.dataset.theme=dark?"dark":"light";$("#themeColor").content=dark?"#0D1321":"#EDF0F4"}
+MQ.addEventListener&&MQ.addEventListener("change",()=>{if(S.theme==="auto")applyTheme()});
+function setupPWA(){try{const icon=size=>{const c=document.createElement("canvas");c.width=c.height=size;const x=c.getContext("2d"),s=size/64;x.scale(s,s);x.fillStyle="#2448D8";x.beginPath();x.roundRect?x.roundRect(0,0,64,64,18):x.rect(0,0,64,64);x.fill();x.lineJoin="round";x.lineWidth=3;[[[14,17],[33,12],[35,30],[16,36],"#fff"],[[39,13],[52,21],[50,36],[40,31],"#A6B6F2"],[[19,41],[37,35],[50,41],[45,52],[22,52],"#F2B33D"]].forEach(p=>{const col=p.pop();x.fillStyle=x.strokeStyle=col;x.beginPath();p.forEach(([a,b],i)=>i?x.lineTo(a,b):x.moveTo(a,b));x.closePath();x.fill();x.stroke()});return c.toDataURL("image/png")};
+  const i192=icon(192),i512=icon(512);const at=document.createElement("link");at.rel="apple-touch-icon";at.href=icon(180);document.head.appendChild(at);
+  if(location.protocol.startsWith("http")){const m={name:"Lagjja",short_name:"Lagjja",description:"Lagjja jote, transparente.",start_url:location.href.split("#")[0],scope:location.href.split("#")[0].replace(/[^/]*$/,""),display:"standalone",orientation:"portrait",background_color:"#2448D8",theme_color:"#2448D8",lang:"sq",icons:[{src:i192,sizes:"192x192",type:"image/png"},{src:i512,sizes:"512x512",type:"image/png",purpose:"any maskable"}]};const l=document.createElement("link");l.rel="manifest";l.href=URL.createObjectURL(new Blob([JSON.stringify(m)],{type:"application/manifest+json"}));document.head.appendChild(l)}}catch(e){}}
+
+/* ================= Splash & onboarding ================= */
+function splash(){return new Promise(res=>{const sp=$("#splash");sp.innerHTML=`${mosaic({hl:S.onboarded?S.hood:"qendra",cls:"splash-mo",delays:true})}<div class="wordmark">Lagjja<small>Prishtina</small></div>`;setTimeout(()=>{sp.classList.add("out");applyTheme();res();setTimeout(()=>sp.remove(),650)},RM?300:2050)})}
+const SLIDES=[
+ {t:"Shiko ku shkojnë paratë publike",d:"Çdo investim në lagjen tënde, nga plani te realizimi, me dokumentet origjinale.",art:`<svg viewBox="0 0 280 230" aria-hidden="true"><g class="ob-doc"><rect x="22" y="18" width="120" height="74" rx="14" fill="var(--surface)" stroke="var(--line)"/><rect x="38" y="36" width="64" height="8" rx="4" fill="var(--ink-3)" opacity=".5"/><rect x="38" y="52" width="88" height="6" rx="3" fill="var(--ink-3)" opacity=".25"/><rect x="38" y="64" width="72" height="6" rx="3" fill="var(--ink-3)" opacity=".25"/><circle cx="128" cy="24" r="12" fill="var(--green)"/><path d="M122 24l4 4 7-8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>${[60,96,78,128,158].map((h,i)=>`<rect class="ob-bar" style="--i:${i}" x="${34+i*46}" y="${206-h}" width="34" height="${h}" rx="9" fill="var(--blue)" opacity="${.3+i*.17}"/>`).join("")}<rect x="18" y="206" width="244" height="4" rx="2" fill="var(--dash)"/><g class="ob-coin"><circle cx="236" cy="40" r="28" fill="var(--gold)"/><text x="236" y="41" text-anchor="middle" dominant-baseline="middle" font-size="28" font-weight="800" fill="#fff" font-family="var(--display)">€</text></g></svg>`},
+ {t:"Raporto problemin, ndiq zgjidhjen",d:"Fotografo, shëno vendin dhe shiko çdo hap derisa problemi të mbyllet.",art:`<svg viewBox="0 0 280 230" aria-hidden="true"><g stroke="var(--bg)" stroke-width="7" stroke-linejoin="round"><path d="M30 34 128 20 138 104 44 120Z" fill="var(--t1)"/><path d="M146 20 250 40 240 114 152 104Z" fill="var(--t2)"/><path d="M44 128 138 112 148 170 58 180Z" fill="var(--t3)"/><path d="M154 112 238 122 230 176 160 174Z" fill="var(--coral-soft)"/></g><g class="ob-pin"><path transform="translate(196 150)" d="M0 0C-4 -8 -18 -15 -18 -30a18 18 0 1 1 36 0C18 -15 4 -8 0 0z" fill="var(--coral)" stroke="#fff" stroke-width="3"/><circle cx="196" cy="120" r="7" fill="#fff"/></g><line x1="40" y1="208" x2="240" y2="208" stroke="var(--dash)" stroke-width="4" stroke-linecap="round"/><line class="ob-line" x1="40" y1="208" x2="240" y2="208" stroke-linecap="round"/>${[0,1,2,3,4].map(i=>`<circle class="ob-dot" style="--i:${i}" cx="${40+i*50}" cy="208" r="9"/>`).join("")}</svg>`},
+ {t:"Fol me fqinjët",d:"Njoftime, ide dhe votime për lagjen. Pa adresa private, vetëm komunitet.",art:`<svg viewBox="0 0 280 230" aria-hidden="true"><g class="ob-b" style="--i:0"><rect x="18" y="20" width="40" height="40" rx="14" fill="var(--violet-soft)"/><rect x="66" y="16" width="170" height="54" rx="20" fill="var(--surface)" stroke="var(--line)"/><rect x="84" y="32" width="110" height="8" rx="4" fill="var(--ink-3)" opacity=".45"/><rect x="84" y="47" width="80" height="7" rx="3.5" fill="var(--ink-3)" opacity=".25"/></g><g class="ob-b" style="--i:1"><rect x="62" y="88" width="170" height="54" rx="20" fill="var(--blue)"/><rect x="80" y="104" width="120" height="8" rx="4" fill="#fff" opacity=".85"/><rect x="80" y="119" width="70" height="7" rx="3.5" fill="#fff" opacity=".55"/><rect x="240" y="96" width="40" height="40" rx="14" fill="var(--gold-soft)"/></g><g class="ob-b" style="--i:2"><rect x="18" y="164" width="40" height="40" rx="14" fill="var(--green-soft)"/><rect x="66" y="158" width="140" height="50" rx="20" fill="var(--surface)" stroke="var(--line)"/><rect x="84" y="176" width="88" height="8" rx="4" fill="var(--ink-3)" opacity=".45"/><path d="M226 196s-12-7-14-14a7.5 7.5 0 0 1 14-4 7.5 7.5 0 0 1 14 4c-2 7-14 14-14 14z" fill="var(--coral)"/></g></svg>`},
+];
+function showOnboard(){return new Promise(res=>{let idx=0,sel=null;const ob=document.createElement("div");ob.id="onboard";
+  ob.innerHTML=`<div class="ob-card" role="dialog" aria-label="Mirë se erdhe në Lagjja"><div class="ob-top"><button class="ob-skip" data-ob="skip">Kalo</button></div><div class="ob-slides" id="obS">${SLIDES.map((s,i)=>`<section class="ob-slide ${i===0?"play":""}"><div class="ob-art">${s.art}</div><h2>${s.t}</h2><p>${s.d}</p></section>`).join("")}<section class="ob-slide ob-pick"><h2>Ku banon?</h2><p>Prek lagjen tënde në hartë. Mund ta ndryshosh kurdo.</p><div class="pick-wrap">${mosaic({cls:"pick-mo",labels:true,pick:true})}</div><label class="field"><span>Si të thërrasim? (opsionale)</span><input class="input" id="obName" maxlength="40" placeholder="Emri yt" autocomplete="given-name"></label></section></div><div class="ob-foot"><div class="dots" aria-hidden="true">${[0,1,2,3].map(i=>`<i class="${i===0?"on":""}"></i>`).join("")}</div><button class="btn primary" id="obNext">Vazhdo</button></div></div>`;
+  document.body.appendChild(ob);const sl=$("#obS",ob),btn=$("#obNext",ob),slides=$$(".ob-slide",ob);
+  const upd=()=>{$$(".dots i",ob).forEach((d,i)=>d.classList.toggle("on",i===idx));if(slides[idx])slides[idx].classList.add("play");$(".ob-skip",ob).style.visibility=idx===3?"hidden":"visible";if(idx===3){btn.textContent=sel?"Hyr në "+hood(sel).name:"Zgjidh lagjen";btn.disabled=!sel}else{btn.textContent="Vazhdo";btn.disabled=false}};
+  sl.addEventListener("scroll",()=>{const n=Math.round(sl.scrollLeft/sl.clientWidth);if(n!==idx){idx=n;upd()}},{passive:true});
+  const go=n=>sl.scrollTo({left:n*sl.clientWidth,behavior:RM?"auto":"smooth"});
+  const choose=id=>{sel=id;$$(".pick-mo .cell",ob).forEach(c=>c.classList.toggle("me",c.dataset.hood===id));$$(".pick-mo .mlbl",ob).forEach(t=>t.classList.toggle("me",t.dataset.lbl===id));haptic(10);upd()};
+  ob.addEventListener("click",e=>{const c=e.target.closest("[data-hood]");if(c){choose(c.dataset.hood);return}if(e.target.closest('[data-ob="skip"]'))go(3)});
+  ob.addEventListener("keydown",e=>{const c=e.target.closest&&e.target.closest("[data-hood]");if(c&&(e.key==="Enter"||e.key===" ")){e.preventDefault();choose(c.dataset.hood)}});
+  btn.addEventListener("click",()=>{if(idx<3){go(idx+1);return}if(!sel)return;S.onboarded=true;S.hood=sel;S.name=$("#obName",ob).value.trim().slice(0,40);save();ob.classList.add("out");setTimeout(()=>ob.remove(),520);res()});
+})}
+function startHome(){renderAll(true);movePill()}
+function renderAll(anim){renderHome(anim);renderInvest(false);renderCommunity();renderRail();if(mapReady)mapRefresh()}
+
+/* ================= Init ================= */
+(function init(){
+  geom();renderTabbar();renderAll(false);
+  $$(".view").forEach(v=>v.addEventListener("scroll",()=>v.classList.toggle("scrolled",v.scrollTop>30),{passive:true}));
+  addEventListener("resize",()=>{movePill();syncStack()});
+  setupPWA();movePill();
+  splash().then(()=>S.onboarded?startHome():showOnboard().then(startHome));
+})();
+</script>
+</body>
+</html>
