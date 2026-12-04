@@ -1,4 +1,4 @@
-# Lagjja: statusi i projektit (v1.023)
+# Lagjja: statusi i projektit (v1.067)
 
 Ky dokument shpjegon, në shqip të thjeshtë, çfarë ka aplikacioni, nga vijnë të dhënat dhe çfarë mbetet.
 
@@ -49,17 +49,28 @@ sh tools/update_data.sh
 ```
 Shkarkon tenderët e rinj nga KRPP dhe rindërton projektet. Raportet e reja financiare shtohen me `tools/extract_capital_annual.py`.
 
-## 6. Çfarë mbetet
-**Vendime që janë të tuat:**
-1. Push në GitHub (commit-et janë lokale).
-2. Ku vendoset backend-i (p.sh. Render, Fly.io).
-3. Email te KRPP për leje ripërdorimi të të dhënave (nuk kanë licencë të deklaruar).
-4. Shërbim pllakash për hartën para lansimit (serverët e OSM-së lejojnë vetëm përdorim të lehtë).
-5. Konsultim i shkurtër ligjor për të dhënat personale (fotot dhe raportimet).
+## 6. Çka kemi me bo (përditësuar 4.12.2026)
 
-**Të bllokuara nga jashtë:**
-- Njoftimet për ujë (KRU) dhe rrymë (KEDS).
-- Build-i nativ: kërkon Mac për iOS dhe Android Studio për Android.
+**Ajri në Prishtinë (IQAir): kodi është gati, aktivizohet më vonë**
+1. Krijo llogari falas te dashboard.iqair.com → API → plani "Community".
+2. Lexo kushtet e përdorimit të API-së: a lejojnë shfaqjen në një aplikacion publik falas, me përmendje të burimit? Nëse jo, mos e aktivizo.
+3. Kopjo çelësin dhe vendose në Cloudflare: Workers & Pages → `lagjja` → Settings → Variables and Secrets → sekreti `IQAIR_KEY`.
+
+**Vendime dhe të dhëna që i jep ti**
+- Emri i përgjegjësit dhe email-i i kontaktit te `www/privatesia.html` dhe `www/kushtet.html` (`[EMRI I PËRGJEGJËSIT]`, `[EMAIL-I I KONTAKTIT]`).
+- Sekreti `SALT` në Cloudflare: `/api/health` ende tregon `"salt":false`.
+- Paneli admin për moderim (kërkesë e Apple për komunitetin).
+- Email te KRPP për leje ripërdorimi të të dhënave (nuk kanë licencë të deklaruar).
+- Konsultim i shkurtër ligjor për të dhënat personale (raportimet, komentet).
+
+**Pret leje nga jashtë**
+- Trafiku Urban: pozita live e autobusëve (GPS). Kërkon marrëveshje me operatorin.
+- KRU (uji) dhe KEDS (rryma): ndërprerjet te Ballina. Kërkon leje me shkrim; tani ka vetëm lidhje.
+
+**Para App Store**
+- Build-i nativ: Mac për iOS, Android Studio për Android.
+- Ekranet dhe përshkrimet (shqip/anglisht), etiketat e privatësisë sipas `docs/APP_STORE_PRIVATESIA.md`.
+- Shërbim pllakash për hartën (serverët e OSM-së lejojnë vetëm përdorim të lehtë).
 
 ## 7. Versionet
 Versioni shfaqet pranë emrit "Lagjja" në aplikacion. Çdo hap ka commit-in e vet, ndaj mund të kthehemi te çdo version i mëparshëm.

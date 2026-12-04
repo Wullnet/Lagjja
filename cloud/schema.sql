@@ -81,3 +81,9 @@ CREATE TABLE IF NOT EXISTS news (           -- titujt e lajmeve (vetëm titull, 
   ts      INTEGER NOT NULL
 );
 CREATE INDEX IF NOT EXISTS news_ts ON news (ts DESC);
+
+CREATE TABLE IF NOT EXISTS air (            -- ajri në Prishtinë nga IQAir (një rresht, rifreskohet çdo 30 min)
+  id   INTEGER PRIMARY KEY,
+  at   INTEGER NOT NULL,
+  data TEXT NOT NULL
+);

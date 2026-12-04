@@ -40,6 +40,32 @@ async function deviceHash(req, env) {
   const h = await crypto.subtle.digest("SHA-256", data);
   return [...new Uint8Array(h)].slice(0, 16).map((b) => b.toString(16).padStart(2, "0")).join("");
 }
+/* Etiketë anonime e autorit (vetëm për bllokim): nuk kthehet në ID të pajisjes */
+async function tagRows(rows) {
+  return Promise.all(rows.map(async ({ device, ...r }) => {
+    const h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("a:" + device));
+    r.a = [...new Uint8Array(h)].slice(0, 5).map((b) => b.toString(16).padStart(2, "0")).join("");
+    return r;
+  }));
+}
+async function airPrishtina(env) {
+  if (!env.IQAIR_KEY) return { on: false };
+  await env.DB.prepare("CREATE TABLE IF NOT EXISTS air (id INTEGER PRIMARY KEY, at INTEGER NOT NULL, data TEXT NOT NULL)").run();
+  const row = await env.DB.prepare("SELECT at, data FROM air WHERE id = 1").first();
+  const now = Date.now();
+  if (row && now - row.at < 30 * 60 * 1000) return JSON.parse(row.data);
+  try {
+    const r = await fetch(`https://api.airvisual.com/v2/nearest_city?lat=42.6629&lon=21.1655&key=${encodeURIComponent(env.IQAIR_KEY)}`, { headers: { Accept: "application/json" } });
+    const j = await r.json();
+    const pol = j && j.status === "success" && j.data && j.data.current && j.data.current.pollution;
+    if (!pol || typeof pol.aqius !== "number") throw new Error("pa të dhëna");
+    const out = { on: true, city: j.data.city, aqi: pol.aqius, main: pol.mainus, ts: pol.ts, src: "IQAir" };
+    await env.DB.prepare("INSERT INTO air (id, at, data) VALUES (1, ?1, ?2) ON CONFLICT(id) DO UPDATE SET at = ?1, data = ?2").bind(now, JSON.stringify(out)).run();
+    return out;
+  } catch (e) {
+    return row ? { ...JSON.parse(row.data), stale: true } : { on: false };
+  }
+}
 const today = () => new Date().toISOString().slice(0, 10);
 
 async function allow(env, dev, kind) {
@@ -100,6 +126,11 @@ async function api(req, env, ctx, url) {
     });
   }
 
+  /* Ajri në Prishtinë nga IQAir (vetëm kur çelësi IQAIR_KEY është vendosur). Një thirrje në 30 min për gjithë përdoruesit. */
+  if (p === "/api/air" && req.method === "GET") {
+    return cached(req, ctx, 600, () => airPrishtina(env));
+  }
+
   /* Titujt e lajmeve (mbushen nga detyra e planifikuar) */
   if (p === "/api/news" && req.method === "GET") {
     return cached(req, ctx, 300, async () => {
@@ -115,9 +146,9 @@ async function api(req, env, ctx, url) {
     return cached(req, ctx, 30, async () => {
       const now = Date.now();
       const r = await env.DB.prepare(
-        "SELECT p.id, p.hood, p.scope, p.cat, p.body, p.ts, (SELECT COUNT(*) FROM comments c WHERE c.target = 'p:' || p.id AND c.hidden = 0) com FROM posts p WHERE p.hidden = 0 AND p.exp > ?2 AND (p.hood = ?1 OR p.scope = 'qytet') ORDER BY p.ts DESC LIMIT 40"
+        "SELECT p.id, p.hood, p.scope, p.cat, p.body, p.ts, p.device, (SELECT COUNT(*) FROM comments c WHERE c.target = 'p:' || p.id AND c.hidden = 0) com FROM posts p WHERE p.hidden = 0 AND p.exp > ?2 AND (p.hood = ?1 OR p.scope = 'qytet') ORDER BY p.ts DESC LIMIT 40"
       ).bind(hood, now).all();
-      return r.results;
+      return tagRows(r.results);
     });
   }
 
@@ -125,8 +156,8 @@ async function api(req, env, ctx, url) {
     const target = url.searchParams.get("target") || "";
     if (!/^[pj]:[\w.-]{1,48}$/.test(target)) return err(req, "Objekti nuk është i saktë");
     return cached(req, ctx, 20, async () => {
-      const r = await env.DB.prepare("SELECT id, body, ts FROM comments WHERE target = ?1 AND hidden = 0 ORDER BY ts DESC LIMIT 50").bind(target).all();
-      return r.results;
+      const r = await env.DB.prepare("SELECT id, body, ts, device FROM comments WHERE target = ?1 AND hidden = 0 ORDER BY ts DESC LIMIT 50").bind(target).all();
+      return tagRows(r.results);
     });
   }
 
@@ -225,7 +256,7 @@ const NEWS_SOURCES = [
   { s: "Koha", url: "https://www.koha.net/rss", kind: "atom", z: 0 },
 ];
 const PRISHTINA = /prishtin|kryeqytet/i;
-const KRONIKA = /aksident|humb(i|ën)? jetën|vdes|vdiq|vdekje|vrar|vras|plagos|lëndo|lëndua|sulm|rrah|therr|dhun|kërcën|armë|arrest|ndalohet|mbajtje|burg|dënua|dënim|gjykat|prokurori|vjedh|grabit|drog|kontraband|zjarr|trafikim|kidnap|rrëmb|pa shenja jete|i pajetë|e pajetë|vetëvra|helmua|mbyt/i;
+const KRONIKA = /aksident|humb(i|ën)? jetën|vdes|djeg|vdiq|vdekje|vrar|vras|plagos|lëndo|lëndua|sulm|rrah|therr|dhun|kërcën|armë|arrest|ndalohet|mbajtje|burg|dënua|dënim|gjykat|prokurori|vjedh|grabit|drog|kontraband|zjarr|trafikim|kidnap|rrëmb|pa shenja jete|i pajetë|e pajetë|vetëvra|helmua|mbyt/i;
 const MIN_AGE_H = 12;
 
 const unCdata = (s) => (s || "").replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#8211;/g, "–").replace(/&#8217;/g, "’").replace(/\s+/g, " ").trim();

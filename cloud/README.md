@@ -13,6 +13,15 @@ Lajmet merren vetë çdo orë (Cron Trigger, minuta 7).
 
 Çdo push në `main` e publikon versionin e ri automatikisht.
 
+## Ajri në Prishtinë (IQAir), opsional
+Karta "Ajri sot në Prishtinë" del vetëm kur serveri ka çelësin e IQAir.
+1. Krijo llogari falas te dashboard.iqair.com → API → plani "Community".
+2. **Lexo kushtet e përdorimit të API-së** dhe konfirmo që lejojnë shfaqjen në një aplikacion publik falas, me përmendje të burimit.
+3. Cloudflare → Workers & Pages → `lagjja` → **Settings → Variables and Secrets** → shto sekretin `IQAIR_KEY`.
+4. Serveri e thërret IQAir më së shumti një herë në 30 minuta (48 herë në ditë, nën kufirin falas prej 500 në ditë) dhe e ruan në tabelën `air`.
+
+Pa çelës, `/api/air` kthen `{"on":false}` dhe karta nuk shfaqet.
+
 ## Publikimi me token (alternativa)
 ```bash
 cd cloud && npm install && CLOUDFLARE_API_TOKEN=... npx wrangler deploy
@@ -33,6 +42,7 @@ Hap `http://localhost:8787/?` dhe në konsolë vendos `window.LAGJJA_API=""` par
 | GET | `/api/posts?hood=` | postimet e lagjes dhe të qytetit | 30 s |
 | GET | `/api/comments?target=p:ID` | komentet | 20 s |
 | GET | `/api/counts?ids=a,b` | votat dhe "Çka sheh në terren" | 60 s |
+| GET | `/api/air` | ajri në Prishtinë (IQAir), vetëm me `IQAIR_KEY` | 10 min + 30 min në D1 |
 | POST | `/api/posts`, `/api/comments`, `/api/vote`, `/api/field`, `/api/flag`, `/api/reports` | shkrimet | — |
 
 Shkrimet kërkojnë kokën `X-Lagjja-Device` (ID e rastësishme e pajisjes, ruhet vetëm si hash).

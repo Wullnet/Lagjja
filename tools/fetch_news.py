@@ -41,7 +41,7 @@ MEDIA = [
 PRISHTINA = re.compile(r"prishtin|kryeqytet", re.I)
 # Të gjitha lajmet për Prishtinën, përveç kronikës së zezë (NOT_DAILY). DAILY mbahet për filtrim të mundshëm më vonë.
 DAILY = re.compile(r"\bujë|\buji|\bujit|rrym|keds|\bkru\b|rrug|trafik|autobus|transport|mbeturin|ndot|ajri|ngroh|termokos|shkoll|çerdh|punime|mbyll|parkim|kanaliz|reshje|borë|bora|vërshim|ndriçim|\bpark|semafor|qarkullim", re.I)
-NOT_DAILY = re.compile(r"aksident|humb(i|ën)? jetën|vdes|vdiq|vdekje|vrar|vras|plagos|lëndo|lëndua|sulm|rrah|therr|dhun|kërcën|armë|arrest|ndalohet|mbajtje|burg|dënua|dënim|gjykat|prokurori|vjedh|grabit|drog|kontraband|zjarr|trafikim|kidnap|rrëmb|pa shenja jete|i pajetë|e pajetë|vetëvra|helmua|mbyt", re.I)  # kronika e zezë
+NOT_DAILY = re.compile(r"aksident|humb(i|ën)? jetën|vdes|djeg|vdiq|vdekje|vrar|vras|plagos|lëndo|lëndua|sulm|rrah|therr|dhun|kërcën|armë|arrest|ndalohet|mbajtje|burg|dënua|dënim|gjykat|prokurori|vjedh|grabit|drog|kontraband|zjarr|trafikim|kidnap|rrëmb|pa shenja jete|i pajetë|e pajetë|vetëvra|helmua|mbyt", re.I)  # kronika e zezë
 MIN_AGE_H = 12
 ROOT = Path(__file__).resolve().parent.parent
 STORE = ROOT / "data" / "lajme.json"
