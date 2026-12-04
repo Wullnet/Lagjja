@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-title" content="Lagjja">
 <meta name="format-detection" content="telephone=no">
 <meta name="description" content="Lagjja: investimet publike, harta, raportimet dhe komuniteti i lagjes tënde në Prishtinë.">
-<title>Lagjja v1.057 · Prishtina</title>
+<title>Lagjja v1.058 · Prishtina</title>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%232448D8'/%3E%3Cg stroke-linejoin='round' stroke-width='3'%3E%3Cpath d='M14 17 33 12 35 30 16 36Z' fill='%23fff' stroke='%23fff'/%3E%3Cpath d='M39 13 52 21 50 36 40 31Z' fill='%23A6B6F2' stroke='%23A6B6F2'/%3E%3Cpath d='M19 41 37 35 50 41 45 52 22 52Z' fill='%23F2B33D' stroke='%23F2B33D'/%3E%3C/g%3E%3C/svg%3E">
@@ -630,7 +630,10 @@ body.reporting .fab .ic{transform:rotate(45deg)}
 @media (prefers-reduced-motion:reduce){.animate .inv-tile,.animate .inv-hood,.animate .bar .val{animation:none}}
 .vcount{margin:0;font-size:13.5px;color:var(--ink-2);min-height:1px}.vcount b{color:var(--ink)}
 .cm-flag{margin-top:4px;font-size:12px;font-weight:600;color:var(--ink-3);min-height:32px}
-.sheet-layer{bottom:var(--kb,0px)}#stack{bottom:var(--kb,0px)}
+.sheet-layer{bottom:calc(var(--kb,0px) - var(--gap,0px))}#stack{bottom:calc(var(--kb,0px) - var(--gap,0px))}
+.tabbar{bottom:calc(var(--gap,0px) * -1)}
+.sbody{padding-bottom:calc(var(--sab) + 32px + var(--gap,0px))}.sfoot{padding-bottom:calc(var(--sab) + 10px + var(--gap,0px))}
+.sheet{padding-bottom:calc(max(var(--sab),12px) + var(--gap,0px))}
 html,body{min-height:100vh;min-height:-webkit-fill-available}
 .tabbar::after{content:"";position:absolute;left:0;right:0;top:100%;height:240px;background:var(--bg);pointer-events:none}
 .sheet::after{content:"";position:absolute;left:0;right:0;top:100%;height:240px;background:var(--surface);pointer-events:none}
@@ -639,7 +642,7 @@ html:has(#splash:not(.out)){background:#2448D8}
 .vbar{min-height:calc(var(--sat) + 48px)}
 .gitem,.btn,.chip,.tab,.vbtn{touch-action:manipulation}
 a.gitem{color:inherit;text-decoration:none}
-@supports (-webkit-touch-callout:none){body{-webkit-touch-callout:none}.sheet{padding-bottom:max(var(--sab),12px)}}
+@supports (-webkit-touch-callout:none){body{-webkit-touch-callout:none}}
 .tl{list-style:none;margin:0;padding:16px 16px 4px;position:relative}
 .tl::before{content:"";position:absolute;left:29px;top:30px;bottom:30px;width:2px;background:var(--line);border-radius:2px}
 .tl-fill{position:absolute;left:29px;top:30px;width:2px;height:0;background:var(--blue);border-radius:2px;transition:height .45s var(--ease)}
@@ -2241,7 +2244,7 @@ function renderTabbar(){$("#tabbar").innerHTML=`<span class="tab-pill" id="tabPi
   <button class="tab" data-act="tab:invest" data-tab="invest">${ic("invest")}<span>Investimet</span></button>
   <button class="tab" data-act="tab:community" data-tab="community">${ic("users")}<span>Komuniteti</span></button>`}
 function movePill(){const b=$(".tabbar .tab.on"),p=$("#tabPill");if(!b||!p)return;const w=Math.min(b.offsetWidth-6,92);p.style.width=w+"px";p.style.transform=`translateX(${b.offsetLeft+(b.offsetWidth-w)/2}px)`}
-function renderRail(){const unread=NOTIFS.filter(n=>!S.read[n.id]).length;$("#rail").innerHTML=`<div class="brand">${LOGO}<span>Lagjja <sup class="ver">v1.057</sup></span></div>
+function renderRail(){const unread=NOTIFS.filter(n=>!S.read[n.id]).length;$("#rail").innerHTML=`<div class="brand">${LOGO}<span>Lagjja <sup class="ver">v1.058</sup></span></div>
   ${[["home","home","Ballina"],["map","map","Harta"],["invest","invest","Investimet"],["community","users","Komuniteti"]].map(([t,i,l])=>`<button class="rlink ${TAB===t?"on":""}" data-act="tab:${t}" data-tab="${t}">${ic(i,20)}${l}</button>`).join("")}
   <div class="rsep"></div>
   <button class="rlink" data-act="reports">${ic("clock",20)}Raportimet</button>
@@ -2419,7 +2422,7 @@ function openProfile(){const h=hood();openScreen({title:"Profili",body:`
    <button class="gitem" data-act="guide">${ic("doc",20)}<span>Si lexohet</span><b></b>${ic("chev",18)}</button>
    <button class="gitem" data-act="sources">${ic("doc",20)}<span>Burimet e të dhënave</span><b></b>${ic("chev",18)}</button>
   </div>
-  <p class="foot">Lagjja informon banorët e Prishtinës me të dhëna nga burime publike, të shënuara çdo herë. Nuk është aplikacion zyrtar i Komunës.<br><small style="opacity:.7">v1.057 · ${diagText()}</small></p>`});
+  <p class="foot">Lagjja informon banorët e Prishtinës me të dhëna nga burime publike, të shënuara çdo herë. Nuk është aplikacion zyrtar i Komunës.<br><small style="opacity:.7">v1.058 · ${diagText()}</small></p>`});
   const ni=$("#nameIn");ni.addEventListener("change",()=>{S.name=ni.value.trim().slice(0,40);save();renderHome(false);renderRail();toast("Emri u ruajt")});ni.addEventListener("keydown",e=>{if(e.key==="Enter")ni.blur()})}
 
 function openHoodPicker(ctx=""){const cur=ctx==="invest"?(I.hood||S.hood):S.hood;
@@ -2770,7 +2773,11 @@ function applyA11y(){document.documentElement.style.setProperty("--zoom",S.fs||1
   /* kthim mbrapa me tërheqje nga skaji i majtë, si te iOS */
   let sx=0,sy=0,sw=false;addEventListener("touchstart",e=>{const t=e.touches[0];sw=t.clientX<24&&OV.length>0&&!e.target.closest(".ba,.hscroll,.chips,.bus-img");sx=t.clientX;sy=t.clientY},{passive:true});
   addEventListener("touchend",e=>{if(!sw)return;sw=false;const t=e.changedTouches[0];if(t.clientX-sx>80&&Math.abs(t.clientY-sy)<60){closeTop();haptic(6)}},{passive:true})})();
-function diagText(){try{const vv=window.visualViewport,cs=getComputedStyle(document.documentElement),sab=cs.getPropertyValue("--sab").trim(),probe=document.createElement("div");probe.style.cssText="position:fixed;left:0;bottom:0;width:1px;height:1px;padding-bottom:env(safe-area-inset-bottom,0px)";document.body.appendChild(probe);const ib=Math.round(parseFloat(getComputedStyle(probe).paddingBottom)||0);probe.remove();const standalone=(navigator.standalone||matchMedia("(display-mode: standalone)").matches)?"ekran i plotë":"shfletues";return `${standalone} · ${innerWidth}×${innerHeight} · ekrani ${screen.width}×${screen.height} · viewport ${vv?Math.round(vv.height):"-"} · poshtë ${ib}`}catch(e){return ""}}
+function diagText(){try{const vv=window.visualViewport,cs=getComputedStyle(document.documentElement),sab=cs.getPropertyValue("--sab").trim(),probe=document.createElement("div");probe.style.cssText="position:fixed;left:0;bottom:0;width:1px;height:1px;padding-bottom:env(safe-area-inset-bottom,0px)";document.body.appendChild(probe);const ib=Math.round(parseFloat(getComputedStyle(probe).paddingBottom)||0);probe.remove();const standalone=(navigator.standalone||matchMedia("(display-mode: standalone)").matches)?"ekran i plotë":"shfletues";return `${standalone} · bosh ${getComputedStyle(document.documentElement).getPropertyValue("--gap").trim()||"0px"} · ${innerWidth}×${innerHeight} · ekrani ${screen.width}×${screen.height} · viewport ${vv?Math.round(vv.height):"-"} · poshtë ${ib}`}catch(e){return ""}}
+function fixGap(){let gap=0;try{const sa=navigator.standalone===true||matchMedia("(display-mode: standalone)").matches,nat=window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform();
+  if(sa&&!nat&&innerHeight>innerWidth){const d=Math.max(screen.width,screen.height)-innerHeight;if(d>8&&d<90)gap=Math.round(d)}}catch(e){}
+  document.documentElement.style.setProperty("--gap",gap+"px")}
+fixGap();addEventListener("resize",fixGap);addEventListener("orientationchange",()=>setTimeout(fixGap,300));
 function nativeBar(dark){try{const P=window.Capacitor&&window.Capacitor.Plugins&&window.Capacitor.Plugins.StatusBar;if(P){P.setStyle({style:dark?"DARK":"LIGHT"})}}catch(e){}}
 function applyTheme(){applyA11y();const dark=S.theme==="dark"||(S.theme==="auto"&&MQ.matches);document.documentElement.dataset.theme=dark?"dark":"light";nativeBar(dark);$("#themeColor").content=dark?"#0D1321":"#EDF0F4"}
 MQ.addEventListener&&MQ.addEventListener("change",()=>{if(S.theme==="auto")applyTheme()});
@@ -2779,7 +2786,7 @@ function setupPWA(){try{const icon=size=>{const c=document.createElement("canvas
   if(location.protocol.startsWith("http")){const m={name:"Lagjja",short_name:"Lagjja",description:"Lagjja jote, transparente.",start_url:location.href.split("#")[0],scope:location.href.split("#")[0].replace(/[^/]*$/,""),display:"standalone",orientation:"portrait",background_color:"#2448D8",theme_color:"#2448D8",lang:"sq",icons:[{src:i192,sizes:"192x192",type:"image/png"},{src:i512,sizes:"512x512",type:"image/png",purpose:"any maskable"}]};const l=document.createElement("link");l.rel="manifest";l.href=URL.createObjectURL(new Blob([JSON.stringify(m)],{type:"application/manifest+json"}));document.head.appendChild(l)}}catch(e){}}
 
 /* ================= Splash & onboarding ================= */
-function splash(){return new Promise(res=>{const sp=$("#splash");sp.innerHTML=`${mosaic({hl:S.onboarded?S.hood:"qendra",cls:"splash-mo",delays:true})}<div class="wordmark">Lagjja<small>Prishtina · v1.057</small></div>`;setTimeout(()=>{sp.classList.add("out");applyTheme();res();setTimeout(()=>sp.remove(),650)},RM?300:2050)})}
+function splash(){return new Promise(res=>{const sp=$("#splash");sp.innerHTML=`${mosaic({hl:S.onboarded?S.hood:"qendra",cls:"splash-mo",delays:true})}<div class="wordmark">Lagjja<small>Prishtina · v1.058</small></div>`;setTimeout(()=>{sp.classList.add("out");applyTheme();res();setTimeout(()=>sp.remove(),650)},RM?300:2050)})}
 const SLIDES=[
  {t:"Investimet në lagjen tënde",d:"Çka po punohet, çka ka përfunduar nga 2020 dhe çka vjen vitin e ardhshëm. Vetëm nga dokumentet zyrtare të Komunës.",art:`<svg viewBox="0 0 280 230" aria-hidden="true"><g class="ob-doc"><rect x="22" y="18" width="120" height="74" rx="14" fill="var(--surface)" stroke="var(--line)"/><rect x="38" y="36" width="64" height="8" rx="4" fill="var(--ink-3)" opacity=".5"/><rect x="38" y="52" width="88" height="6" rx="3" fill="var(--ink-3)" opacity=".25"/><rect x="38" y="64" width="72" height="6" rx="3" fill="var(--ink-3)" opacity=".25"/><circle cx="128" cy="24" r="12" fill="var(--green)"/><path d="M122 24l4 4 7-8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>${[60,96,78,128,158].map((h,i)=>`<rect class="ob-bar" style="--i:${i}" x="${34+i*46}" y="${206-h}" width="34" height="${h}" rx="9" fill="var(--blue)" opacity="${.3+i*.17}"/>`).join("")}<rect x="18" y="206" width="244" height="4" rx="2" fill="var(--dash)"/><g class="ob-coin"><circle cx="236" cy="40" r="28" fill="var(--gold)"/><text x="236" y="41" text-anchor="middle" dominant-baseline="middle" font-size="28" font-weight="800" fill="#fff" font-family="var(--display)">€</text></g></svg>`},
  {t:"Raporto një problem",d:"Fotografo dhe shëno vendin e problemit. Për tani, raportimi ruhet vetëm në telefonin tënd.",art:`<svg viewBox="0 0 280 230" aria-hidden="true"><g stroke="var(--bg)" stroke-width="7" stroke-linejoin="round"><path d="M30 34 128 20 138 104 44 120Z" fill="var(--t1)"/><path d="M146 20 250 40 240 114 152 104Z" fill="var(--t2)"/><path d="M44 128 138 112 148 170 58 180Z" fill="var(--t3)"/><path d="M154 112 238 122 230 176 160 174Z" fill="var(--coral-soft)"/></g><g class="ob-pin"><path transform="translate(196 150)" d="M0 0C-4 -8 -18 -15 -18 -30a18 18 0 1 1 36 0C18 -15 4 -8 0 0z" fill="var(--coral)" stroke="#fff" stroke-width="3"/><circle cx="196" cy="120" r="7" fill="#fff"/></g><line x1="40" y1="208" x2="240" y2="208" stroke="var(--dash)" stroke-width="4" stroke-linecap="round"/><line class="ob-line" x1="40" y1="208" x2="240" y2="208" stroke-linecap="round"/>${[0,1,2,3,4].map(i=>`<circle class="ob-dot" style="--i:${i}" cx="${40+i*50}" cy="208" r="9"/>`).join("")}</svg>`},
