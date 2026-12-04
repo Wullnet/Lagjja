@@ -12,9 +12,9 @@ binding = "DB"
 database_name = "lagjja-db"
 database_id = "054687fa-1e7a-4252-b2ac-4f02f8f56551"
 
-# Lajmet merren çdo orë (minuta 7, që të mos bien në të njëjtën kohë me të tjerët).
+# Lajmet merren çdo 30 minuta (minutat 7 dhe 37, që të mos bien në të njëjtën kohë me të tjerët).
 [triggers]
-crons = ["7 * * * *"]
+crons = ["7,37 * * * *"]
 
 [observability]
 enabled = true

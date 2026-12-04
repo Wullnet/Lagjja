@@ -1,4 +1,4 @@
-# Lagjja: statusi i projektit (v1.067)
+# Lagjja: statusi i projektit (v1.071)
 
 Ky dokument shpjegon, në shqip të thjeshtë, çfarë ka aplikacioni, nga vijnë të dhënat dhe çfarë mbetet.
 
@@ -54,7 +54,11 @@ Shkarkon tenderët e rinj nga KRPP dhe rindërton projektet. Raportet e reja fin
 **Ajri në Prishtinë (IQAir): kodi është gati, aktivizohet më vonë**
 1. Krijo llogari falas te dashboard.iqair.com → API → plani "Community".
 2. Lexo kushtet e përdorimit të API-së: a lejojnë shfaqjen në një aplikacion publik falas, me përmendje të burimit? Nëse jo, mos e aktivizo.
-3. Kopjo çelësin dhe vendose në Cloudflare: Workers & Pages → `lagjja` → Settings → Variables and Secrets → sekreti `IQAIR_KEY`.
+3. Kopjo çelësin dhe vendose në Cloudflare (formati i përgjigjes `nearest_city` u verifikua me dokumentimin e IQAir më 4.12.2026): Workers & Pages → `lagjja` → Settings → Variables and Secrets → sekreti `IQAIR_KEY`.
+
+**Në fund, pasi aplikacioni të jetë plotësuar (vendim i 5.12.2026)**
+- Dërgimi i raportimeve te Komuna me email: fillimisht butoni "Dërgo te Komuna" nga email-i i vetë banorit, pastaj letër zyrtare te Komuna për dërgim automatik. Deri atëherë raportimet nuk dërgohen te asnjë institucion; ndarja sipas drejtorive është gati (karta "Kush kujdeset për këtë").
+- Ajri: IQAir pret çelësin. Burimet zyrtare nuk janë live: faqja e Komunës ("Parametrat e ndotësve të ajrit, pilot projekt") lidhet me `air.fara.io`, që nuk përgjigjet, dhe me raporte të viteve 2016–2018; `airqualitykosova.rks-gov.net` ridrejton te `cons.rks-gov.net` (kontrolluar 5.12.2026). Alternativë e mundshme: stacionet e IHMK përmes AQICN (duhet token dhe lexim i kushteve).
 
 **Vendime dhe të dhëna që i jep ti**
 - Emri i përgjegjësit dhe email-i i kontaktit te `www/privatesia.html` dhe `www/kushtet.html` (`[EMRI I PËRGJEGJËSIT]`, `[EMAIL-I I KONTAKTIT]`).
@@ -64,11 +68,13 @@ Shkarkon tenderët e rinj nga KRPP dhe rindërton projektet. Raportet e reja fin
 - Konsultim i shkurtër ligjor për të dhënat personale (raportimet, komentet).
 
 **Pret leje nga jashtë**
+- Parkimi (Prishtina Parking): zonat, çmimet dhe pagesa me SMS shtohen kur rregullorja e ndryshuar (votuar nga Kuvendi në nëntor 2026) të publikohet zyrtarisht. Rregullorja e 2023 u anulua pjesërisht nga Gjykata Supreme në shtator 2025; mediat japin çmime të ndryshme.
 - Trafiku Urban: pozita live e autobusëve (GPS). Kërkon marrëveshje me operatorin.
 - KRU (uji) dhe KEDS (rryma): ndërprerjet te Ballina. Kërkon leje me shkrim; tani ka vetëm lidhje.
 
 **Para App Store**
 - Build-i nativ: Mac për iOS, Android Studio për Android.
+- Shkurtoret e ikonës (prek gjatë ikonën: Kërko, Autobusët, Numrat e emergjencës, Të rejat): provo në iPhone/Android pas build-it nativ, sidomos hapjen kur aplikacioni është i mbyllur.
 - Ekranet dhe përshkrimet (shqip/anglisht), etiketat e privatësisë sipas `docs/APP_STORE_PRIVATESIA.md`.
 - Shërbim pllakash për hartën (serverët e OSM-së lejojnë vetëm përdorim të lehtë).
 

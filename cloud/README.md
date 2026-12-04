@@ -2,7 +2,7 @@
 
 Një Worker i vetëm (`lagjja`) shërben aplikacionin (`www/`) dhe API-n e komunitetit (`/api/*`).
 Databaza është D1 `lagjja-db` (Evropë Lindore), e krijuar më 4.12.2026 me tabelat nga `schema.sql`.
-Lajmet merren vetë çdo orë (Cron Trigger, minuta 7).
+Lajmet merren vetë çdo 30 minuta (Cron Trigger, minutat 7 dhe 37). Titujt e mediave ruhen menjëherë, por shfaqen vetëm 12 orë pas publikimit.
 
 ## Publikimi pa token (rekomandohet): nga GitHub
 1. Cloudflare → **Workers & Pages** → **Create** → **Import a repository** → zgjidh `Wullnet/Lagjja`.

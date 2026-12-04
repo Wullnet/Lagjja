@@ -9,5 +9,31 @@
   },
   "android": {
     "backgroundColor": "#2448D8"
+  },
+  "plugins": {
+    "AppShortcuts": {
+      "shortcuts": [
+        {
+          "id": "search",
+          "title": "Kërko",
+          "iosIcon": "magnifyingglass"
+        },
+        {
+          "id": "bus",
+          "title": "Autobusët",
+          "iosIcon": "bus"
+        },
+        {
+          "id": "sos",
+          "title": "Numrat e emergjencës",
+          "iosIcon": "phone.fill"
+        },
+        {
+          "id": "news",
+          "title": "Të rejat në Prishtinë",
+          "iosIcon": "newspaper"
+        }
+      ]
+    }
   }
 }

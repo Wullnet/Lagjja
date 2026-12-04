@@ -134,7 +134,7 @@ async function api(req, env, ctx, url) {
   /* Titujt e lajmeve (mbushen nga detyra e planifikuar) */
   if (p === "/api/news" && req.method === "GET") {
     return cached(req, ctx, 300, async () => {
-      const r = await env.DB.prepare("SELECT t, s, z, d, h, u FROM news ORDER BY d DESC, h DESC LIMIT 80").all();
+      const r = await env.DB.prepare("SELECT t, s, z, d, h, u FROM news WHERE z = 1 OR ts <= ?1 ORDER BY d DESC, h DESC LIMIT 80").bind(Date.now() - MIN_AGE_H * 3600000).all();
       return { at: new Date().toISOString(), items: r.results };
     });
   }
@@ -254,6 +254,7 @@ const NEWS_SOURCES = [
   { s: "ATV", url: "https://atvlive.tv/feed", kind: "rss", z: 0 },
   { s: "Vox Kosova", url: "https://voxkosova.com/sq/rss.xml", kind: "rss", z: 0 },
   { s: "Koha", url: "https://www.koha.net/rss", kind: "atom", z: 0 },
+  { s: "Telegrafi", url: "https://telegrafi.com/feeds/feed.rss", kind: "rss", z: 0 },
 ];
 const PRISHTINA = /prishtin|kryeqytet/i;
 const KRONIKA = /aksident|humb(i|ën)? jetën|vdes|djeg|vdiq|vdekje|vrar|vras|plagos|lëndo|lëndua|sulm|rrah|therr|dhun|kërcën|armë|arrest|ndalohet|mbajtje|burg|dënua|dënim|gjykat|prokurori|vjedh|grabit|drog|kontraband|zjarr|trafikim|kidnap|rrëmb|pa shenja jete|i pajetë|e pajetë|vetëvra|helmua|mbyt/i;
@@ -295,8 +296,9 @@ async function refreshNews(env) {
         if (isNaN(when)) continue;
         if (src.z) { if (!it.u.startsWith("https://prishtina.rks-gov.net/")) continue; }
         else {
-          const age = (now - when.getTime()) / 3600000;
-          if (age < MIN_AGE_H || !PRISHTINA.test(it.t) || KRONIKA.test(it.t)) continue;
+          // Kandidati ruhet menjëherë (feed-et si Telegrafi mbajnë vetëm ~2 orë lajme), por /api/news
+          // e shfaq vetëm pasi të kalojnë MIN_AGE_H orë nga publikimi (Ligji 08/L-205, neni 6.2.3).
+          if (!PRISHTINA.test(it.t) || KRONIKA.test(it.t)) continue;
         }
         rows.push({ ...it, ...ksParts(when), s: src.s, z: src.z, ts: when.getTime() });
       }

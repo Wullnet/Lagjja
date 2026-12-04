@@ -37,6 +37,8 @@ MEDIA = [
     ("Vox Kosova", "https://voxkosova.com/sq/rss.xml", "rss"),
     # Koha: robots.txt dhe faqet e tjera kërkojnë verifikim Cloudflare; përdoret vetëm /rss që e publikon vetë (Atom).
     ("Koha", "https://www.koha.net/rss", "atom"),
+    # Telegrafi: robots.txt lejon /feeds/feed.rss (RSS që e shpall vetë), verifikuar më 5.12.2026.
+    ("Telegrafi", "https://telegrafi.com/feeds/feed.rss", "rss"),
 ]
 PRISHTINA = re.compile(r"prishtin|kryeqytet", re.I)
 # Të gjitha lajmet për Prishtinën, përveç kronikës së zezë (NOT_DAILY). DAILY mbahet për filtrim të mundshëm më vonë.
