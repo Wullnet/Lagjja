@@ -82,7 +82,7 @@ async function api(req, env, ctx, url) {
   const p = url.pathname.replace(/\/+$/, "");
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(req) });
 
-  if (p === "/api/health") return json(req, { ok: true, time: new Date().toISOString() });
+  if (p === "/api/health") return json(req, { ok: true, salt: !!env.SALT, time: new Date().toISOString() });
 
   /* Numrat e votave për disa projekte njëherësh */
   if (p === "/api/counts" && req.method === "GET") {
