@@ -106,10 +106,10 @@ def main():
     cut = (dt.date.today() - dt.timedelta(days=KEEP_DAYS)).isoformat()
     items = sorted((x for x in by.values() if x["d"] >= cut), key=lambda x: (x["d"], x.get("h", ""), x["t"]), reverse=True)[:MAX_ITEMS]
     STORE.write_text(json.dumps(items, ensure_ascii=False, indent=1))
-    js = "const LAJME=" + json.dumps(items, ensure_ascii=False, separators=(",", ":")) + ';const LAJME_AT="' + dt.date.today().isoformat() + '";'
+    js = "let LAJME=" + json.dumps(items, ensure_ascii=False, separators=(",", ":")) + ';let LAJME_AT="' + dt.date.today().isoformat() + '";'
     s = INDEX.read_text()
-    if re.search(r"^const LAJME=.*$", s, flags=re.M):
-        s = re.sub(r"^const LAJME=.*$", lambda m: js, s, count=1, flags=re.M)
+    if re.search(r"^(?:const|let) LAJME=.*$", s, flags=re.M):
+        s = re.sub(r"^(?:const|let) LAJME=.*$", lambda m: js, s, count=1, flags=re.M)
     else:
         s = s.replace("const NOTIFS=[];", js + "\nconst NOTIFS=[];", 1)
     INDEX.write_text(s)

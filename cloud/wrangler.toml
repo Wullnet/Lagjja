@@ -1,0 +1,20 @@
+name = "lagjja"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+
+# Aplikacioni (www/) shërbehet si skedarë statikë; /api/* shkon te Worker-i.
+[assets]
+directory = "../www"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "lagjja-db"
+database_id = "054687fa-1e7a-4252-b2ac-4f02f8f56551"
+
+# Lajmet merren çdo orë (minuta 7, që të mos bien në të njëjtën kohë me të tjerët).
+[triggers]
+crons = ["7 * * * *"]
+
+[observability]
+enabled = true

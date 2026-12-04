@@ -1,0 +1,13 @@
+{
+  "name": "lagjja-cloud",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:schema": "wrangler d1 execute lagjja-db --remote --file=schema.sql"
+  },
+  "devDependencies": {
+    "wrangler": "4.40.0"
+  }
+}
