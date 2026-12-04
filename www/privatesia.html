@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Politika e privatësisë · Lagjja</title>
+<style>
+:root{--bg:#EDF0F4;--surface:#fff;--ink:#14213D;--ink2:#4A5672;--line:rgba(20,33,61,.12);--blue:#2448D8;--soft:#E2E8FF}
+@media (prefers-color-scheme:dark){:root{--bg:#0D1321;--surface:#161E30;--ink:#E8ECF5;--ink2:#AEB7CB;--line:rgba(232,236,245,.12);--blue:#8EA2FF;--soft:rgba(92,124,255,.17)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,system-ui,sans-serif;padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));-webkit-text-size-adjust:100%}
+main{max-width:720px;margin:0 auto}
+h1{font:800 30px/1.15 ui-rounded,-apple-system,system-ui,sans-serif;margin:8px 0 4px;letter-spacing:-.02em}
+h2{font-size:19px;margin:28px 0 8px}
+p,li{color:var(--ink2)}
+ul{padding-left:20px}li{margin:4px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:4px 16px 16px;margin:14px 0}
+.note{background:var(--soft);border-radius:14px;padding:12px 14px;color:var(--ink);font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--ink);font-weight:650}
+a{color:var(--blue)}
+.meta{color:var(--ink2);font-size:14px}
+@media (max-width:520px){table,thead,tbody,tr,th,td{display:block}thead{display:none}tr{padding:8px 0;border-bottom:1px solid var(--line)}td{border:0;padding:2px 0}td:first-child{color:var(--ink);font-weight:650}}
+</style>
+</head>
+<body>
+<main>
+<p class="meta"><a href="./">← Kthehu te aplikacioni</a></p>
+<h1>Politika e privatësisë</h1>
+<p class="meta">Aplikacioni Lagjja · përditësuar më 4 dhjetor 2026 · <a href="#en">English summary</a></p>
+
+<div class="note">Shkurt: Lagjja nuk kërkon llogari, emër, email apo numër telefoni. Nuk ka reklama dhe nuk të ndjek. Ruan vetëm atë që shkruan ose voton ti, të lidhur me një ID të rastësishme të pajisjes, jo me identitetin tënd. Mund t'i fshish të gjitha nga aplikacioni, te <b>Profili → Fshi të dhënat e mia</b>.</div>
+
+<h2>1. Kush e përpunon</h2>
+<p>Përgjegjës për përpunimin e të dhënave është <b id="ctl">[EMRI I PËRGJEGJËSIT]</b>. Kontakti për çdo pyetje ose kërkesë: <b id="mail">[EMAIL-I I KONTAKTIT]</b>.</p>
+<p>Përpunimi bëhet sipas <b>Ligjit Nr. 06/L-082 për Mbrojtjen e të Dhënave Personale</b> të Republikës së Kosovës.</p>
+
+<h2>2. Çfarë të dhënash ruajmë</h2>
+<div class="card">
+<table>
+<thead><tr><th>Të dhëna</th><th>Kur krijohen</th><th>Ku ruhen</th></tr></thead>
+<tbody>
+<tr><td>ID e rastësishme e pajisjes</td><td>Gjenerohet në telefonin tënd herën e parë që përdor komunitetin. Nuk lidhet me emrin, numrin apo reklamat. Te serveri ruhet vetëm si hash (shifrim njëkahësh).</td><td>Telefoni dhe serveri</td></tr>
+<tr><td>Postimet dhe komentet</td><td>Kur i publikon. Shfaqen publikisht si "Banor", pa emër.</td><td>Serveri</td></tr>
+<tr><td>Votat (👍/👎) dhe "Çka sheh në terren"</td><td>Kur i prek këto butona. Një votë për pajisje për projekt.</td><td>Serveri</td></tr>
+<tr><td>Raportimet e problemeve (kategoria, përshkrimi, lagjja)</td><td>Kur dërgon një raportim.</td><td>Serveri</td></tr>
+<tr><td>Vendndodhja e përafërt e raportimit</td><td>Vetëm nëse shtyp "Përdor GPS" te një raportim. Ruhet e rrumbullakosur në rreth 10 metra. Pa GPS, raportimi lidhet vetëm me lagjen.</td><td>Serveri</td></tr>
+<tr><td>Lagjja që zgjedh, emri opsional, preferencat (tema, madhësia e shkrimit), projektet që ndjek, votat e tua në telefon</td><td>Kur i vendos.</td><td>Vetëm në telefonin tënd. Nuk dërgohen te serveri.</td></tr>
+<tr><td>Fotot</td><td>Aplikacioni i kompreson në telefon dhe heq vendndodhjen dhe të dhënat e kamerës. <b>Aktualisht fotot nuk dërgohen te serveri.</b></td><td>Vetëm në telefon</td></tr>
+</tbody></table>
+</div>
+
+<h2>3. Çfarë NUK ruajmë</h2>
+<ul>
+<li>Emrin, emailin, numrin e telefonit, adresën, fotografitë e tua apo kontaktet.</li>
+<li>Adresën IP në databazën tonë. (Si çdo shërbim në internet, infrastruktura e Cloudflare e sheh përkohësisht adresën IP për të përcjellë kërkesën; ne nuk e ruajmë.)</li>
+<li>Asnjë identifikues reklamash dhe asnjë mjet ndjekjeje apo analitike të palëve të treta.</li>
+</ul>
+<p>Aplikacioni nuk përdor cookies. Ruan preferencat e tua në hapësirën lokale të aplikacionit (localStorage).</p>
+
+<h2>4. Pse i përdorim</h2>
+<ul>
+<li><b>Komuniteti:</b> që fqinjët të shohin postimet, komentet dhe votat e njëri-tjetrit.</li>
+<li><b>Mbrojtja nga abuzimi:</b> ID e pajisjes na lejon të kufizojmë spamin (p.sh. 5 postime në ditë për pajisje) dhe të fshehim përmbajtjen e raportuar.</li>
+<li><b>Raportimet:</b> që problemet e raportuara të shihen nga banorët e lagjes.</li>
+</ul>
+<p>Baza ligjore: pëlqimi yt (kur zgjedh të shkruash, të votosh ose të përdorësh GPS) dhe interesi i ligjshëm për të mbrojtur shërbimin nga abuzimi.</p>
+<p><b>Raportimet nuk dërgohen te institucionet.</b> Lagjja nuk është pjesë e Komunës dhe nuk dërgon automatikisht asgjë te ndonjë institucion.</p>
+
+<h2>5. Sa kohë i ruajmë</h2>
+<ul>
+<li>Postimet për sende ose kafshë të humbura dhe ngjarjet fshihen automatikisht pas <b>30 ditësh</b>; postimet e tjera pas <b>180 ditësh</b>.</li>
+<li>Postimet ose komentet që raportohen nga 3 persona fshihen automatikisht nga pamja publike.</li>
+<li>Kufijtë ditorë të pajisjes fshihen pas 3 ditësh. Titujt e lajmeve fshihen pas 120 ditësh.</li>
+<li>Komentet, votat dhe raportimet ruhen derisa t'i fshish ti (shih pikën 7) ose derisa t'i fshijmë për shkak të abuzimit.</li>
+</ul>
+
+<h2>6. Me kë i ndajmë</h2>
+<ul>
+<li><b>Cloudflare, Inc.</b>: strehon aplikacionin dhe databazën (rajoni i databazës: Evropa Lindore). Vepron si përpunues në emrin tonë.</li>
+<li><b>Përdoruesit e tjerë:</b> postimet dhe komentet shfaqen publikisht, pa emër.</li>
+<li>Nuk shesim të dhëna dhe nuk i japim askujt për reklama. Mund t'i japim autoriteteve të drejtësisë vetëm kur e kërkon ligji.</li>
+</ul>
+<p>Lajmet e Komunës dhe titujt e mediave janë lidhje; kur i hap, del nga aplikacioni dhe vlen politika e atij faqeje.</p>
+
+<h2>7. Të drejtat e tua</h2>
+<p>Ke të drejtë të kërkosh qasje, korrigjim, fshirje, kufizim ose kundërshtim të përpunimit, dhe të marrësh të dhënat e tua.</p>
+<ul>
+<li><b>Fshirje e menjëhershme:</b> në aplikacion, <b>Profili → Fshi të dhënat e mia</b>. Fshin nga serveri postimet, komentet, votat dhe raportimet e lidhura me këtë pajisje, dhe ID-në e pajisjes.</li>
+<li><b>Çdo kërkesë tjetër:</b> shkruaj te kontakti i mësipërm. Përgjigjemi brenda 30 ditëve.</li>
+<li><b>Ankesë:</b> mund t'i drejtohesh Agjencisë për Informim dhe Privatësi (AIP) të Kosovës.</li>
+</ul>
+<p>Pasi lëshon një postim publik, nëse tjetër pajisje e ka kopjuar (p.sh. me pamje ekrani), ne nuk mund ta fshijmë kopjen e tyre.</p>
+
+<h2>8. Fëmijët</h2>
+<p>Lagjja nuk është e drejtuar për fëmijë të vegjël dhe nuk mbledh me qëllim të dhëna për ta. Nëse mendon se një fëmijë ka lënë të dhëna, na shkruaj dhe i fshijmë.</p>
+
+<h2>9. Përmbajtja e përdoruesve</h2>
+<p>Postimet dhe komentet nuk lejojnë numra telefoni, email-e apo lidhje, dhe aplikacioni i refuzon. Të kërkohet të mos publikosh adresa, targa apo foto të njerëzve pa leje, dhe të mos akuzosh persona me emër. Përmbajtja e papërshtatshme mund të fshihet.</p>
+
+<h2>10. Ndryshimet</h2>
+<p>Nëse ndryshojmë mënyrën si i përpunojmë të dhënat, e përditësojmë këtë faqe dhe datën lart. Për ndryshime të rëndësishme njoftojmë edhe brenda aplikacionit.</p>
+
+<h2 id="en">English summary</h2>
+<p>Lagjja needs no account, name, email or phone number, has no ads, and does not track you. It stores only what you write or vote, tied to a random device ID (stored on our server only as a one-way hash), not to your identity. Posts and comments are shown publicly as "Banor" (resident). Reports may include approximate location (about 10 m) only if you tap "Use GPS". Your neighbourhood, optional name, preferences, followed projects and photos stay on your phone; photos are not uploaded. We do not store IP addresses (Cloudflare processes them transiently to deliver requests), and there are no cookies, ad identifiers or third-party analytics. Data is hosted on Cloudflare (database region: Eastern Europe). You can delete all your server-side data in the app under <b>Profile → Delete my data</b>, or write to the contact above; you may also complain to Kosovo's Information and Privacy Agency (AIP). Processing follows Kosovo Law No. 06/L-082 on Personal Data Protection. Reports are not sent to any institution.</p>
+</main>
+</body>
+</html>

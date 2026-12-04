@@ -1,6 +1,6 @@
 {
   "name": "lagjja",
-  "version": "1.0.54",
+  "version": "1.0.56",
   "private": true,
   "description": "Lagjja – investimet publike, harta, raportimet dhe komuniteti i lagjes (Prishtinë)",
   "scripts": {
@@ -14,7 +14,8 @@
   "dependencies": {
     "@capacitor/core": "^9.0.0",
     "@capacitor/ios": "^9.0.0",
-    "@capacitor/android": "^9.0.0"
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/status-bar": "^9.0.2"
   },
   "devDependencies": {
     "@capacitor/cli": "^9.0.0"

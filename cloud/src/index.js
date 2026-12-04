@@ -180,6 +180,14 @@ async function api(req, env, ctx, url) {
     return json(req, { ok: true, id: r.id });
   }
 
+  if (p === "/api/delete-me") {
+    // Fshin gjithçka të lidhur me këtë pajisje (politika e privatësisë, pika 7).
+    const st = ["DELETE FROM votes WHERE device = ?1", "DELETE FROM field WHERE device = ?1", "DELETE FROM posts WHERE device = ?1", "DELETE FROM comments WHERE device = ?1", "DELETE FROM reports WHERE device = ?1", "DELETE FROM flags WHERE device = ?1", "DELETE FROM limits WHERE device = ?1"];
+    const rs = await env.DB.batch(st.map((q) => env.DB.prepare(q).bind(dev)));
+    const n = rs.reduce((a, r) => a + (r.meta?.changes || 0), 0);
+    return json(req, { ok: true, deleted: n });
+  }
+
   if (p === "/api/flag") {
     const m = /^(post|comment):(\d{1,12})$/.exec(b.item || "");
     if (!m) return err(req, "Objekti nuk është i saktë");
