@@ -1,4 +1,4 @@
-# Lagjja: statusi i projektit (v1.071)
+# Lagjja: statusi i projektit (v1.075)
 
 Ky dokument shpjegon, në shqip të thjeshtë, çfarë ka aplikacioni, nga vijnë të dhënat dhe çfarë mbetet.
 
@@ -60,6 +60,31 @@ Shkarkon tenderët e rinj nga KRPP dhe rindërton projektet. Raportet e reja fin
 - Dërgimi i raportimeve te Komuna me email: fillimisht butoni "Dërgo te Komuna" nga email-i i vetë banorit, pastaj letër zyrtare te Komuna për dërgim automatik. Deri atëherë raportimet nuk dërgohen te asnjë institucion; ndarja sipas drejtorive është gati (karta "Kush kujdeset për këtë").
 - Ajri: IQAir pret çelësin. Burimet zyrtare nuk janë live: faqja e Komunës ("Parametrat e ndotësve të ajrit, pilot projekt") lidhet me `air.fara.io`, që nuk përgjigjet, dhe me raporte të viteve 2016–2018; `airqualitykosova.rks-gov.net` ridrejton te `cons.rks-gov.net` (kontrolluar 5.12.2026). Alternativë e mundshme: stacionet e IHMK përmes AQICN (duhet token dhe lexim i kushteve).
 
+**Monetizimi: më vonë, pasi të jetë ndërtuar aplikacioni (vendim i 5.12.2026)**
+Aplikacioni mbetet falas për qytetarët. Para çdo të ardhure:
+- Subjekti ligjor: OJQ (më e mira për grante) apo SH.P.K. (reklama, B2B); konsultë me jurist/kontabilist.
+- SALT, paneli admin, analitikë pa gjurmim (p.sh. Cloudflare Web Analytics, pa cookies), vendim për LICENSE.
+- Leje me shkrim nga KRPP për ripërdorimin e të dhënave (pa të nuk ka produkt tenderësh apo API).
+- Verifiko pagesat nga Kosova (Google Play merchant, Apple, e-commerce i bankave vendore).
+Rendi i propozuar:
+1. Grante (KCSF, UNDP, BE) dhe një sponsor fillestar i etiketuar qartë, pa ndryshim për qytetarët.
+2. Katalogu i bizneseve lokale (falas + profil me pagesë) dhe reklama sipas lagjes pa gjurmim, me etiketë "Sponsorizuar" dhe politikë privatësie të ndryshuar (sot thotë "nuk ka reklama").
+3. Njoftime për tenderë për kompani, vetëm me leje nga KRPP; vlera nga automatizimi, jo nga të dhënat publike.
+Taksitë: shfaqen vetëm si listim me pagesë (vendim i 5.12.2026), jo si listë falas.
+Kujdes: pa renditje/nota për lagjet nga të dhëna të paplota; pa pagesë nga Komuna që ndikon në atë që publikojmë; pa abonim për qytetarët; OSM (ODbL) kërkon ndarjen e bazave të derivuara; pa sponsorizime politike.
+
+**Propozime të ruajtura për më vonë (5.12.2026)**
+1. Testet automatike para çdo versioni: hapja e ekraneve, butonat kryesorë, gabimet, orët e autobusëve, përkthimet.
+2. Paketa e letrave për leje: KRPP, KRU, KEDS, Trafiku Urban, Gazeta Express, Dukagjini, "Pastrimi".
+3. "A të ndihmoi kjo?" 👍/👎 te kartat e Udhëzuesit, pa të dhëna personale.
+4. "Dërgoja dikujt" (WhatsApp) për kartat e Udhëzuesit.
+5. Kontroll javor automatik i lidhjeve zyrtare.
+6. Aplikacion më i shpejtë: të dhënat jashtë `index.html`.
+
+**Të dhëna që përditësohen çdo vit**
+- Festat me datë të lëvizshme (Bajramet, Pashkët): shtoji te `HOLV` në `www/index.html` sapo MPB/BQK të publikojë kalendarin zyrtar të vitit (kontrolluar 5.12.2026: kalendari 2026 nuk u gjet; 2025 është në bqk-kos.org). Festat me datë fikse janë te `HOLF`.
+- Orari i mbledhjes së mbeturinave sipas lagjes: nuk ka burim aktual. Faqja e Komunës ("Fatura e mbeturinave / Oraret...") ka vetëm pagesën e faturës; i vetmi orar sipas lagjeve është plani operativ i "Pastrimit" i vitit 2021. Fute kur Komuna ose "Pastrimi" të publikojë orar të ri.
+
 **Vendime dhe të dhëna që i jep ti**
 - Emri i përgjegjësit dhe email-i i kontaktit te `www/privatesia.html` dhe `www/kushtet.html` (`[EMRI I PËRGJEGJËSIT]`, `[EMAIL-I I KONTAKTIT]`).
 - Sekreti `SALT` në Cloudflare: `/api/health` ende tregon `"salt":false`.
@@ -68,6 +93,8 @@ Shkarkon tenderët e rinj nga KRPP dhe rindërton projektet. Raportet e reja fin
 - Konsultim i shkurtër ligjor për të dhënat personale (raportimet, komentet).
 
 **Pret leje nga jashtë**
+- Kontratat e 2026 pas 6 marsit mungojnë: arkivi OCDS i KRPP-së (data.open-contracting.org, publikimi 115) nuk është rifreskuar që nga 8.3.2026, dhe API-ja e drejtpërdrejtë `ocdskrpp.rks-gov.net/krppAPI` kthen `null` për çdo kërkesë (kontrolluar 5.12.2026). e-Prokurimi nuk ka RSS/API publike. Shtoje te letra për KRPP: rikthimi i API-së OCDS; njofto edhe Open Contracting Partnership që rifreskimi ka ndaluar.
+- Periudha në aplikacion: investimet nga 2022 (viti i parë i plotë i mandatit të kryetarit aktual, që mori detyrën më 7.12.2021) deri në 2026, plus plani 2027.
 - Parkimi (Prishtina Parking): zonat, çmimet dhe pagesa me SMS shtohen kur rregullorja e ndryshuar (votuar nga Kuvendi në nëntor 2026) të publikohet zyrtarisht. Rregullorja e 2023 u anulua pjesërisht nga Gjykata Supreme në shtator 2025; mediat japin çmime të ndryshme.
 - Trafiku Urban: pozita live e autobusëve (GPS). Kërkon marrëveshje me operatorin.
 - KRU (uji) dhe KEDS (rryma): ndërprerjet te Ballina. Kërkon leje me shkrim; tani ka vetëm lidhje.
