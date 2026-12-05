@@ -1,5 +1,6 @@
 """Vendos në hartë koordinatat reale të lagjeve dhe objektet publike nga OpenStreetMap.
 Burimi: data/osm_raw_prishtina.json (Overpass). Licenca: ODbL, © OpenStreetMap contributors."""
+from add_poi_contacts import contacts
 import json,math,re
 E_=json.load(open('data/osm_raw_prishtina.json',encoding='utf-8'))['elements']
 ll=lambda e:(e.get('lat') or e['center']['lat'],e.get('lon') or e['center']['lon'])
@@ -36,7 +37,7 @@ for e in E_:
     a,b=ll(e);x,y=pr(a,b)
     if not inpoly(x,y,OUT):continue
     h=min(XY,key=lambda q:(XY[q][0]-x)**2+(XY[q][1]-y)**2)
-    pois.append({'id':f'o{e["type"][0]}{e["id"]}','layer':LAY[k][0],'h':h,'name':t.get('name:sq') or t.get('name') or LAY[k][1],'sub':LAY[k][1]+' · OpenStreetMap','x':x,'y':y,'lat':round(a,6),'lon':round(b,6)})
+    pois.append({'id':f'o{e["type"][0]}{e["id"]}','layer':LAY[k][0],'h':h,'name':t.get('name:sq') or t.get('name') or LAY[k][1],'sub':LAY[k][1]+' · OpenStreetMap','x':x,'y':y,'lat':round(a,6),'lon':round(b,6),**contacts(t)})
 json.dump({'licenca':'ODbL, © OpenStreetMap contributors','lagjet':{k:{'lat':v[0],'lon':v[1]} for k,v in P.items()},'objektet':pois},open('data/osm_prishtina.json','w',encoding='utf-8'),ensure_ascii=False,indent=0)
 s=open('www/index.html',encoding='utf-8').read()
 s=re.sub(r'const OUTLINE=\[.*?\];','const OUTLINE='+json.dumps(OUT)+';',s,count=1)
